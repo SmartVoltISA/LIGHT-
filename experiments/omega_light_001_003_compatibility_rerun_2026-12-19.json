@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-19",
+  "status": "PARTIAL_COMPATIBILITY_RERUN",
+  "environment": {
+    "python": "tool-provided Python runtime",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "requirements": "numpy>=1.26; scipy>=1.11"
+  },
+  "source_blob_sha": {
+    "INFORMATION_001": "b95559728adf9d2650ec5b472b28ac97dc08a498",
+    "INFORMATION_002": "0cd372e68711f4ae4ac9b8fae865b737278ccad8",
+    "ENERGY_CLOSURE_003": "81bffdbcc6dabc78254e6f0e4987bc353d0c9222"
+  },
+  "INFORMATION_001": {
+    "phases_rad": [
+      0,
+      1.5707963267948966,
+      3.141592653589793,
+      4.71238898038469
+    ],
+    "excited_population": [
+      0.4999999999999999,
+      0.9999999999999998,
+      0.5000000000000001,
+      2.0762100421551257e-32
+    ],
+    "material_energy_change_dimensionless": [
+      1.1185571585378685e-17,
+      -0.4999999999999999,
+      -7.208115526150805e-17,
+      0.4999999999999999
+    ],
+    "max_norm_error": 2.22e-16,
+    "canonical_assertion_conditions_passed": 3
+  },
+  "INFORMATION_002": {
+    "chirps": [
+      0,
+      0.5,
+      1,
+      2,
+      4,
+      8
+    ],
+    "excited_population": [
+      0.8148660484901749,
+      0.7801268253863687,
+      0.7827572887889714,
+      0.9562108123027173,
+      0.9955202759605175,
+      0.9998248284443525
+    ],
+    "fluence_min": 19.940105822687055,
+    "fluence_max": 19.940105822687066,
+    "peak_field": [
+      3,
+      2.7532603592747282,
+      2.353889627351044,
+      1.809600714042821,
+      1.3134742520799472,
+      0.9352780566171423
+    ],
+    "max_spectral_magnitude_deviation": 2.220446049250313e-16,
+    "canonical_assertion_conditions_passed": 4
+  },
+  "ENERGY_CLOSURE_003": {
+    "phase_results_t12": [
+      {
+        "phase_rad": 0,
+        "excitation_probability": 0.2597970233218703,
+        "matter_energy_change": 0.29876657682014823,
+        "field_energy_change": -0.2987665768201373
+      },
+      {
+        "phase_rad": 1.5707963267948966,
+        "excitation_probability": 0.6141962503018907,
+        "matter_energy_change": 0.7063256878471744,
+        "field_energy_change": -0.706325687847174
+      },
+      {
+        "phase_rad": 3.141592653589793,
+        "excitation_probability": 0.6393618278399302,
+        "matter_energy_change": 0.7352661020159178,
+        "field_energy_change": -0.7352661020159141
+      },
+      {
+        "phase_rad": 4.71238898038469,
+        "excitation_probability": 0.07923655497101136,
+        "matter_energy_change": 0.09112203821665754,
+        "field_energy_change": -0.09112203821663978
+      }
+    ],
+    "initial_total_energy": 1.2649965598158674,
+    "max_total_energy_drift": 2.886579864025407e-14,
+    "canonical_assertion_conditions_passed": 6,
+    "archived_peak_probability_difference": {
+      "phase_rad": 4.71238898038469,
+      "archived": 0.668234786,
+      "rerun": 0.6682349270271054,
+      "absolute_difference": 1.410271054e-7,
+      "time_of_max": 19.55
+    }
+  },
+  "overall": {
+    "canonical_assertions_passed": 13,
+    "pytest_original_files_executed": false,
+    "github_actions_executed": false,
+    "full_replication_claim": false
+  }
+}
