@@ -122,9 +122,9 @@ def main():
             else:
                 row["comparison_status"] = "NO_REGENERATED_JSON"
         else:
-            row["comparison_status"] = "NO_HISTORICAL_JSON; stdout and tests retained"
+            row["comparison_status"] = "EXECUTED_NO_HISTORICAL_JSON; stdout and tests retained"
         row["replicated"] = bool(test_rc == 0 and rc == 0 and
-                                  row.get("comparison_status") in ("MATCH", "NO_HISTORICAL_JSON; stdout and tests retained"))
+                                  row.get("comparison_status") == "MATCH")
         manifest["experiments"].append(row)
     manifest["finished_utc"] = datetime.now(timezone.utc).isoformat()
     manifest["overall_status"] = (
