@@ -1,0 +1,243 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURE-007",
+  "status": "exploratory pilot; not preregistered",
+  "model": "8 classical phase oscillators; emergent connected components; second-order group-memory matrix feeds back into pairwise link learning",
+  "parameters": {
+    "N": 8,
+    "dt": 0.02,
+    "duration": 80,
+    "drive_until": 30,
+    "free_evolution_until": 80,
+    "chirps": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "phase_coupling": 2,
+    "link_learning_rate": 1.2,
+    "link_decay": 0.35,
+    "coherence_threshold": 0.45,
+    "group_memory_rate": 0.8,
+    "group_memory_decay": 0.18,
+    "group_feedback_gain": 1,
+    "weight_budget_per_node": 1.5,
+    "component_threshold": 0.25
+  },
+  "aggregates": {
+    "hierarchical": {
+      "mean_final_edges": 10.8,
+      "mean_largest_component_fraction": 0.775,
+      "mean_group_memory": 0.6093180765,
+      "components_by_seed": [
+        [
+          8
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ]
+    },
+    "flat_pairwise": {
+      "mean_final_edges": 8.2,
+      "mean_largest_component_fraction": 0.625,
+      "mean_group_memory": 0,
+      "components_by_seed": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "hierarchical_no_light": {
+      "mean_final_edges": 8.8,
+      "mean_largest_component_fraction": 0.625,
+      "mean_group_memory": 0.6894314697,
+      "components_by_seed": [
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "representative_seed_0_chirp_3": {
+    "hierarchical_snapshots": [
+      {
+        "time": 0,
+        "edges": 0,
+        "components": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "group_memory_mean": 0
+      },
+      {
+        "time": 30,
+        "edges": 10,
+        "components": [
+          4,
+          4
+        ],
+        "group_memory_mean": 0.3593301
+      },
+      {
+        "time": 50,
+        "edges": 6,
+        "components": [
+          4,
+          2,
+          2
+        ],
+        "group_memory_mean": 0.4338276
+      },
+      {
+        "time": 80,
+        "edges": 9,
+        "components": [
+          8
+        ],
+        "group_memory_mean": 0.6503882
+      }
+    ],
+    "flat_snapshots": [
+      {
+        "time": 0,
+        "edges": 0,
+        "components": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "time": 30,
+        "edges": 9,
+        "components": [
+          8
+        ]
+      },
+      {
+        "time": 50,
+        "edges": 10,
+        "components": [
+          8
+        ]
+      },
+      {
+        "time": 80,
+        "edges": 10,
+        "components": [
+          5,
+          2,
+          1
+        ]
+      }
+    ],
+    "fixed_control_edges": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "no_light_snapshots": [
+      {
+        "time": 0,
+        "edges": 0
+      },
+      {
+        "time": 30,
+        "edges": 7
+      },
+      {
+        "time": 50,
+        "edges": 9
+      },
+      {
+        "time": 80,
+        "edges": 11,
+        "components": [
+          6,
+          2
+        ]
+      }
+    ]
+  },
+  "local_tests": "6 passed",
+  "caveats": [
+    "The group layer is a phenomenological memory of nodes sharing an emergent connected component; no groups are preassigned.",
+    "Learning rule is stipulated, not derived from fundamental physics.",
+    "Classical oscillator network, not a quantum or material model.",
+    "Connected components depend on edge threshold 0.25.",
+    "Finite-time persistence is not proof of an asymptotically stable attractor."
+  ]
+}
