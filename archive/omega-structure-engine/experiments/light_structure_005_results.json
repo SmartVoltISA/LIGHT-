@@ -1,0 +1,112 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURE-005",
+  "date": "2026-12-19",
+  "status": "exploratory pilot; not preregistered",
+  "model": {
+    "sites": 8,
+    "hilbert_dimension": 256,
+    "boundary": "open",
+    "site_energies": [
+      0,
+      0.11,
+      0.23,
+      0.07,
+      0.19,
+      0.04,
+      0.16,
+      0.09
+    ],
+    "nearest_neighbor_XY_hopping": 0.16,
+    "density_interaction": 0.08,
+    "dt": 0.02,
+    "steps": 2048,
+    "duration": 40.94,
+    "sigma": 0.8,
+    "chirps": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "drive": "prescribed classical complex drive applied to all sites"
+  },
+  "phase_sweep": [
+    {
+      "chirp": 0,
+      "fluence": 1.96,
+      "peak_field": 0.9405579552,
+      "norm": 0.9999999907,
+      "corr_l1": 0.228105174,
+      "corr_rms": 0.0107709971,
+      "half_chain_entropy_bits": 0.8115138343
+    },
+    {
+      "chirp": 1,
+      "fluence": 1.96,
+      "peak_field": 0.7379898715,
+      "norm": 0.9999999912,
+      "corr_l1": 0.2698735197,
+      "corr_rms": 0.0130158354,
+      "half_chain_entropy_bits": 0.9742480889
+    },
+    {
+      "chirp": 3,
+      "fluence": 1.96,
+      "peak_field": 0.4721671377,
+      "norm": 0.9999999927,
+      "corr_l1": 0.384487888,
+      "corr_rms": 0.0170119763,
+      "half_chain_entropy_bits": 1.2929366222
+    },
+    {
+      "chirp": 6,
+      "fluence": 1.96,
+      "peak_field": 0.3380526789,
+      "norm": 0.9999999955,
+      "corr_l1": 0.4731825922,
+      "corr_rms": 0.0217338327,
+      "half_chain_entropy_bits": 1.6960379607
+    }
+  ],
+  "spectral_magnitude_max_deviation": 0,
+  "free_evolution_after_chirp_6": {
+    "duration": 20,
+    "samples": 21,
+    "corr_l1_min": 0.3308996179,
+    "corr_l1_max": 0.5083408906,
+    "entropy_min_bits": 1.6960379607,
+    "entropy_max_bits": 2.4321224067,
+    "start": {
+      "corr_l1": 0.4731825922,
+      "entropy_bits": 1.6960379607
+    },
+    "end": {
+      "corr_l1": 0.3384569117,
+      "entropy_bits": 2.3957136552
+    }
+  },
+  "second_pulse_test": {
+    "second_pulse_chirp": 0,
+    "pre": {
+      "corr_l1": 0.3384569117,
+      "entropy_bits": 2.3957136552
+    },
+    "post": {
+      "corr_l1": 0.4561401578,
+      "entropy_bits": 2.8135273005
+    },
+    "outcome": "second pulse increases both metrics; attempted correlation reduction failed"
+  },
+  "noninteracting_control": {
+    "entropy_bits": 1.1446112e-9,
+    "corr_l1": 1.5338115e-8,
+    "norm": 0.9999999992
+  },
+  "interpretation_limits": [
+    "Exploratory run, not preregistered.",
+    "The external field source is not dynamically modelled; this is not a closed field-plus-matter energy balance.",
+    "Equal fluence and spectral magnitude coexist with different peak fields and temporal envelopes.",
+    "Finite eight-site closed quantum model; no claim of irreversible structure destruction or universal Ω law.",
+    "The free-evolution metrics fluctuate; no stable plateau criterion has been demonstrated."
+  ]
+}
