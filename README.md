@@ -42,3 +42,6 @@
 - `archive/omega-structure-engine/` — исходные скрипты, тесты, результаты JSON и протоколы экспериментов 001–008, перенесённые из OMEGA-STRUCTURE-ENGINE.
 
 **Статус:** архив перенесён; программа полного спектра сформирована. Полный спектральный обзор ещё не проведён. Эксперимент 008 не является сканированием электромагнитного спектра.
+
+- `data/spectrum_registry_v1.json` — machine-readable initial coverage registry across the electromagnetic spectrum; all bands currently marked not_started.
+- `docs/OMEGA-SPECTRUM-COVERAGE-REGISTRY-v1.0-2026-12-19.md` — registry definitions, coverage caveats and next implementation gate.
