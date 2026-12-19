@@ -45,3 +45,8 @@
 
 - `data/spectrum_registry_v1.json` — machine-readable initial coverage registry across the electromagnetic spectrum; all bands currently marked not_started.
 - `docs/OMEGA-SPECTRUM-COVERAGE-REGISTRY-v1.0-2026-12-19.md` — registry definitions, coverage caveats and next implementation gate.
+
+- `src/omega_spectrum/` — dependency-free registry validation and finite logarithmic frequency-grid generation.
+- `tests/test_frequency_grid.py`, `tests/test_schema.py` — implementation tests (execution status must be checked in the reproduction log).
+- `docs/OMEGA-SPECTRUM-IMPLEMENTATION-001.md` — implementation scope and scan boundaries.
+- `docs/OMEGA-LIGHT-REPRODUCTION-CAMPAIGN-BASELINE-2026-12-19.md` — source-archive SHA audit and exact rerun acceptance criteria.
