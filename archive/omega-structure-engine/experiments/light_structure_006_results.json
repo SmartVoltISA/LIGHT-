@@ -1,0 +1,186 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURE-006",
+  "status": "exploratory pilot; not preregistered",
+  "model": "8 classical phase oscillators with adaptive symmetric weighted graph",
+  "parameters": {
+    "dt": 0.02,
+    "drive_duration": 30,
+    "free_duration": 50,
+    "chirps": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "K": 2,
+    "eta": 1.2,
+    "decay": 0.35,
+    "coherence_threshold": 0.45,
+    "row_budget": 1.5,
+    "reporting_edge_threshold": 0.25
+  },
+  "mean_final_by_chirp": [
+    {
+      "chirp": 0,
+      "order": 0.316,
+      "edges": 8.4,
+      "largest_component_fraction": 0.62
+    },
+    {
+      "chirp": 1,
+      "order": 0.289,
+      "edges": 7.8,
+      "largest_component_fraction": 0.57
+    },
+    {
+      "chirp": 3,
+      "order": 0.295,
+      "edges": 8.2,
+      "largest_component_fraction": 0.62
+    },
+    {
+      "chirp": 6,
+      "order": 0.34,
+      "edges": 8.6,
+      "largest_component_fraction": 0.78
+    }
+  ],
+  "seed_component_sizes_final": {
+    "chirp_0": [
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        8
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        3,
+        3,
+        2
+      ]
+    ],
+    "chirp_1": [
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        8
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        3,
+        3,
+        2
+      ]
+    ],
+    "chirp_3": [
+      [
+        5,
+        2,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "chirp_6": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        2,
+        1
+      ]
+    ]
+  },
+  "controls_seed0_chirp3": {
+    "adaptive_drive": {
+      "t0_edges": 0,
+      "t30_edges": 9,
+      "t30_components": [
+        8
+      ],
+      "t80_edges": 10,
+      "t80_components": [
+        5,
+        2,
+        1
+      ]
+    },
+    "fixed_graph_drive": {
+      "t0_edges": 0,
+      "t30_edges": 0,
+      "t80_edges": 0
+    },
+    "adaptive_no_drive": {
+      "t0_edges": 0,
+      "t30_edges": 7,
+      "t80_edges": 11,
+      "t80_components": [
+        6,
+        2
+      ]
+    }
+  },
+  "local_tests": "6 passed",
+  "caveats": [
+    "Classical phenomenological network, not a quantum or material model.",
+    "The adaptive rule is stipulated, not derived from fundamental physics.",
+    "Five seeds and one parameter set only.",
+    "No-drive control also forms links: light is not necessary for self-organization in this model.",
+    "Finite-time evolution does not prove asymptotic stability; thresholded components depend on threshold."
+  ]
+}
