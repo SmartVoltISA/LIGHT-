@@ -91,7 +91,7 @@ def main():
         regenerated = out / f"{ident}_regenerated.json"
         if ident == "003":
             # Canonical 003 writes to a relative path; isolate its working directory.
-            work = out / f"work_{ident}"; work.mkdir()
+            work = out / f"work_{ident}"; (work / "experiments").mkdir(parents=True)
             rc = run([sys.executable, str(source)], work, env, out / f"{ident}_run.log")
             produced = work / "experiments" / "light_energy_closure_003_results.json"
             if produced.exists(): regenerated.write_bytes(produced.read_bytes())
