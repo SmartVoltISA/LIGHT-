@@ -1,0 +1,32 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURE-008",
+  "status": "exploratory controlled comparison; not preregistered",
+  "model": "8 classical phase oscillators with adaptive symmetric links and emergent-component memory feedback",
+  "duration": 60.0,
+  "dt": 0.02,
+  "seeds": [0, 1, 2, 3, 4],
+  "conditions": [
+    {"condition":"no_light","mean_final_edges":9.4,"mean_final_centralization":0.2,"mean_final_largest_component":0.725,"mean_final_degree_entropy":0.9494732633123608,"mean_final_turnover":0.7230553759965523},
+    {"condition":"light_chirp_0","mean_final_edges":8.0,"mean_final_centralization":0.11428571428571428,"mean_final_largest_component":0.575,"mean_final_degree_entropy":0.9391985055158365,"mean_final_turnover":0.7471528471528472},
+    {"condition":"light_chirp_1","mean_final_edges":8.0,"mean_final_centralization":0.19047619047619047,"mean_final_largest_component":0.725,"mean_final_degree_entropy":0.9355800644410015,"mean_final_turnover":0.7439377289377289},
+    {"condition":"light_chirp_3","mean_final_edges":7.6,"mean_final_centralization":0.1714285714285714,"mean_final_largest_component":0.575,"mean_final_degree_entropy":0.9564634261242559,"mean_final_turnover":0.7403663003663004},
+    {"condition":"light_chirp_6","mean_final_edges":8.6,"mean_final_centralization":0.2,"mean_final_largest_component":0.625,"mean_final_degree_entropy":0.9468644997956865,"mean_final_turnover":0.7944758672699849}
+  ],
+  "paired_no_light_vs_chirp3": [
+    {"seed":0,"delta_edges":-3,"delta_centralization":0.14285714285714285,"delta_largest_component":0.0},
+    {"seed":1,"delta_edges":1,"delta_centralization":0.14285714285714285,"delta_largest_component":-0.25},
+    {"seed":2,"delta_edges":-3,"delta_centralization":-0.047619047619047616,"delta_largest_component":-0.375},
+    {"seed":3,"delta_edges":-4,"delta_centralization":-0.19047619047619047,"delta_largest_component":-0.25},
+    {"seed":4,"delta_edges":0,"delta_centralization":-0.19047619047619047,"delta_largest_component":0.125}
+  ],
+  "max_row_sum": 1.5000000000000002,
+  "interpretation_limits": [
+    "This is a classical phenomenological network, not a physical light-matter simulation.",
+    "The light-like drive is a prescribed phase forcing; it does not model photons or energy exchange.",
+    "The same Gaussian envelope is used, but chirp changes the temporal phase and resulting forcing trajectory.",
+    "The link-learning and group-memory rules are stipulated model assumptions.",
+    "Connected components depend on a fixed weight threshold; hub and centralization metrics are finite-network descriptors.",
+    "Five seeds and eight nodes are exploratory, not sufficient for universal claims.",
+    "No-light self-organization is possible in this model; any light effect is conditional on these rules and parameters."
+  ]
+}
