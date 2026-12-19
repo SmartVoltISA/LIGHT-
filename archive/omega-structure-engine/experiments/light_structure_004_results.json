@@ -1,0 +1,168 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURE-004",
+  "status": "exploratory_pilot_protocol_written_after_initial_sweep_not_preregistered",
+  "model": "three-site interacting XY chain with density interaction and prescribed classical drive",
+  "parameters": {
+    "dt": 0.01,
+    "steps": 8192,
+    "duration": 81.91,
+    "sigma": 0.8,
+    "peak_reference": 2.5,
+    "site_energies": [
+      0,
+      0.32,
+      0.71
+    ],
+    "hopping": [
+      0.22,
+      0.18
+    ],
+    "density_interaction": [
+      0.1,
+      0.07
+    ],
+    "chirps": [
+      0,
+      0.5,
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "max_spectral_magnitude_deviation": 2.22e-16,
+  "fluence": 13.84729571019934,
+  "runs": [
+    {
+      "chirp": 0,
+      "populations": [
+        0.262952,
+        0.23096,
+        0.532959
+      ],
+      "entropy_bits": 0.90522,
+      "coherence": [
+        0.120652,
+        0.087145,
+        0.151777
+      ],
+      "connected_corr": [
+        0.01723,
+        0.071278,
+        0.036041
+      ]
+    },
+    {
+      "chirp": 0.5,
+      "populations": [
+        0.616472,
+        0.441602,
+        0.78482
+      ],
+      "entropy_bits": 0.690399,
+      "coherence": [
+        0.171404,
+        0.030227,
+        0.145909
+      ],
+      "connected_corr": [
+        0.020512,
+        0.051868,
+        0.012684
+      ]
+    },
+    {
+      "chirp": 1,
+      "populations": [
+        0.931082,
+        0.712161,
+        0.863313
+      ],
+      "entropy_bits": 0.267148,
+      "coherence": [
+        0.080962,
+        0.131417,
+        0.081353
+      ],
+      "connected_corr": [
+        0.01116,
+        0.011222,
+        -0.001707
+      ]
+    },
+    {
+      "chirp": 2,
+      "populations": [
+        0.993158,
+        0.893985,
+        0.869898
+      ],
+      "entropy_bits": 0.09784,
+      "coherence": [
+        0.024091,
+        0.099645,
+        0.019683
+      ],
+      "connected_corr": [
+        -0.000128,
+        0.001626,
+        0.001604
+      ]
+    },
+    {
+      "chirp": 4,
+      "populations": [
+        0.992717,
+        0.974453,
+        0.895467
+      ],
+      "entropy_bits": 0.043519,
+      "coherence": [
+        0.013411,
+        0.046392,
+        0.024456
+      ],
+      "connected_corr": [
+        -0.000085,
+        0.001057,
+        0.000181
+      ]
+    },
+    {
+      "chirp": 8,
+      "populations": [
+        0.995553,
+        0.987241,
+        0.803104
+      ],
+      "entropy_bits": 0.073319,
+      "coherence": [
+        0.007314,
+        0.046482,
+        0.027618
+      ],
+      "connected_corr": [
+        -0.000036,
+        -0.000874,
+        -0.000406
+      ]
+    }
+  ],
+  "controls": {
+    "noninteracting_entanglement_below": 1e-7,
+    "noninteracting_connected_correlations_below": 1e-7
+  },
+  "convergence": {
+    "entropy_dt001": [
+      0.90522,
+      0.267148,
+      0.043519
+    ],
+    "entropy_dt0005": [
+      0.90522,
+      0.267148,
+      0.043519
+    ]
+  },
+  "conclusion": "H1 supported in this finite-dimensional exploratory toy model only. No physical bond rearrangement, phase transition, energy creation, or universal Ω law established."
+}
