@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "created": "2026-12-19",
+  "status": "INITIAL_COVERAGE_REGISTRY_NOT_A_COMPLETED_SURVEY",
+  "units": {
+    "frequency": "Hz",
+    "wavelength": "m",
+    "energy_per_photon": "J"
+  },
+  "important_note": "Band boundaries are conventional and partly overlapping; they are labels, not physical discontinuities. Gamma/X-ray boundary is not universally fixed. The master scan must use continuous frequency coordinates, not treat these rows as mutually exclusive bins.",
+  "coverage": [
+    {
+      "band": "radio",
+      "frequency_min_hz": 3000,
+      "frequency_max_hz": 300000000000,
+      "overlap": true,
+      "mechanisms": [
+        "antenna coupling",
+        "conductive currents",
+        "collective dielectric response",
+        "spin resonance in selected materials"
+      ],
+      "model_classes": [
+        "Maxwell matter coupling",
+        "conductors and dielectrics",
+        "spin systems"
+      ],
+      "priority": "high",
+      "status": "not_started"
+    },
+    {
+      "band": "microwave",
+      "frequency_min_hz": 300000000,
+      "frequency_max_hz": 300000000000,
+      "overlap": true,
+      "mechanisms": [
+        "rotational transitions in suitable molecules",
+        "dielectric relaxation",
+        "spin resonance",
+        "collective response"
+      ],
+      "model_classes": [
+        "molecular rotational",
+        "dielectric",
+        "spin systems"
+      ],
+      "priority": "high",
+      "status": "not_started"
+    },
+    {
+      "band": "terahertz",
+      "frequency_min_hz": 100000000000,
+      "frequency_max_hz": 10000000000000,
+      "overlap": true,
+      "mechanisms": [
+        "low-frequency molecular vibrations",
+        "lattice and phonon modes",
+        "carrier dynamics"
+      ],
+      "model_classes": [
+        "molecular vibration",
+        "solid-state lattice",
+        "semiconductor"
+      ],
+      "priority": "high",
+      "status": "not_started"
+    },
+    {
+      "band": "infrared",
+      "frequency_min_hz": 300000000000,
+      "frequency_max_hz": 400000000000000,
+      "overlap": true,
+      "mechanisms": [
+        "molecular vibrations",
+        "phonons",
+        "thermal emission and absorption"
+      ],
+      "model_classes": [
+        "molecular",
+        "solid-state lattice",
+        "thermal radiation"
+      ],
+      "priority": "high",
+      "status": "not_started"
+    },
+    {
+      "band": "visible",
+      "frequency_min_hz": 400000000000000,
+      "frequency_max_hz": 790000000000000,
+      "overlap": false,
+      "mechanisms": [
+        "electronic transitions",
+        "excitation and emission",
+        "coherent optical control"
+      ],
+      "model_classes": [
+        "two-level and multilevel atoms",
+        "molecules",
+        "solids and excitons"
+      ],
+      "priority": "high",
+      "status": "not_started"
+    },
+    {
+      "band": "ultraviolet",
+      "frequency_min_hz": 790000000000000,
+      "frequency_max_hz": 30000000000000000,
+      "overlap": false,
+      "mechanisms": [
+        "electronic excitation",
+        "photochemistry",
+        "photoionization at sufficient photon energy"
+      ],
+      "model_classes": [
+        "molecules",
+        "atoms",
+        "solids"
+      ],
+      "priority": "high",
+      "status": "not_started"
+    },
+    {
+      "band": "x_ray",
+      "frequency_min_hz": 30000000000000000,
+      "frequency_max_hz": 30000000000000000000,
+      "overlap": true,
+      "mechanisms": [
+        "inner-shell excitation and ionization",
+        "photoelectric absorption",
+        "scattering"
+      ],
+      "model_classes": [
+        "atomic inner-shell",
+        "condensed matter radiation interaction"
+      ],
+      "priority": "medium",
+      "status": "not_started"
+    },
+    {
+      "band": "gamma",
+      "frequency_min_hz": 30000000000000000000,
+      "frequency_max_hz": null,
+      "overlap": true,
+      "mechanisms": [
+        "nuclear transitions",
+        "pair production above threshold",
+        "high-energy scattering"
+      ],
+      "model_classes": [
+        "nuclear",
+        "high-energy radiation-matter"
+      ],
+      "priority": "medium",
+      "status": "not_started"
+    }
+  ],
+  "required_fields": [
+    "frequency_hz",
+    "spectral_amplitude",
+    "spectral_phase",
+    "bandwidth_hz",
+    "polarization",
+    "temporal_envelope",
+    "pulse_duration_s",
+    "peak_intensity_w_m2",
+    "incident_energy_j",
+    "absorbed_energy_j_or_unknown",
+    "photon_number_or_not_applicable",
+    "material_model",
+    "initial_state",
+    "temperature_k",
+    "density_kg_m3_or_number_density",
+    "boundary_conditions",
+    "observables",
+    "solver_and_version",
+    "resolution",
+    "convergence_status",
+    "validation_reference",
+    "seed_or_initial_condition_id",
+    "result_status"
+  ],
+  "energy_control_conditions": [
+    "equal_incident_energy",
+    "equal_absorbed_energy",
+    "equal_peak_intensity",
+    "equal_photon_number_if_applicable",
+    "equal_spectral_magnitude_changed_phase",
+    "equal_carrier_frequency_changed_bandwidth"
+  ],
+  "status_legend": {
+    "not_started": "No experiment performed",
+    "model_defined": "Model and observables specified",
+    "pilot": "Exploratory run only",
+    "validated": "Numerical checks and external/domain benchmark passed",
+    "replicated": "Independent replication completed"
+  }
+}
