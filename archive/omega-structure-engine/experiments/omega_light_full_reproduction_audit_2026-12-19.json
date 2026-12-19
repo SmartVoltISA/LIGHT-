@@ -1,0 +1,44 @@
+{
+  "audit": "OMEGA-LIGHT full reproduction audit",
+  "date": "2026-12-19",
+  "execution": "local independent reproduction of committed algorithms",
+  "ci": "not_run",
+  "assertions": {
+    "passed": 13,
+    "total": 13
+  },
+  "experiments": {
+    "001": {
+      "phase_population": [
+        0.5,
+        1,
+        0.5,
+        0
+      ],
+      "norm_conserved": true
+    },
+    "002": {
+      "excited_population": [
+        0.8148660484901749,
+        0.7801268253863687,
+        0.7827572887889714,
+        0.9562108123027173,
+        0.9955202759605175,
+        0.9998248284443525
+      ],
+      "fluence": 19.94010582268706,
+      "max_spectral_magnitude_deviation": 2.220446049250313e-16
+    },
+    "003": {
+      "excited_population_t12": [
+        0.2597970233218703,
+        0.6141962503018907,
+        0.6393618278399302,
+        0.07923655497101136
+      ],
+      "initial_total_energy": 1.2649965598158674,
+      "max_total_energy_drift": 2.886579864025407e-14
+    }
+  },
+  "conclusion": "All reproduced toy-model results and 13 local assertions passed; no claim of CI or new physical law."
+}
