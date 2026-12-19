@@ -1,0 +1,74 @@
+{
+  "experiment": "OMEGA-LIGHT-INFORMATION-002",
+  "status": "SUPPORTED WITHIN MODEL",
+  "model": "Detuned two-level system driven by prescribed classical coherent field",
+  "fixed": {
+    "detuning_dimensionless": 0.45,
+    "spectral_amplitude": "exp(-omega^2/(2*0.8^2))",
+    "spectral_phase": "C*omega^2",
+    "chirp_values": [
+      0,
+      0.5,
+      1,
+      2,
+      4,
+      8
+    ],
+    "time_steps": 4096,
+    "dt": 0.02,
+    "common_fluence_proxy": 19.94010582268706
+  },
+  "runs": [
+    {
+      "chirp": 0,
+      "excited_population": 0.81486605,
+      "fluence": 19.940105822687055,
+      "peak_field": 3,
+      "norm": 0.9999999992
+    },
+    {
+      "chirp": 0.5,
+      "excited_population": 0.78012683,
+      "fluence": 19.940105822687062,
+      "peak_field": 2.75326036,
+      "norm": 0.9999999995
+    },
+    {
+      "chirp": 1,
+      "excited_population": 0.78275729,
+      "fluence": 19.94010582268706,
+      "peak_field": 2.35388963,
+      "norm": 0.9999999997
+    },
+    {
+      "chirp": 2,
+      "excited_population": 0.95621081,
+      "fluence": 19.940105822687066,
+      "peak_field": 1.80960071,
+      "norm": 0.9999999999
+    },
+    {
+      "chirp": 4,
+      "excited_population": 0.99552028,
+      "fluence": 19.940105822687066,
+      "peak_field": 1.31347425,
+      "norm": 0.99999999997
+    },
+    {
+      "chirp": 8,
+      "excited_population": 0.99982483,
+      "fluence": 19.940105822687066,
+      "peak_field": 0.93527806,
+      "norm": 0.99999999999
+    }
+  ],
+  "spectral_magnitude_identical_by_construction": true,
+  "decision": "H1 supported within this prescribed-drive model. Spectral phase changes the final material response while spectral magnitude and integrated field intensity remain fixed.",
+  "limitations": [
+    "dimensionless two-level model",
+    "classical prescribed field, source reservoir omitted",
+    "not a full electromagnetic simulation",
+    "does not establish energy creation",
+    "not a new physical law or unique Ω prediction"
+  ]
+}
