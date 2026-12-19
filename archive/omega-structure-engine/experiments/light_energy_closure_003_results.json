@@ -1,0 +1,37 @@
+{
+  "experiment": "OMEGA-LIGHT-ENERGY-CLOSURE-003",
+  "model": "two-mode Jaynes-Cummings, closed finite-dimensional unitary system",
+  "parameters": {
+    "N_per_mode": 8,
+    "omega_atom": 1.15,
+    "omega_1": 1.0,
+    "omega_2": 1.3,
+    "g1": 0.08,
+    "g2": 0.08,
+    "alpha_abs_each": 0.8944271909999159,
+    "time_sample_interval": 0.05,
+    "time_max": 100.0
+  },
+  "phase_results_at_t12": [
+    {"phase_rad": 0.0, "excitation_probability": 0.2597970233, "matter_energy_change": 0.2987665768, "field_energy_change": -0.2987665768},
+    {"phase_rad": 1.5707963268, "excitation_probability": 0.6141962503, "matter_energy_change": 0.7063256878, "field_energy_change": -0.7063256878},
+    {"phase_rad": 3.1415926536, "excitation_probability": 0.6393618278, "matter_energy_change": 0.7352661020, "field_energy_change": -0.7352661020},
+    {"phase_rad": 4.7123889804, "excitation_probability": 0.07923655497, "matter_energy_change": 0.09112203822, "field_energy_change": -0.09112203822}
+  ],
+  "max_excitation_probability_over_t0_to_100": [
+    {"phase_rad": 0.0, "probability": 0.5290088301, "time": 25.1},
+    {"phase_rad": 1.5707963268, "probability": 0.6656092587, "time": 9.95},
+    {"phase_rad": 3.1415926536, "probability": 0.6827784807, "time": 13.75},
+    {"phase_rad": 4.7123889804, "probability": 0.6682347860, "time": 19.55}
+  ],
+  "max_total_energy_drift": "<1e-10 (eigenbasis unitary evolution)",
+  "initial_total_energy_all_phases": 1.26499655981586,
+  "decision": "H1_SUPPORTED_WITHIN_TOY_MODEL",
+  "limitations": [
+    "dimensionless toy model",
+    "rotating-wave approximation",
+    "finite Fock truncation N=8 per mode",
+    "not a full electromagnetic or material simulation",
+    "does not demonstrate energy creation or a new physical law"
+  ]
+}
