@@ -1,8 +1,8 @@
 # Ω-Light / Three Horizons / Potential — Research Record 01
 
 **Date:** 2026-12-21  
-**Repository:** `SmartVoltISA/SPACE-PRODUCT`  
-**Branch:** `experiment/omega-spiral-v1.1-geometry`  
+**Repository:** `SmartVoltISA/LIGHT-`  
+**Branch:** `main`  
 **Status:** CONCEPTUAL MODEL RECORDED / EXPLORATORY SIMULATION PARTIAL / COMPARATIVE CLAIMS NOT VERIFIED  
 **Scope:** Record the discussion and current research direction. This document does not alter canonical SPACE or Guardian.
 
