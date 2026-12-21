@@ -88,3 +88,7 @@ The local execution bundle contains:
 - `omega_light_02_paired_contrasts.csv` — paired active-node contrasts.
 
 The script passed Python bytecode compilation. SHA-256 hashes are included in the local execution bundle.
+
+## 9. Standalone rerun status
+
+The bundled Python script passed `py_compile`. A separate clean command-line replay was attempted but exceeded the available execution window before completion; therefore, independent end-to-end replay of the exported script is **not yet verified**. The reported run counts and values are from the completed notebook executions in this session. Do not treat the standalone script as independently replay-validated yet.
