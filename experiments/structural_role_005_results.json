@@ -1,0 +1,92 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURAL-ROLE-005",
+  "model": "1D periodic focusing DNLS, 128 sites, C=1, gamma=0.25, dt=0.01, formation=15, post-kick=15",
+  "intervention": "One-time phase-only kick of 1 radian on 10% of sites; equal site count and kick magnitude across target classes.",
+  "seeds": 8,
+  "nonlinear_summary": [
+    {
+      "target": "peak",
+      "mean_final_correlation": 0.5732476902,
+      "sd": 0.1521235323,
+      "mean_final_pr": 51.27545054,
+      "mean_reference_pr": 47.40429159,
+      "max_norm_drift": 1.1429e-13
+    },
+    {
+      "target": "trough",
+      "mean_final_correlation": 0.4032806332,
+      "sd": 0.1522655658,
+      "mean_final_pr": 43.19455364,
+      "mean_reference_pr": 47.40429159,
+      "max_norm_drift": 3.1605e-14
+    },
+    {
+      "target": "boundary",
+      "mean_final_correlation": 0.7639859977,
+      "sd": 0.0460703259,
+      "mean_final_pr": 46.76698805,
+      "mean_reference_pr": 47.40429159,
+      "max_norm_drift": 8.2779e-14
+    },
+    {
+      "target": "random",
+      "mean_final_correlation": 0.3327722173,
+      "sd": 0.1443877123,
+      "mean_final_pr": 53.2427968,
+      "mean_reference_pr": 47.40429159,
+      "max_norm_drift": 5.887e-14
+    }
+  ],
+  "linear_negative_control_summary": [
+    {
+      "target": "peak",
+      "mean_final_correlation": -0.1273842712,
+      "sd": 0.0755905246
+    },
+    {
+      "target": "trough",
+      "mean_final_correlation": 0.1881428145,
+      "sd": 0.0708689336
+    },
+    {
+      "target": "boundary",
+      "mean_final_correlation": 0.0877065717,
+      "sd": 0.0916140329
+    },
+    {
+      "target": "random",
+      "mean_final_correlation": 0.0487888332,
+      "sd": 0.0769115915
+    }
+  ],
+  "timestep_sensitivity": [
+    {
+      "dt": 0.02,
+      "peak": 0.6200978091,
+      "trough": 0.3888730939,
+      "boundary": 0.7770177752,
+      "random": 0.3567891953
+    },
+    {
+      "dt": 0.01,
+      "peak": 0.6199972425,
+      "trough": 0.3889292218,
+      "boundary": 0.7769046609,
+      "random": 0.3568420124
+    },
+    {
+      "dt": 0.005,
+      "peak": 0.6199720782,
+      "trough": 0.3889432557,
+      "boundary": 0.7768763713,
+      "random": 0.3568552173
+    }
+  ],
+  "interpretation": "Boundary-targeted perturbations yielded the highest final density correlation; trough-targeted perturbations the lowest among structured targets. Random targeting was lowest overall. This is a model-specific finite-time sensitivity result, not evidence of universal functional roles in physical systems.",
+  "caveats": [
+    "Correlation is between normalized intensity profiles, not full complex states.",
+    "Peak/trough/boundary sets are chosen from the pre-intervention pattern.",
+    "Only one kick magnitude and one affected fraction were used.",
+    "Toy DNLS contains focusing nonlinearity by construction."
+  ]
+}
