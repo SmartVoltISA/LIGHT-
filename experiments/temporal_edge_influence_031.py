@@ -48,12 +48,14 @@ def run():
     for t in range(4):
         for C in (.7,1.4):
             p=initial(61000+100*t+int(C*10),t);train.append((p,C,.25))
-    test=[]
+    test_all=[]
     for t in range(4):
         for g in (.15,.35):
             for C in (.5,1.8):
-                s=(t+int(g*100)+int(C*10))%3
-                p=init_new(72000+1000*t+int(g*100)+int(C*10)+s,t);test.append((p,C,g))
+                for s in range(3):
+                    p=init_new(72000+1000*t+int(g*100)+int(C*10)+s,t)
+                    test_all.append((p,C,g))
+    test=[test_all[i] for i in np.linspace(0,len(test_all)-1,12,dtype=int)]
     ids=np.linspace(0,len(BASE)-1,24,dtype=int);edges=[BASE[i] for i in ids]
     windows={"early":(0,30),"middle":(70,100),"late":(170,200)}
     tr={};te={}
