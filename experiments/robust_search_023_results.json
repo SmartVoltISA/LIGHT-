@@ -1,0 +1,175 @@
+{
+  "experiment": "OMEGA-LIGHT-ROBUST-023",
+  "date": "2026-12-24",
+  "model": {
+    "type": "2D periodic DNLS",
+    "grid": "8x8",
+    "nodes": 64,
+    "edges": 128,
+    "degree": 4,
+    "gamma": 0.25,
+    "dt": 0.01,
+    "integrator": "RK4"
+  },
+  "search": {
+    "candidate_count": 72,
+    "swaps_per_candidate": [
+      1,
+      2,
+      4
+    ],
+    "candidates_per_swap_count": 24,
+    "training_cases": 64,
+    "training_templates": 4,
+    "perturbation_conditions": 4,
+    "coupling_values": [
+      0.7,
+      1.4
+    ],
+    "training_seeds": [
+      0,
+      1
+    ],
+    "selected_training_mean": 0.998600201727041,
+    "selected_training_min": 0.9889055382590676,
+    "selected_swap_count": 1,
+    "selected_changed_edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        5,
+        61
+      ],
+      [
+        7,
+        61
+      ]
+    ]
+  },
+  "heldout": {
+    "cases": 64,
+    "seeds": [
+      2,
+      3
+    ],
+    "templates": 4,
+    "perturbation_conditions": 4,
+    "coupling_values": [
+      0.7,
+      1.4
+    ],
+    "snapshots": [
+      20,
+      40,
+      60
+    ],
+    "selected": {
+      "mean": 0.9986868355932894,
+      "median": 0.9998068807445438,
+      "sd": 0.0024028603169857572,
+      "min": 0.9900160901709029,
+      "max": 0.9999998299523618,
+      "fraction_ge_0_99": 1
+    },
+    "random_control_per_case": 20,
+    "random_control_medians": {
+      "mean": 0.9955806582192377,
+      "median": 0.9983359911599011,
+      "sd": 0.00867024967434202,
+      "min": 0.9480728565014827,
+      "max": 0.9999946505995239
+    },
+    "paired_difference_mean": 0.0031061773740517756,
+    "wins": 52,
+    "n": 64,
+    "wilcoxon_p": 0.000014675524855373756
+  },
+  "long_horizon": {
+    "snapshots": [
+      40,
+      80,
+      120
+    ],
+    "selected": {
+      "mean": 0.9956019435840935,
+      "median": 0.9977896013273411,
+      "sd": 0.005221338118225496,
+      "min": 0.9752090558729464,
+      "max": 0.9999884840757735,
+      "fraction_ge_0_99": 0.859375
+    },
+    "random_control_per_case": 8,
+    "random_control_medians": {
+      "mean": 0.9868059492797409,
+      "median": 0.9891325718310722,
+      "sd": 0.011649870236060884,
+      "min": 0.9511825572006554,
+      "max": 0.9999144133279082
+    },
+    "paired_difference_mean": 0.008795994304352727,
+    "wins": 53,
+    "n": 64,
+    "wilcoxon_p": 4.324351008242872e-8
+  },
+  "subgroups": {
+    "template_means": {
+      "two-peak": {
+        "selected": 0.999437733889953,
+        "random": 0.9966371850539295,
+        "long": 0.9967128800352034,
+        "long_random": 0.9857911556209401
+      },
+      "single-peak": {
+        "selected": 0.9999631670644208,
+        "random": 0.9993104154040842,
+        "long": 0.9985542118772932,
+        "long_random": 0.9901370964115882
+      },
+      "stripe": {
+        "selected": 0.9986289133195737,
+        "random": 0.9881823488060295,
+        "long": 0.9978535746344378,
+        "long_random": 0.9805313115542094
+      },
+      "mixed-asymmetric": {
+        "selected": 0.9967175280992102,
+        "random": 0.9981926836129075,
+        "long": 0.9892871077894396,
+        "long_random": 0.9907642335322255
+      }
+    },
+    "coupling_means": {
+      "0.7": {
+        "selected": 0.9997391007127121,
+        "random": 0.9990327297693107,
+        "long": 0.9976945338991182,
+        "long_random": 0.9915777590228224
+      },
+      "1.4": {
+        "selected": 0.9976345704738667,
+        "random": 0.9921285866691646,
+        "long": 0.9935093532690689,
+        "long_random": 0.9820341395366592
+      }
+    }
+  },
+  "checks": {
+    "degree_preserved": true,
+    "edge_count": 128,
+    "relative_norm_drift": 3.2741123784128416e-9
+  },
+  "limitations": [
+    "finite candidate pool (72), not exhaustive",
+    "one DNLS model and one selected topology",
+    "held-out seeds but same spatial and perturbation families",
+    "finite random controls",
+    "composite similarity metric is not full causal or mechanistic equivalence",
+    "one subgroup slightly favored random controls"
+  ]
+}
