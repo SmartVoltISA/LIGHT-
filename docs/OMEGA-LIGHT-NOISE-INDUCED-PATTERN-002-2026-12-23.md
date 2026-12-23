@@ -33,13 +33,13 @@ Metrics are averaged over the second half of each run.
 
 | γ | Mean effective participation | Across-seed SD | Mean maximum site fraction |
 |---:|---:|---:|---:|
-| 0 | 255.951 | 0.003 | 0.0041 |
-| 0.25 | 55.323 | 4.941 | 0.0518 |
-| 0.5 | 59.955 | 1.944 | 0.0368 |
-| 1 | 76.869 | 1.105 | 0.0269 |
-| 2 | 103.543 | 0.542 | 0.0202 |
-| 4 | 134.421 | 0.889 | 0.0154 |
-| 6 | 154.598 | 0.652 | 0.0134 |
+| 0 | 255.951 | 0.0037 | 0.0041 |
+| 0.25 | 55.323 | 5.412 | 0.0518 |
+| 0.5 | 59.955 | 2.130 | 0.0368 |
+| 1 | 76.869 | 1.210 | 0.0269 |
+| 2 | 103.543 | 0.594 | 0.0202 |
+| 4 | 134.421 | 0.974 | 0.0154 |
+| 6 | 154.598 | 0.715 | 0.0134 |
 
 The linear control remains nearly uniform. At γ=0.25, the effective participation falls from approximately 256 to approximately 55 sites, without a localized initial pulse. The effect appears across all six random seeds.
 
