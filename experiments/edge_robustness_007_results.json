@@ -1,0 +1,113 @@
+{
+  "experiment": "OMEGA-LIGHT-EDGE-ROBUSTNESS-007",
+  "model": "1D periodic focusing DNLS; temporary edge deletion and restoration",
+  "parameters": {
+    "N": 64,
+    "gamma": 0.25,
+    "dt": 0.01,
+    "formation_time": 8,
+    "damage_time": 4,
+    "recovery_time": 4,
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "fractions": [
+      0.02,
+      0.08,
+      0.16,
+      0.25
+    ]
+  },
+  "runs": [],
+  "summary": [
+    {
+      "target": "random_edge",
+      "fraction": 0.02,
+      "mean_recovered_correlation": 0.0153
+    },
+    {
+      "target": "random_edge",
+      "fraction": 0.08,
+      "mean_recovered_correlation": -0.0274
+    },
+    {
+      "target": "random_edge",
+      "fraction": 0.16,
+      "mean_recovered_correlation": -0.103
+    },
+    {
+      "target": "random_edge",
+      "fraction": 0.25,
+      "mean_recovered_correlation": 0.0133
+    },
+    {
+      "target": "trough_node",
+      "fraction": 0.02,
+      "mean_recovered_correlation": 0.5096
+    },
+    {
+      "target": "trough_node",
+      "fraction": 0.08,
+      "mean_recovered_correlation": 0.5427
+    },
+    {
+      "target": "trough_node",
+      "fraction": 0.16,
+      "mean_recovered_correlation": 0.3942
+    },
+    {
+      "target": "trough_node",
+      "fraction": 0.25,
+      "mean_recovered_correlation": 0.3193
+    },
+    {
+      "target": "peak_node",
+      "fraction": 0.02,
+      "mean_recovered_correlation": -0.2102
+    },
+    {
+      "target": "peak_node",
+      "fraction": 0.08,
+      "mean_recovered_correlation": -0.4351
+    },
+    {
+      "target": "peak_node",
+      "fraction": 0.16,
+      "mean_recovered_correlation": -0.3688
+    },
+    {
+      "target": "peak_node",
+      "fraction": 0.25,
+      "mean_recovered_correlation": -0.3081
+    },
+    {
+      "target": "boundary_edge",
+      "fraction": 0.02,
+      "mean_recovered_correlation": 0.3267
+    },
+    {
+      "target": "boundary_edge",
+      "fraction": 0.08,
+      "mean_recovered_correlation": 0.1227
+    },
+    {
+      "target": "boundary_edge",
+      "fraction": 0.16,
+      "mean_recovered_correlation": 0.1206
+    },
+    {
+      "target": "boundary_edge",
+      "fraction": 0.25,
+      "mean_recovered_correlation": 0.119
+    }
+  ],
+  "limitations": [
+    "64-node periodic ring",
+    "focusing nonlinearity is explicit in the model",
+    "four seeds per condition",
+    "finite-time density correlation is not asymptotic stability"
+  ]
+}
