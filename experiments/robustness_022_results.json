@@ -1,0 +1,190 @@
+{
+  "experiment": "OMEGA-LIGHT-ROBUSTNESS-022",
+  "date": "2026-12-24",
+  "model": {
+    "type": "2D periodic DNLS",
+    "grid": "8x8",
+    "nodes": 64,
+    "undirected_edges": 128,
+    "degree": 4,
+    "gamma": 0.25,
+    "dt": 0.01,
+    "integrator": "RK4"
+  },
+  "alternative": {
+    "removed_edges": [
+      [
+        3,
+        4
+      ],
+      [
+        48,
+        49
+      ]
+    ],
+    "added_edges": [
+      [
+        3,
+        49
+      ],
+      [
+        4,
+        48
+      ]
+    ],
+    "degree_preserved": true
+  },
+  "protocol": {
+    "spatial_templates": 3,
+    "perturbation_conditions": 4,
+    "coupling_values": [
+      0.5,
+      1,
+      2
+    ],
+    "seeds_per_condition": 8,
+    "snapshots": [
+      30,
+      60,
+      120
+    ],
+    "total_comparisons": 864,
+    "metric": "mean of absolute Pearson correlation of intensity patterns and global-phase-invariant complex-state overlap"
+  },
+  "overall_by_step": [
+    {
+      "step": 30,
+      "n": 288,
+      "mean": 0.994527,
+      "std": 0.015967,
+      "min": 0.908059,
+      "fraction_ge_0_99": 0.743056
+    },
+    {
+      "step": 60,
+      "n": 288,
+      "mean": 0.989869,
+      "std": 0.018895,
+      "min": 0.910853,
+      "fraction_ge_0_99": 0.743056
+    },
+    {
+      "step": 120,
+      "n": 288,
+      "mean": 0.959842,
+      "std": 0.082039,
+      "min": 0.645372,
+      "fraction_ge_0_99": 0.743056
+    }
+  ],
+  "by_coupling_step": [
+    {
+      "coupling": 0.5,
+      "step": 30,
+      "mean": 0.999841,
+      "min": 0.999062
+    },
+    {
+      "coupling": 0.5,
+      "step": 60,
+      "mean": 0.998544,
+      "min": 0.991395
+    },
+    {
+      "coupling": 0.5,
+      "step": 120,
+      "mean": 0.987734,
+      "min": 0.916408
+    },
+    {
+      "coupling": 1,
+      "step": 30,
+      "mean": 0.99849,
+      "min": 0.991103
+    },
+    {
+      "coupling": 1,
+      "step": 60,
+      "mean": 0.986131,
+      "min": 0.910853
+    },
+    {
+      "coupling": 1,
+      "step": 120,
+      "mean": 0.9844,
+      "min": 0.939467
+    },
+    {
+      "coupling": 2,
+      "step": 30,
+      "mean": 0.985251,
+      "min": 0.908059
+    },
+    {
+      "coupling": 2,
+      "step": 60,
+      "mean": 0.984932,
+      "min": 0.942313
+    },
+    {
+      "coupling": 2,
+      "step": 120,
+      "mean": 0.907392,
+      "min": 0.645372
+    }
+  ],
+  "by_template_step": [
+    {
+      "template": "two localized peaks",
+      "step": 30,
+      "mean": 0.999961
+    },
+    {
+      "template": "two localized peaks",
+      "step": 60,
+      "mean": 0.999077
+    },
+    {
+      "template": "two localized peaks",
+      "step": 120,
+      "mean": 0.994403
+    },
+    {
+      "template": "single localized peak",
+      "step": 30,
+      "mean": 0.999977
+    },
+    {
+      "template": "single localized peak",
+      "step": 60,
+      "mean": 0.99984
+    },
+    {
+      "template": "single localized peak",
+      "step": 120,
+      "mean": 0.995137
+    },
+    {
+      "template": "periodic stripe-like",
+      "step": 30,
+      "mean": 0.983644
+    },
+    {
+      "template": "periodic stripe-like",
+      "step": 60,
+      "mean": 0.970691
+    },
+    {
+      "template": "periodic stripe-like",
+      "step": 120,
+      "mean": 0.889986
+    }
+  ],
+  "max_relative_norm_drift": 3.2781787700683214e-9,
+  "conclusions": [
+    "Strong similarity for localized-peak initial fields.",
+    "Substantial degradation for periodic stripe-like fields at longer horizons, especially coupling 2.",
+    "Short-horizon similarity does not guarantee long-horizon robustness.",
+    "This is a single DNLS model and one specific alternative topology; no universal equivalence claim."
+  ]
+}
