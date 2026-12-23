@@ -1,0 +1,103 @@
+{
+  "experiment": "OMEGA-LIGHT-SELFTRAPPING-001",
+  "execution_date": "2026-12-23",
+  "model": "1D periodic discrete nonlinear Schrodinger ring",
+  "parameters": {
+    "sites": 256,
+    "coupling": 1,
+    "time_step": 0.01,
+    "total_time": 200,
+    "sample_interval_steps": 100,
+    "gamma_values": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "initial_state": "one-site unit-norm pulse plus normalized complex perturbation amplitude 0.01",
+    "integrator": "Strang split-step Fourier"
+  },
+  "summary": [
+    {
+      "gamma": 0,
+      "seeds": 8,
+      "late_mean_participation_ratio": 94.22469388474579,
+      "late_std_across_seeds": 0.03681874343418422,
+      "late_mean_max_site_fraction": 0.030077534881215128,
+      "max_normalized_energy_drift": 3.9088605399328786e-14,
+      "max_norm_error": 7.529532553007812e-13
+    },
+    {
+      "gamma": 2,
+      "seeds": 8,
+      "late_mean_participation_ratio": 139.8756972776892,
+      "late_std_across_seeds": 0.203830832,
+      "late_mean_max_site_fraction": 0.017736867652989305,
+      "max_normalized_energy_drift": 0.000022548389604870486,
+      "max_norm_error": 7.73159314348959e-13
+    },
+    {
+      "gamma": 4,
+      "seeds": 8,
+      "late_mean_participation_ratio": 6.080354776875969,
+      "late_std_across_seeds": 0.021184434825903202,
+      "late_mean_max_site_fraction": 0.36293526996672015,
+      "max_normalized_energy_drift": 0.00003506026598575585,
+      "max_norm_error": 6.583622536027178e-13
+    },
+    {
+      "gamma": 6,
+      "seeds": 8,
+      "late_mean_participation_ratio": 1.3370620957547839,
+      "late_std_across_seeds": 0.00046946281820940065,
+      "late_mean_max_site_fraction": 0.8637657591866178,
+      "max_normalized_energy_drift": 0.000031364810446981416,
+      "max_norm_error": 1.8052226380405045e-13
+    },
+    {
+      "gamma": 8,
+      "seeds": 8,
+      "late_mean_participation_ratio": 1.1504563445679703,
+      "late_std_across_seeds": 0.0008743613046072965,
+      "late_mean_max_site_fraction": 0.9320700148214065,
+      "max_normalized_energy_drift": 0.00003122861888674571,
+      "max_norm_error": 1.3278267374516872e-13
+    }
+  ],
+  "time_step_sensitivity_gamma_6_total_time_100": [
+    {
+      "dt": 0.02,
+      "late_mean_participation_ratio": 1.3382834186578025,
+      "normalized_energy_drift": 0.00011194426033582764
+    },
+    {
+      "dt": 0.01,
+      "late_mean_participation_ratio": 1.3378342650076627,
+      "normalized_energy_drift": 0.000029276174408
+    },
+    {
+      "dt": 0.005,
+      "late_mean_participation_ratio": 1.3376816040679398,
+      "normalized_energy_drift": 0.000010096
+    }
+  ],
+  "interpretation": "Strong focusing nonlinearity causes persistent self-trapping in this DNLS model over the tested finite time interval. This is not spontaneous formation from a featureless state and is not a physical vacuum/light result.",
+  "limitations": [
+    "1D toy model only",
+    "localized initial excitation supplied by design",
+    "nonlinearity explicitly inserted",
+    "finite parameter scan and observation window",
+    "no empirical electromagnetic data"
+  ]
+}
