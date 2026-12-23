@@ -1,0 +1,189 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURAL-PERTURBATION-THRESHOLD-006",
+  "note": "Aggregated values are means over four seeds; nonlinear summary additionally averages over three phase-kick strengths.",
+  "parameters": {
+    "N": 128,
+    "C": 1,
+    "gamma": 0.25,
+    "dt": 0.02,
+    "Tformation": 8,
+    "Tpost": 8,
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "phase_kicks": [
+      0.25,
+      1,
+      2
+    ],
+    "seeds": 4
+  },
+  "nonlinear_summary": [
+    {
+      "target": "peak",
+      "fraction": 0.01,
+      "mean": 0.687
+    },
+    {
+      "target": "peak",
+      "fraction": 0.05,
+      "mean": 0.52
+    },
+    {
+      "target": "peak",
+      "fraction": 0.1,
+      "mean": 0.535
+    },
+    {
+      "target": "peak",
+      "fraction": 0.2,
+      "mean": 0.57
+    },
+    {
+      "target": "peak",
+      "fraction": 0.4,
+      "mean": 0.566
+    },
+    {
+      "target": "trough",
+      "fraction": 0.01,
+      "mean": 0.674
+    },
+    {
+      "target": "trough",
+      "fraction": 0.05,
+      "mean": 0.066
+    },
+    {
+      "target": "trough",
+      "fraction": 0.1,
+      "mean": -0.272
+    },
+    {
+      "target": "trough",
+      "fraction": 0.2,
+      "mean": -0.42
+    },
+    {
+      "target": "trough",
+      "fraction": 0.4,
+      "mean": -0.467
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.01,
+      "mean": 0.662
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.05,
+      "mean": 0.507
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.1,
+      "mean": 0.36
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.2,
+      "mean": 0.272
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.4,
+      "mean": 0.211
+    },
+    {
+      "target": "random",
+      "fraction": 0.01,
+      "mean": 0.713
+    },
+    {
+      "target": "random",
+      "fraction": 0.05,
+      "mean": 0.424
+    },
+    {
+      "target": "random",
+      "fraction": 0.1,
+      "mean": 0.356
+    },
+    {
+      "target": "random",
+      "fraction": 0.2,
+      "mean": 0.355
+    },
+    {
+      "target": "random",
+      "fraction": 0.4,
+      "mean": 0.017
+    }
+  ],
+  "linear_negative_control_summary": [
+    {
+      "target": "peak",
+      "fraction": 0.05,
+      "mean": -0.119
+    },
+    {
+      "target": "peak",
+      "fraction": 0.2,
+      "mean": -0.064
+    },
+    {
+      "target": "peak",
+      "fraction": 0.4,
+      "mean": 0.029
+    },
+    {
+      "target": "trough",
+      "fraction": 0.05,
+      "mean": 0.217
+    },
+    {
+      "target": "trough",
+      "fraction": 0.2,
+      "mean": 0.109
+    },
+    {
+      "target": "trough",
+      "fraction": 0.4,
+      "mean": 0.094
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.05,
+      "mean": 0.036
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.2,
+      "mean": 0.039
+    },
+    {
+      "target": "boundary",
+      "fraction": 0.4,
+      "mean": -0.024
+    },
+    {
+      "target": "random",
+      "fraction": 0.05,
+      "mean": 0.066
+    },
+    {
+      "target": "random",
+      "fraction": 0.2,
+      "mean": -0.076
+    },
+    {
+      "target": "random",
+      "fraction": 0.4,
+      "mean": 0.059
+    }
+  ]
+}
