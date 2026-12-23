@@ -1,0 +1,123 @@
+{
+  "experiment": "OMEGA-LIGHT-TEMPORAL-ADAPTIVE-REWIRING-014",
+  "model": "2D periodic 8x8 focusing DNLS toy model",
+  "parameters": {
+    "N": 64,
+    "edges": 128,
+    "degree": 4,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "formation_steps": 300,
+    "history_steps": 60,
+    "rounds": 6,
+    "swaps_per_round": 4,
+    "evolution_steps_per_round": 50,
+    "candidate_swaps_per_decision": 600,
+    "seeds": 8
+  },
+  "method": "Temporal rule maximizes mean Pearson correlation between intensity-increment time series for proposed new endpoint pairs, using only the preceding 51 intensity snapshots. Instant rule minimizes current intensity mismatch. Anti-temporal rule minimizes temporal correlation. All rewired modes perform 24 accepted degree-preserving double-edge swaps.",
+  "metric": "Pearson correlation of final site-intensity vector against fixed-topology reference with same seed",
+  "summary": {
+    "fixed": {
+      "mean": 1,
+      "sd": 0,
+      "per_seed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "random": {
+      "mean": 0.25917456626066365,
+      "sd": 0.17720490452723903,
+      "per_seed": [
+        0.303,
+        0.246,
+        0.043,
+        0.364,
+        0.529,
+        0.096,
+        0.073,
+        0.421
+      ]
+    },
+    "instant": {
+      "mean": 0.4838817884921049,
+      "sd": 0.18885790684556453,
+      "per_seed": [
+        0.346,
+        0.684,
+        0.674,
+        0.46,
+        0.12,
+        0.517,
+        0.623,
+        0.448
+      ]
+    },
+    "temporal": {
+      "mean": 0.39213880651044913,
+      "sd": 0.2715187255545042,
+      "per_seed": [
+        0.603,
+        -0.193,
+        0.665,
+        0.595,
+        0.417,
+        0.334,
+        0.298,
+        0.42
+      ]
+    },
+    "anti_temporal": {
+      "mean": 0.12524363923361626,
+      "sd": 0.11137072782932646,
+      "per_seed": [
+        0.082,
+        0.288,
+        0.012,
+        0.176,
+        0.086,
+        0.097,
+        0.273,
+        -0.012
+      ]
+    }
+  },
+  "paired_bootstrap_differences_vs_random": {
+    "temporal": {
+      "mean": 0.13296424024978554,
+      "ci95": [
+        -0.07844821952374706,
+        0.3361774291495533
+      ],
+      "seeds_positive": 5
+    },
+    "instant": {
+      "mean": 0.2247072222314413,
+      "ci95": [
+        -0.010881889959162727,
+        0.4345348158745634
+      ],
+      "seeds_positive": 7
+    },
+    "anti_temporal": {
+      "mean": -0.13393092702704737,
+      "ci95": [
+        -0.28390627143535946,
+        0.009702561473746232
+      ],
+      "seeds_positive": 3
+    }
+  },
+  "max_relative_norm_drift": 3.697665160352422e-8,
+  "degree_sequence_preserved": true,
+  "accepted_swaps_per_rewired_run": 24,
+  "total_runs": 40
+}
