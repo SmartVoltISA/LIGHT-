@@ -1,0 +1,42 @@
+{
+  "experiment": "OMEGA-LIGHT-EDGE-REWIRING-RECOVERY-008",
+  "model": {
+    "type": "2D periodic nearest-neighbour DNLS toy model",
+    "side": 8,
+    "nodes": 64,
+    "base_edges": 128,
+    "base_degree": 4,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "formation_time": 8,
+    "intervention_time": 4,
+    "recovery_time": 4,
+    "seeds": 8
+  },
+  "summary": {
+    "sham_intact": {
+      "correlation_mean": 1,
+      "correlation_sd": 0,
+      "participation_ratio_mean": 63.972905767,
+      "lambda2_mean": 0.585786438
+    },
+    "degree_preserving_rewire": {
+      "correlation_mean": 0.019732754,
+      "correlation_sd": 0.083718975,
+      "participation_ratio_mean": 63.964465644,
+      "lambda2_mean": 0.72702168,
+      "degree_sequence_preserved": true
+    },
+    "equal_edge_random_rewire": {
+      "correlation_mean": -0.009739861,
+      "correlation_sd": 0.112569517,
+      "participation_ratio_mean": 14.635335063,
+      "lambda2_mean": 0.089803724,
+      "mean_sorted_degree_l1": 96.5
+    }
+  },
+  "all_conditions_edge_count": 128,
+  "maximum_relative_norm_drift_recovery": 0.000001169,
+  "caveat": "Aggregate summary; rerun source to regenerate per-seed rows."
+}
