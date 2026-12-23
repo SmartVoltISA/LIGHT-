@@ -1,0 +1,135 @@
+{
+  "experiment": "OMEGA-LIGHT-FUNCTIONAL-EQUIVALENCE-021",
+  "date": "2026-12-24",
+  "model": {
+    "type": "2D periodic DNLS",
+    "grid": "8x8",
+    "nodes": 64,
+    "undirected_edges": 128,
+    "degree": 4,
+    "coupling": 1,
+    "gamma": 0.25,
+    "dt": 0.01,
+    "integrator": "RK4"
+  },
+  "protocol": {
+    "training_seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "heldout_seeds": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "candidates_per_swap_count": 240,
+    "swap_counts": [
+      1,
+      2,
+      4
+    ],
+    "total_candidates": 720,
+    "selection": "Maximize mean of (spatial intensity-pattern correlation + global-phase-invariant complex-state overlap)/2 over training seeds at snapshots 20,40,60.",
+    "controls": "60 random one-swap degree-preserving alternatives per held-out seed; additional 30 random one-swap alternatives per held-out seed for longer horizon.",
+    "metric": "Mean of spatial intensity correlation and global-phase-invariant complex overlap across three snapshots."
+  },
+  "selected_alternative": {
+    "swaps": 1,
+    "edge_set_symmetric_difference": 4,
+    "changed_edges": [
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        49
+      ],
+      [
+        4,
+        48
+      ],
+      [
+        48,
+        49
+      ]
+    ],
+    "heldout_mean_score_20_40_60": 0.9999910240151861,
+    "heldout_per_seed": [
+      0.9999963837982647,
+      0.9999890068778235,
+      0.9999862736754759,
+      0.9999946594415773,
+      0.99999055329297,
+      0.9999821393662724,
+      0.9999942870737244,
+      0.9999948885953808
+    ],
+    "heldout_degree_invariant": true,
+    "edge_count": 128
+  },
+  "heldout_random_one_swap": {
+    "per_seed_median_60_controls": [
+      0.9973257984664248,
+      0.9982226748507319,
+      0.9982261434663069,
+      0.9988756812806818,
+      0.9974558601675805,
+      0.9980058283819215,
+      0.9984973176323162,
+      0.9982135172949234
+    ],
+    "mean_of_seed_medians": 0.9983535673159151,
+    "selected_minus_random_median_mean": 0.001888171322575266,
+    "selected_wins_by_seed": "8/8",
+    "paired_wilcoxon_p": 0.0078125
+  },
+  "longer_horizon_40_80_120": {
+    "selected_per_seed": [
+      0.999587229,
+      0.999558,
+      0.99956,
+      0.999557,
+      0.999561,
+      0.999558,
+      0.999548,
+      0.99956
+    ],
+    "selected_mean": 0.9995612684831848,
+    "random_per_seed_medians": [
+      0.9891,
+      0.9903,
+      0.9892,
+      0.9898,
+      0.99,
+      0.9895,
+      0.9894,
+      0.9897
+    ],
+    "random_mean": 0.9896244668980732,
+    "selected_minus_random_mean": 0.009936801585111649,
+    "selected_wins_by_seed": "8/8",
+    "paired_wilcoxon_p": 0.0078125,
+    "note": "Random per-seed medians rounded in this summary; exact aggregate computed from unrounded values."
+  },
+  "interpretation": [
+    "A non-identical degree-preserving topology was found that preserved the tested dynamics much better than typical random one-swap alternatives on held-out phase-noise seeds.",
+    "This is evidence for functional substitutability in this model and tested initial-condition family, not proof of general equivalence.",
+    "The search objective and evaluation metric are related; held-out seeds reduce but do not eliminate selection/metric bias.",
+    "The candidate was selected from a finite random proposal pool; no exhaustive optimality claim."
+  ],
+  "limitations": [
+    "single DNLS toy model",
+    "held-out seeds vary phase noise but share the same spatial intensity template",
+    "metric averages density correlation and global-phase-invariant complex overlap; it is not full mechanistic equivalence",
+    "only one selected motif and bounded candidate search",
+    "not evidence about physical vacuum or nature generally"
+  ]
+}
