@@ -1,0 +1,242 @@
+{
+  "experiment": "OMEGA-LIGHT-ROBUST-MINIMUM-025",
+  "model": "2D periodic DNLS, 8x8, 64 nodes, 128 edges, gamma=0.25, dt=0.01, RK4, C=0.7/1.4",
+  "metric": "Mean over steps 20,40,60 of 0.5*(intensity-pattern Pearson correlation + global-phase-invariant complex-state overlap)",
+  "train_cases": 32,
+  "heldout_cases": 32,
+  "edge_pool": "32 least influential edges ranked by single-edge ablation on training cases",
+  "search": "For each k in 2,4,6,8,10,12: cumulative low-influence candidate plus up to 12 random subsets from the 32-edge pool; retain connected graphs with minimum degree >=2",
+  "candidate_rows": 58,
+  "criterion": "connected; min degree >=2; mean score >=0.95; 10th percentile >=0.90",
+  "summary": [
+    {
+      "removed": 2,
+      "candidates": 13,
+      "best_mean": 0.9845670071,
+      "best_min": 0.897725709,
+      "best_p10": 0.9138257785,
+      "min_degree": 3,
+      "removed_edges": [
+        [
+          7,
+          15
+        ],
+        [
+          57,
+          58
+        ]
+      ]
+    },
+    {
+      "removed": 4,
+      "candidates": 12,
+      "best_mean": 0.9774983011,
+      "best_min": 0.8647483232,
+      "best_p10": 0.8846404114,
+      "min_degree": 2,
+      "removed_edges": [
+        [
+          4,
+          12
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          32,
+          40
+        ]
+      ]
+    },
+    {
+      "removed": 6,
+      "candidates": 12,
+      "best_mean": 0.9734461234,
+      "best_min": 0.8386852342,
+      "best_p10": 0.8669356335,
+      "min_degree": 3,
+      "removed_edges": [
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          31
+        ],
+        [
+          33,
+          41
+        ],
+        [
+          56,
+          57
+        ]
+      ]
+    },
+    {
+      "removed": 8,
+      "candidates": 9,
+      "best_mean": 0.9680782699,
+      "best_min": 0.8288175753,
+      "best_p10": 0.8498619298,
+      "min_degree": 2,
+      "removed_edges": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          56
+        ],
+        [
+          41,
+          42
+        ],
+        [
+          43,
+          51
+        ],
+        [
+          49,
+          50
+        ],
+        [
+          50,
+          58
+        ],
+        [
+          56,
+          63
+        ],
+        [
+          59,
+          60
+        ]
+      ]
+    },
+    {
+      "removed": 10,
+      "candidates": 5,
+      "best_mean": 0.9665924946,
+      "best_min": 0.8143018743,
+      "best_p10": 0.8531815911,
+      "min_degree": 2,
+      "removed_edges": [
+        [
+          0,
+          8
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          24,
+          31
+        ],
+        [
+          32,
+          40
+        ],
+        [
+          41,
+          42
+        ],
+        [
+          42,
+          50
+        ],
+        [
+          51,
+          59
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          58,
+          59
+        ]
+      ]
+    },
+    {
+      "removed": 12,
+      "candidates": 7,
+      "best_mean": 0.9606048278,
+      "best_min": 0.7965010532,
+      "best_p10": 0.8291503022,
+      "min_degree": 2,
+      "removed_edges": [
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          60
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          31
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          43,
+          51
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          56,
+          63
+        ],
+        [
+          59,
+          60
+        ]
+      ]
+    }
+  ],
+  "conclusion": "No candidate met the full robust criterion because the best 2-edge candidate had minimum held-out score 0.8977 (<0.90); larger pruning reduced the lower tail further. In this finite search, 2-edge removal is the strongest robust candidate, but no minimum topology is proven."
+}
