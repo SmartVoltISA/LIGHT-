@@ -1,0 +1,100 @@
+{
+  "experiment": "OMEGA-LIGHT-PROGRESSIVE-REWIRING-009",
+  "date": "2026-12-23",
+  "model": {
+    "graph": "2D periodic 8x8 lattice",
+    "nodes": 64,
+    "edges": 128,
+    "degree": 4,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "formation_steps": 500,
+    "intervention_steps": 300,
+    "recovery_steps": 300,
+    "seeds": 6,
+    "swap_levels": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ]
+  },
+  "summary": [
+    {
+      "swaps": 0,
+      "mean": 1,
+      "sd": 0,
+      "pr": 63.967,
+      "lambda2": 0.586
+    },
+    {
+      "swaps": 1,
+      "mean": 0.888,
+      "sd": 0.043,
+      "pr": 63.966,
+      "lambda2": 0.562
+    },
+    {
+      "swaps": 2,
+      "mean": 0.789,
+      "sd": 0.076,
+      "pr": 63.965,
+      "lambda2": 0.543
+    },
+    {
+      "swaps": 4,
+      "mean": 0.601,
+      "sd": 0.153,
+      "pr": 63.964,
+      "lambda2": 0.541
+    },
+    {
+      "swaps": 8,
+      "mean": 0.254,
+      "sd": 0.087,
+      "pr": 63.967,
+      "lambda2": 0.564
+    },
+    {
+      "swaps": 16,
+      "mean": 0.034,
+      "sd": 0.069,
+      "pr": 63.965,
+      "lambda2": 0.573
+    },
+    {
+      "swaps": 32,
+      "mean": -0.044,
+      "sd": 0.163,
+      "pr": 63.965,
+      "lambda2": 0.686
+    },
+    {
+      "swaps": 64,
+      "mean": -0.043,
+      "sd": 0.195,
+      "pr": 63.968,
+      "lambda2": 0.729
+    },
+    {
+      "swaps": 128,
+      "mean": 0.078,
+      "sd": 0.053,
+      "pr": 63.963,
+      "lambda2": 0.756
+    }
+  ],
+  "checks": {
+    "all_edge_counts_128": true,
+    "all_degree_sequences_preserved": true,
+    "maximum_relative_norm_drift": 2.446321e-8,
+    "sham_correlations_exactly_one": true,
+    "calculations": 54
+  }
+}
