@@ -1,0 +1,209 @@
+{
+  "experiment": "OMEGA-LIGHT-STATE-AND-ORGANIZATION-CONTROLS-012",
+  "model": {
+    "type": "2D periodic DNLS toy model",
+    "grid": "8x8",
+    "nodes": 64,
+    "edges": 128,
+    "degree": 4,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "formation_steps": 400,
+    "rewire_steps": 240,
+    "recovery_steps": 240,
+    "seeds": 6
+  },
+  "levels": [
+    {
+      "swaps": 0,
+      "recovery": {
+        "corr": 1,
+        "hist": 1,
+        "spatial": 1,
+        "rank": 1,
+        "peak": 1,
+        "trough": 1
+      },
+      "shuffle": {
+        "corr": -0.013,
+        "hist": 1,
+        "spatial": 0.04,
+        "rank": -0.013,
+        "peak": 0.059,
+        "trough": 0.096
+      },
+      "phase": {
+        "corr": -0.002,
+        "hist": 0.802,
+        "spatial": -0.067,
+        "rank": 0.006,
+        "peak": 0.094,
+        "trough": 0.07
+      }
+    },
+    {
+      "swaps": 1,
+      "recovery": {
+        "corr": 0.948,
+        "hist": 0.903,
+        "spatial": 0.982,
+        "rank": 0.926,
+        "peak": 0.425,
+        "trough": 0.756
+      },
+      "shuffle": {
+        "corr": 0.033,
+        "hist": 0.903,
+        "spatial": -0.149,
+        "rank": 0.056,
+        "peak": 0.062,
+        "trough": 0.059
+      },
+      "phase": {
+        "corr": 0.082,
+        "hist": 0.776,
+        "spatial": 0.06,
+        "rank": 0.051,
+        "peak": 0.114,
+        "trough": 0.068
+      }
+    },
+    {
+      "swaps": 2,
+      "recovery": {
+        "corr": 0.849,
+        "hist": 0.9,
+        "spatial": 0.948,
+        "rank": 0.807,
+        "peak": 0.28,
+        "trough": 0.591
+      },
+      "shuffle": {
+        "corr": 0.064,
+        "hist": 0.9,
+        "spatial": -0.02,
+        "rank": 0.047,
+        "peak": 0.057,
+        "trough": 0.138
+      },
+      "phase": {
+        "corr": 0.079,
+        "hist": 0.772,
+        "spatial": -0.106,
+        "rank": 0.102,
+        "peak": 0.086,
+        "trough": 0.159
+      }
+    },
+    {
+      "swaps": 4,
+      "recovery": {
+        "corr": 0.691,
+        "hist": 0.88,
+        "spatial": 0.808,
+        "rank": 0.672,
+        "peak": 0.189,
+        "trough": 0.466
+      },
+      "shuffle": {
+        "corr": 0.045,
+        "hist": 0.88,
+        "spatial": 0.083,
+        "rank": 0.054,
+        "peak": 0.07,
+        "trough": 0.094
+      },
+      "phase": {
+        "corr": 0.034,
+        "hist": 0.788,
+        "spatial": -0.013,
+        "rank": -0.02,
+        "peak": 0.081,
+        "trough": 0.073
+      }
+    },
+    {
+      "swaps": 8,
+      "recovery": {
+        "corr": 0.499,
+        "hist": 0.859,
+        "spatial": 0.644,
+        "rank": 0.5,
+        "peak": 0.153,
+        "trough": 0.325
+      },
+      "shuffle": {
+        "corr": 0.047,
+        "hist": 0.859,
+        "spatial": -0.042,
+        "rank": 0.041,
+        "peak": 0.097,
+        "trough": 0.033
+      },
+      "phase": {
+        "corr": 0.039,
+        "hist": 0.799,
+        "spatial": 0.056,
+        "rank": 0.028,
+        "peak": 0.033,
+        "trough": 0.084
+      }
+    },
+    {
+      "swaps": 16,
+      "recovery": {
+        "corr": 0.253,
+        "hist": 0.86,
+        "spatial": 0.528,
+        "rank": 0.24,
+        "peak": 0.068,
+        "trough": 0.194
+      },
+      "shuffle": {
+        "corr": -0.049,
+        "hist": 0.86,
+        "spatial": -0.053,
+        "rank": -0.026,
+        "peak": 0.094,
+        "trough": 0.038
+      },
+      "phase": {
+        "corr": 0.022,
+        "hist": 0.789,
+        "spatial": 0.016,
+        "rank": 0.034,
+        "peak": 0.083,
+        "trough": 0.068
+      }
+    },
+    {
+      "swaps": 32,
+      "recovery": {
+        "corr": 0.238,
+        "hist": 0.841,
+        "spatial": 0.538,
+        "rank": 0.212,
+        "peak": 0.163,
+        "trough": 0.147
+      },
+      "shuffle": {
+        "corr": 0.1,
+        "hist": 0.841,
+        "spatial": 0.074,
+        "rank": 0.098,
+        "peak": 0.094,
+        "trough": 0.046
+      },
+      "phase": {
+        "corr": 0.058,
+        "hist": 0.799,
+        "spatial": -0.02,
+        "rank": 0.056,
+        "peak": 0.094,
+        "trough": 0.084
+      }
+    }
+  ],
+  "interpretation": "Means across six seeds; per-seed results reproducible with experiment script. Controls distinguish spatial arrangement and phase from histogram similarity."
+}
