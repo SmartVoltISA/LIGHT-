@@ -1,0 +1,138 @@
+{
+  "experiment": "OMEGA-LIGHT-PERTURBATION-RESPONSE-004",
+  "model": "1D periodic focusing DNLS; Strang split-step Fourier",
+  "design": {
+    "n": 128,
+    "coupling": 1,
+    "gamma_nonlinear": 0.25,
+    "gamma_negative_control": 0,
+    "seeds_per_condition": 4,
+    "dt": 0.01,
+    "formation_time": 15,
+    "post_intervention_time": 15,
+    "background_amplitude": 1,
+    "initial_noise_scale": 0.01,
+    "intervention_region_fraction": 0.1,
+    "norm_drift_reference": "immediately after intervention"
+  },
+  "nonlinear_summary": [
+    {
+      "kind": "distributed_noise",
+      "strength": 0.01,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 48.3631,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 0.9938,
+      "final_corr_mean": 0.9806,
+      "max_postkick_norm_drift": 2.82e-14
+    },
+    {
+      "kind": "distributed_noise",
+      "strength": 0.1,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 48.0595,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 0.6753,
+      "final_corr_mean": 0.603,
+      "max_postkick_norm_drift": 2.86e-14
+    },
+    {
+      "kind": "global_phase",
+      "strength": 1,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 48.1763,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 1,
+      "final_corr_mean": 1,
+      "max_postkick_norm_drift": 2.53e-14
+    },
+    {
+      "kind": "local_amplitude",
+      "strength": 0.1,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 40.0539,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 0.375,
+      "final_corr_mean": 0.8058,
+      "max_postkick_norm_drift": 3.67e-14
+    },
+    {
+      "kind": "local_amplitude",
+      "strength": 0.5,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 43.7708,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 0.4741,
+      "final_corr_mean": 0.8915,
+      "max_postkick_norm_drift": 3.45e-14
+    },
+    {
+      "kind": "local_phase",
+      "strength": 0.25,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 45.3204,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 1,
+      "final_corr_mean": 0.8773,
+      "max_postkick_norm_drift": 1.41e-14
+    },
+    {
+      "kind": "local_phase",
+      "strength": 1,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 47.3907,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 1,
+      "final_corr_mean": 0.8638,
+      "max_postkick_norm_drift": 4.15e-14
+    },
+    {
+      "kind": "local_phase",
+      "strength": 2,
+      "formation_pr_mean": 125.9105,
+      "final_pr_mean": 44.9651,
+      "reference_pr_mean": 48.1763,
+      "initial_corr_mean": 1,
+      "final_corr_mean": 0.7696,
+      "max_postkick_norm_drift": 5.62e-14
+    }
+  ],
+  "linear_negative_control_summary": [
+    {
+      "kind": "distributed_noise",
+      "strength": 0.1,
+      "formation_pr_mean": 127.9753,
+      "final_pr_mean": 125.5544,
+      "reference_pr_mean": 127.9744,
+      "initial_corr_mean": 0.1237,
+      "final_corr_mean": 0.176,
+      "max_postkick_norm_drift": 8.54e-14
+    },
+    {
+      "kind": "local_amplitude",
+      "strength": 0.5,
+      "formation_pr_mean": 127.9753,
+      "final_pr_mean": 122.1033,
+      "reference_pr_mean": 127.9744,
+      "initial_corr_mean": 0.0483,
+      "final_corr_mean": 0.0631,
+      "max_postkick_norm_drift": 8.15e-14
+    },
+    {
+      "kind": "local_phase",
+      "strength": 1,
+      "formation_pr_mean": 127.9753,
+      "final_pr_mean": 118.829,
+      "reference_pr_mean": 127.9744,
+      "initial_corr_mean": 1,
+      "final_corr_mean": 0.0609,
+      "max_postkick_norm_drift": 6.79e-14
+    }
+  ],
+  "interpretation": {
+    "supported": "Nonlinear pattern formation occurs in this parameter regime; several perturbations leave substantial density-pattern similarity after subsequent unforced evolution.",
+    "not_supported": "This does not establish universal structural resilience, exact restoration, or physical-vacuum/light self-organization."
+  },
+  "nonlinear_runs": [],
+  "linear_negative_control_runs": []
+}
