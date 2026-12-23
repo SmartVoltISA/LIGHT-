@@ -1,0 +1,214 @@
+{
+  "experiment": "OMEGA-LIGHT-STRUCTURE-RECOVERY-017",
+  "date": "2026-12-23",
+  "protocol": {
+    "runs": 72,
+    "seeds": 12,
+    "modes": [
+      "damaged",
+      "random",
+      "local",
+      "memory",
+      "global",
+      "multilevel"
+    ],
+    "nodes": 64,
+    "edges": 128,
+    "degree": 4,
+    "formation_steps": 250,
+    "damage_swaps": 12,
+    "damage_evolution_steps": 100,
+    "adaptation_swaps": 24,
+    "steps_per_swap": 15,
+    "candidate_proposals": 40,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "matched_damage_per_seed": true,
+    "original_topology_exposed_to_recovery": false
+  },
+  "summary": {
+    "damaged": {
+      "state_corr": -0.09783,
+      "sd_state_corr": 0.1923,
+      "spatial_autocorr_corr": 0.86248,
+      "hist_similarity": 0.50781,
+      "pr_abs_error": 2.37173
+    },
+    "random": {
+      "state_corr": -0.05452,
+      "sd_state_corr": 0.12694,
+      "spatial_autocorr_corr": 0.44954,
+      "hist_similarity": 0.50521,
+      "pr_abs_error": 2.76642
+    },
+    "local": {
+      "state_corr": -0.09001,
+      "sd_state_corr": 0.16495,
+      "spatial_autocorr_corr": 0.62978,
+      "hist_similarity": 0.47917,
+      "pr_abs_error": 3.41915
+    },
+    "memory": {
+      "state_corr": -0.03194,
+      "sd_state_corr": 0.15717,
+      "spatial_autocorr_corr": 0.62887,
+      "hist_similarity": 0.52083,
+      "pr_abs_error": 3.01275
+    },
+    "global": {
+      "state_corr": -0.06896,
+      "sd_state_corr": 0.18141,
+      "spatial_autocorr_corr": 0.61939,
+      "hist_similarity": 0.50521,
+      "pr_abs_error": 4.01803
+    },
+    "multilevel": {
+      "state_corr": -0.04639,
+      "sd_state_corr": 0.267,
+      "spatial_autocorr_corr": 0.85024,
+      "hist_similarity": 0.50781,
+      "pr_abs_error": 3.12359
+    }
+  },
+  "paired_bootstrap_vs_damaged": {
+    "random": {
+      "state_corr": {
+        "mean_diff": 0.04331,
+        "ci95": [
+          -0.08401,
+          0.17287
+        ],
+        "positive_seeds": 7
+      },
+      "spatial_autocorr_corr": {
+        "mean_diff": -0.41294,
+        "ci95": [
+          -0.59134,
+          -0.2411
+        ],
+        "positive_seeds": 1
+      },
+      "hist_similarity": {
+        "mean_diff": -0.0026,
+        "ci95": [
+          -0.08333,
+          0.07031
+        ],
+        "positive_seeds": 6
+      }
+    },
+    "local": {
+      "state_corr": {
+        "mean_diff": 0.00782,
+        "ci95": [
+          -0.07908,
+          0.08255
+        ],
+        "positive_seeds": 8
+      },
+      "spatial_autocorr_corr": {
+        "mean_diff": -0.23269,
+        "ci95": [
+          -0.41119,
+          -0.07556
+        ],
+        "positive_seeds": 3
+      },
+      "hist_similarity": {
+        "mean_diff": -0.02865,
+        "ci95": [
+          -0.09896,
+          0.04687
+        ],
+        "positive_seeds": 4
+      }
+    },
+    "memory": {
+      "state_corr": {
+        "mean_diff": 0.06589,
+        "ci95": [
+          -0.03724,
+          0.15916
+        ],
+        "positive_seeds": 8
+      },
+      "spatial_autocorr_corr": {
+        "mean_diff": -0.2336,
+        "ci95": [
+          -0.4019,
+          -0.07755
+        ],
+        "positive_seeds": 4
+      },
+      "hist_similarity": {
+        "mean_diff": 0.01302,
+        "ci95": [
+          -0.05469,
+          0.07812
+        ],
+        "positive_seeds": 5
+      }
+    },
+    "global": {
+      "state_corr": {
+        "mean_diff": 0.02887,
+        "ci95": [
+          -0.0662,
+          0.12266
+        ],
+        "positive_seeds": 8
+      },
+      "spatial_autocorr_corr": {
+        "mean_diff": -0.24308,
+        "ci95": [
+          -0.4612,
+          -0.05511
+        ],
+        "positive_seeds": 4
+      },
+      "hist_similarity": {
+        "mean_diff": -0.0026,
+        "ci95": [
+          -0.07292,
+          0.07031
+        ],
+        "positive_seeds": 4
+      }
+    },
+    "multilevel": {
+      "state_corr": {
+        "mean_diff": 0.05144,
+        "ci95": [
+          -0.07085,
+          0.17218
+        ],
+        "positive_seeds": 7
+      },
+      "spatial_autocorr_corr": {
+        "mean_diff": -0.01224,
+        "ci95": [
+          -0.09163,
+          0.06705
+        ],
+        "positive_seeds": 7
+      },
+      "hist_similarity": {
+        "mean_diff": 0,
+        "ci95": [
+          -0.05729,
+          0.05208
+        ],
+        "positive_seeds": 7
+      }
+    }
+  },
+  "integrity": {
+    "runs": 72,
+    "max_relative_norm_drift": 2.478518226945e-8,
+    "degree_sequence_preserved": true,
+    "edge_count_128": true,
+    "adaptive_modes_24_swaps": true
+  },
+  "caveat": "Summary data and paired bootstrap are exploratory; only 12 seeds, one model regime."
+}
