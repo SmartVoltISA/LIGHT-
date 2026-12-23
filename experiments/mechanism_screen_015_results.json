@@ -1,0 +1,205 @@
+{
+  "experiment": "OMEGA-LIGHT-MECHANISM-SCREEN-015",
+  "date": "2026-12-23",
+  "model": {
+    "type": "2D periodic focusing DNLS toy network",
+    "nodes": 64,
+    "edges": 128,
+    "degree": 4,
+    "coupling": 1,
+    "gamma": 0.25,
+    "integrator": "RK4",
+    "dt": 0.01,
+    "formation_steps": 250,
+    "history_window": 30,
+    "swaps": 24,
+    "steps_per_swap": 25,
+    "candidate_swaps_per_decision": 30,
+    "seeds": 8
+  },
+  "metric": "Pearson correlation of final site intensity against same-seed fixed-topology reference",
+  "summary": {
+    "fixed": {
+      "mean": 1,
+      "sd": 0,
+      "per_seed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "instant": {
+      "mean": 0.3981389067,
+      "sd": 0.2628875873,
+      "per_seed": [
+        0.1736265318,
+        -0.0977826949,
+        0.3453302313,
+        0.5765593966,
+        0.3990250654,
+        0.731058371,
+        0.5915023442,
+        0.4657920079
+      ]
+    },
+    "temporal_I": {
+      "mean": 0.201829842,
+      "sd": 0.240354785,
+      "per_seed": [
+        0.0545539398,
+        0.4314793882,
+        0.3624768857,
+        -0.0180350049,
+        0.3249618195,
+        0.1504045307,
+        0.4960931418,
+        -0.1872959649
+      ]
+    },
+    "combined": {
+      "mean": 0.1816107904,
+      "sd": 0.1457447389,
+      "per_seed": [
+        0.4547492575,
+        0.2519896578,
+        0.0771230601,
+        0.0804074226,
+        0.0703316991,
+        0.2772501784,
+        0.023105038,
+        0.2179300094
+      ]
+    },
+    "random": {
+      "mean": 0.0987411683,
+      "sd": 0.1641612522,
+      "per_seed": [
+        0.0477221836,
+        0.1063756948,
+        -0.1301856235,
+        -0.0295379629,
+        0.37188646499,
+        0.2673823579,
+        0.1594493863,
+        -0.0031631548
+      ]
+    },
+    "phase_lock": {
+      "mean": 0.0977592998,
+      "sd": 0.0904326876,
+      "per_seed": [
+        0.0146723849,
+        0.0293772674,
+        0.191972931,
+        0.187419447,
+        0.1220110293,
+        0.0558294155,
+        -0.0242711863,
+        0.2050631098
+      ]
+    },
+    "phase_rate": {
+      "mean": 0.0666133083,
+      "sd": 0.180540039,
+      "per_seed": [
+        0.1240420522,
+        -0.0698564245,
+        0.0381493736,
+        0.2837138696,
+        0.0280783944,
+        -0.0742933552,
+        0.3608808242,
+        -0.1578082675
+      ]
+    },
+    "anti": {
+      "mean": 0.0529126231,
+      "sd": 0.1357952238,
+      "per_seed": [
+        0.059486935,
+        -0.1103399431,
+        0.2129612355,
+        -0.0562961228,
+        0.1144500275,
+        -0.0387289662,
+        0.2682278008,
+        -0.0264599817
+      ]
+    }
+  },
+  "paired_bootstrap": {
+    "instant_minus_random": {
+      "mean_difference": 0.2993977384,
+      "ci95": [
+        0.1080171353,
+        0.4709555668
+      ],
+      "positive_seeds": 7,
+      "n": 8
+    },
+    "temporal_I_minus_random": {
+      "mean_difference": 0.1030886737,
+      "ci95": [
+        -0.0463861866,
+        0.2670315485
+      ],
+      "positive_seeds": 5,
+      "n": 8
+    },
+    "phase_rate_minus_random": {
+      "mean_difference": -0.03212785995,
+      "ci95": [
+        -0.1933125056,
+        0.1327860952
+      ],
+      "positive_seeds": 4,
+      "n": 8
+    },
+    "phase_lock_minus_random": {
+      "mean_difference": -0.0009818685,
+      "ci95": [
+        -0.1403133186,
+        0.1434091148
+      ],
+      "positive_seeds": 3,
+      "n": 8
+    },
+    "combined_minus_random": {
+      "mean_difference": 0.0828696221,
+      "ci95": [
+        -0.0667688959,
+        0.2228989708
+      ],
+      "positive_seeds": 6,
+      "n": 8
+    },
+    "instant_minus_phase_lock": {
+      "mean_difference": 0.3003796068,
+      "ci95": [
+        0.1295571195,
+        0.4724928516
+      ],
+      "positive_seeds": 7,
+      "n": 8
+    }
+  },
+  "integrity": {
+    "runs": 64,
+    "max_relative_norm_drift": 6.7593707040613e-8,
+    "all_edge_counts_128": true,
+    "all_degree_sequences_preserved": true,
+    "all_rewired_modes_24_accepted_swaps": true
+  },
+  "limitations": [
+    "8 seeds only; exploratory",
+    "one graph size, initial-condition family, coupling and nonlinearity",
+    "similarity to fixed reference is not a universal organization metric",
+    "adaptation objective and evaluation metric differ",
+    "no independent physical data; DNLS toy model"
+  ]
+}
