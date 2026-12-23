@@ -1,0 +1,137 @@
+{
+  "experiment": "OMEGA-LIGHT-CAUSAL-EDGE-UTILITY-019",
+  "date": "2026-12-23",
+  "protocol": {
+    "seeds": 12,
+    "primary_interventions": 288,
+    "duration_sensitivity_interventions": 432,
+    "edges_per_group_per_seed": 8,
+    "groups": [
+      "low_predictive",
+      "random",
+      "high_predictive"
+    ],
+    "main_duration_steps": 30,
+    "sensitivity_steps": [
+      10,
+      60
+    ],
+    "formation_steps": 300,
+    "restore_steps": 30,
+    "model": "2D periodic 8x8 focusing DNLS; 64 nodes, 128 edges, degree 4; gamma 0.25; C=1; RK4 dt=0.01",
+    "utility": "0.5 positive symmetrized lag-one predictive association + 0.5 positive correlation of intensity increments",
+    "reference": "intact topology at matched elapsed time"
+  },
+  "summary": {
+    "low_predictive": {
+      "causal_damage": 0.001574614239,
+      "sd": 0.001114003698,
+      "post_restore_residual": 0.0052232601,
+      "n": 96
+    },
+    "random": {
+      "causal_damage": 0.001719877178,
+      "sd": 0.002121941999,
+      "post_restore_residual": 0.005885150966,
+      "n": 96
+    },
+    "high_predictive": {
+      "causal_damage": 0.003459435355,
+      "sd": 0.003730677508,
+      "post_restore_residual": 0.013595986982,
+      "n": 96
+    }
+  },
+  "paired_bootstrap": {
+    "causal_damage": {
+      "high_minus_random": {
+        "mean": 0.001739558177,
+        "ci95": [
+          0.000750767152,
+          0.002597231255
+        ],
+        "positive_seeds": 10
+      },
+      "high_minus_low": {
+        "mean": 0.001884821116,
+        "ci95": [
+          0.001047968372,
+          0.002654016219
+        ],
+        "positive_seeds": 10
+      },
+      "random_minus_low": {
+        "mean": 0.000145262939,
+        "ci95": [
+          -0.000243094064,
+          0.00054897911
+        ],
+        "positive_seeds": 6
+      }
+    },
+    "post_restore_residual": {
+      "high_minus_random": {
+        "mean": 0.007710836016,
+        "ci95": [
+          0.003664042183,
+          0.011210674746
+        ],
+        "positive_seeds": 10
+      },
+      "high_minus_low": {
+        "mean": 0.008372726882,
+        "ci95": [
+          0.004961285894,
+          0.011514626524
+        ],
+        "positive_seeds": 11
+      },
+      "random_minus_low": {
+        "mean": 0.000661890866,
+        "ci95": [
+          -0.000977586673,
+          0.002416782229
+        ],
+        "positive_seeds": 5
+      }
+    }
+  },
+  "duration_sensitivity": {
+    "10": {
+      "low_predictive": {
+        "causal_damage": 0.0000475143,
+        "post_restore_residual": 0.0001918677
+      },
+      "random": {
+        "causal_damage": 0.000047285,
+        "post_restore_residual": 0.0002110399
+      },
+      "high_predictive": {
+        "causal_damage": 0.0000620126,
+        "post_restore_residual": 0.0003890611
+      }
+    },
+    "60": {
+      "low_predictive": {
+        "causal_damage": 0.0093536509,
+        "post_restore_residual": 0.052172898
+      },
+      "random": {
+        "causal_damage": 0.0113876634,
+        "post_restore_residual": 0.0415044797
+      },
+      "high_predictive": {
+        "causal_damage": 0.0251534974,
+        "post_restore_residual": 0.067968578
+      }
+    }
+  },
+  "integrity": {
+    "runs_main": 288,
+    "runs_duration_sensitivity": 432,
+    "max_relative_norm_drift": 3.468833713933863e-9,
+    "edge_count": 128,
+    "nodes": 64,
+    "degree": 4
+  }
+}
