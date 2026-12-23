@@ -1,0 +1,21 @@
+{
+ "experiment":"OMEGA-LIGHT-RELATION-UTILITY-018","date":"2026-12-23",
+ "protocol":{"seeds":8,"runs":48,"nodes":64,"edges":128,"degree":4,"gamma":0.25,"coupling":1.0,"dt":0.01,"formation_steps":180,"history_snapshots":81,"damage_swaps":12,"damage_steps":100,"recovery_swaps":16,"steps_per_swap":10,"candidate_proposals":25},
+ "reference":"Intact-topology reference advanced by 260 post-formation steps: 100 damage-period + 160 recovery-period steps (matched elapsed time).",
+ "method":"Utility memory learned before damage: symmetric lag-one standardized intensity prediction (75%) plus positive correlation of intensity changes (25%). Recovery has no access to original edge list.",
+ "summary":{
+  "damaged":{"state_corr_mean":0.36094,"state_corr_sd":0.19586,"spatial_corr_mean":0.78784,"spatial_corr_sd":0.24228,"pr_abs_error_mean":10.84468},
+  "random":{"state_corr_mean":0.23269,"state_corr_sd":0.11886,"spatial_corr_mean":0.76891,"spatial_corr_sd":0.27882,"pr_abs_error_mean":10.70855},
+  "local":{"state_corr_mean":0.30426,"state_corr_sd":0.17262,"spatial_corr_mean":0.78772,"spatial_corr_sd":0.25859,"pr_abs_error_mean":10.71974},
+  "co_memory":{"state_corr_mean":0.26978,"state_corr_sd":0.15536,"spatial_corr_mean":0.89984,"spatial_corr_sd":0.07212,"pr_abs_error_mean":11.33523},
+  "utility_memory":{"state_corr_mean":0.31629,"state_corr_sd":0.09718,"spatial_corr_mean":0.80328,"spatial_corr_sd":0.14932,"pr_abs_error_mean":11.56455},
+  "anti_utility":{"state_corr_mean":0.28807,"state_corr_sd":0.16560,"spatial_corr_mean":0.58084,"spatial_corr_sd":0.46314,"pr_abs_error_mean":11.64115}},
+ "paired_bootstrap_vs_damaged":{
+  "random":{"state_corr":{"mean_diff":-0.12825,"ci95":[-0.20653,-0.04067],"positive_seeds":1},"spatial_corr":{"mean_diff":-0.01893,"ci95":[-0.27446,0.22624],"positive_seeds":5}},
+  "local":{"state_corr":{"mean_diff":-0.05668,"ci95":[-0.09548,-0.02377],"positive_seeds":1},"spatial_corr":{"mean_diff":-0.00011,"ci95":[-0.10170,0.12943],"positive_seeds":2}},
+  "co_memory":{"state_corr":{"mean_diff":-0.09116,"ci95":[-0.16283,-0.01528],"positive_seeds":1},"spatial_corr":{"mean_diff":0.11200,"ci95":[-0.03408,0.31446],"positive_seeds":3}},
+  "utility_memory":{"state_corr":{"mean_diff":-0.04466,"ci95":[-0.11412,0.02146],"positive_seeds":2},"spatial_corr":{"mean_diff":0.01544,"ci95":[-0.09665,0.14645],"positive_seeds":3}},
+  "anti_utility":{"state_corr":{"mean_diff":-0.07287,"ci95":[-0.12856,-0.01955],"positive_seeds":2},"spatial_corr":{"mean_diff":-0.20700,"ci95":[-0.57324,0.09638],"positive_seeds":2}}},
+ "integrity":{"runs":48,"max_relative_norm_drift":8.94e-9,"all_edge_counts_128":true,"all_degrees_4":true,"all_recovery_swaps_16":true},
+ "limitations":["8 seeds, one graph size and one DNLS parameter regime","sampled candidate swaps","predictive association is not causal utility","toy model, not physical vacuum evidence"]
+}
