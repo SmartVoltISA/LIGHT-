@@ -1,4 +1,9 @@
+import sys
 import unittest
+from pathlib import Path
+
+# Keep the repository's experiments/ and tests/ folders independently runnable.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments"))
 from discrete_to_continuum_wave_001 import compare, run
 
 
