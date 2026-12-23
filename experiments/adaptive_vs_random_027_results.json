@@ -1,0 +1,62 @@
+{
+  "experiment": "OMEGA-LIGHT-ADAPTIVE-VS-RANDOM-027",
+  "model": "2D periodic DNLS 8x8; 64 nodes; 128 edges; gamma=.25; dt=.01; RK4",
+  "train_cases": 8,
+  "heldout_cases": 16,
+  "adaptive_candidates_per_round": 5,
+  "adaptive_rounds": 3,
+  "random_graphs": 12,
+  "rewiring": "3 degree-preserving double-edge swaps; all nodes retain degree 4",
+  "metric": "Mean of intensity-pattern absolute Pearson correlation and global-phase-invariant complex-state overlap at steps 30,75,150",
+  "adaptive_train_trace": [
+    {
+      "round": 1,
+      "train_means": {
+        "30": 0.999759902935368,
+        "75": 0.9964738529432304,
+        "150": 0.9776275405396617
+      }
+    },
+    {
+      "round": 2,
+      "train_means": {
+        "30": 0.9997458381718706,
+        "75": 0.9961985097402037,
+        "150": 0.974546210610282
+      }
+    },
+    {
+      "round": 3,
+      "train_means": {
+        "30": 0.9990996558850025,
+        "75": 0.993135515324408,
+        "150": 0.9529769491170401
+      }
+    }
+  ],
+  "horizon_summary": {
+    "30": {
+      "random_mean": 0.9925104311517439,
+      "random_sd": 0.002873590686000054,
+      "random_worst_case_min": 0.9404575863462097,
+      "adaptive_mean": 0.9991184399487566,
+      "adaptive_min": 0.9958540169566457
+    },
+    "75": {
+      "random_mean": 0.9561179413216688,
+      "random_sd": 0.011556186460411417,
+      "random_worst_case_min": 0.8037205323654102,
+      "adaptive_mean": 0.9920271820979308,
+      "adaptive_min": 0.9715069867333891
+    },
+    "150": {
+      "random_mean": 0.8900622982324293,
+      "random_sd": 0.016551936155679882,
+      "random_worst_case_min": 0.6630708023467837,
+      "adaptive_mean": 0.9540714413088662,
+      "adaptive_min": 0.8546373584855784
+    }
+  },
+  "conclusion": "On this small held-out sample, the selected adaptive graph outperformed the mean of 12 random rewired graphs at all three horizons, with the largest gap at 150 steps. This is preliminary because adaptive and random search budgets differ.",
+  "limitations": "8 training cases, 16 held-out cases, four fixed templates; 5 adaptive candidates per round vs 12 random graphs; not compute-budget matched; toy DNLS only."
+}
