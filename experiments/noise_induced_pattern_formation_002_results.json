@@ -1,0 +1,107 @@
+{
+  "experiment": "OMEGA-LIGHT-NOISE-STRUCTURE-002",
+  "execution_date": "2026-12-23",
+  "model": "1D periodic focusing discrete nonlinear Schrodinger ring",
+  "parameters": {
+    "sites": 256,
+    "coupling": 1,
+    "dt": 0.005,
+    "total_time": 100,
+    "gamma_values": [
+      0,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "initial_condition": "uniform complex background plus 1% distributed complex Gaussian noise",
+    "localized_initial_pulse": false,
+    "integrator": "Strang split-step Fourier"
+  },
+  "summary": [
+    {
+      "gamma": 0,
+      "seeds": 6,
+      "late_mean_effective_participation": 255.95098651259423,
+      "late_std_across_seeds": 0.003374379291967976,
+      "late_mean_max_site_fraction": 0.004060767923038931,
+      "max_norm_error": 1.4841816664556973e-10
+    },
+    {
+      "gamma": 0.25,
+      "seeds": 6,
+      "late_mean_effective_participation": 55.32264452323841,
+      "late_std_across_seeds": 4.94066247191391,
+      "late_mean_max_site_fraction": 0.0517677721972733,
+      "max_norm_error": 5.820766091346741e-11
+    },
+    {
+      "gamma": 0.5,
+      "seeds": 6,
+      "late_mean_effective_participation": 59.95496493943406,
+      "late_std_across_seeds": 1.9440225625592162,
+      "late_mean_max_site_fraction": 0.036828600933718064,
+      "max_norm_error": 1.1868905858136714e-10
+    },
+    {
+      "gamma": 1,
+      "seeds": 6,
+      "late_mean_effective_participation": 76.86897110603275,
+      "late_std_across_seeds": 1.1046854037790286,
+      "late_mean_max_site_fraction": 0.02689161156997118,
+      "max_norm_error": 1.5086243365658447e-10
+    },
+    {
+      "gamma": 2,
+      "seeds": 6,
+      "late_mean_effective_participation": 103.54262135318163,
+      "late_std_across_seeds": 0.542368814227503,
+      "max_norm_error": 1.6922285794862546e-10
+    },
+    {
+      "gamma": 4,
+      "seeds": 6,
+      "late_mean_effective_participation": 134.42122853290672,
+      "late_std_across_seeds": 0.8892458241438481,
+      "max_norm_error": 1.608100319273502e-10
+    },
+    {
+      "gamma": 6,
+      "seeds": 6,
+      "late_mean_effective_participation": 154.59848816811797,
+      "late_std_across_seeds": 0.6524051734468018,
+      "max_norm_error": 1.5830892152735032e-10
+    }
+  ],
+  "time_step_sensitivity_gamma_025_seed0": [
+    {
+      "dt": 0.01,
+      "late_mean_effective_participation": 54.622728590976685
+    },
+    {
+      "dt": 0.005,
+      "late_mean_effective_participation": 53.70414585793625
+    },
+    {
+      "dt": 0.0025,
+      "late_mean_effective_participation": 53.85131825216473
+    }
+  ],
+  "interpretation": "Weak distributed noise evolves into a reproducible non-uniform spatial pattern for focusing DNLS at gamma 0.25-0.5, while the linear control remains nearly uniform. This is model-level pattern formation, not physical vacuum validation.",
+  "limitations": [
+    "Explicit focusing nonlinearity",
+    "Finite-amplitude uniform background, not vacuum",
+    "No proof of long-term stable solitons",
+    "One-dimensional ring and finite parameter scan"
+  ]
+}
