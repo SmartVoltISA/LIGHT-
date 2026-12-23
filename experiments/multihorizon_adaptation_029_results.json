@@ -1,0 +1,97 @@
+{
+  "experiment": "OMEGA-LIGHT-MULTIHORIZON-ADAPTATION-029",
+  "model": "2D periodic DNLS 8x8; 64 nodes; 128 edges; RK4 dt=.01",
+  "training_cases": 8,
+  "heldout_cases": 48,
+  "candidate_pool": 20,
+  "swaps_per_candidate": 4,
+  "same_candidate_evaluation_budget": 20,
+  "selection": {
+    "short_horizon_candidate": 10,
+    "long_horizon_candidate": 10,
+    "multi_horizon_candidate": 10,
+    "random_unselected_candidate": 0
+  },
+  "selected_test_results": {
+    "short": {
+      "candidate_index": 10,
+      "means": {
+        "30": 0.9760314401164134,
+        "100": 0.932246415522418,
+        "200": 0.8121807392439774
+      },
+      "mins": {
+        "30": 0.833780167141688,
+        "100": 0.8601188042201143,
+        "200": 0.4926716661646991
+      }
+    },
+    "long": {
+      "candidate_index": 10,
+      "means": {
+        "30": 0.9760314401164134,
+        "100": 0.932246415522418,
+        "200": 0.8121807392439774
+      },
+      "mins": {
+        "30": 0.833780167141688,
+        "100": 0.8601188042201143,
+        "200": 0.4926716661646991
+      }
+    },
+    "multi": {
+      "candidate_index": 10,
+      "means": {
+        "30": 0.9760314401164134,
+        "100": 0.932246415522418,
+        "200": 0.8121807392439774
+      },
+      "mins": {
+        "30": 0.833780167141688,
+        "100": 0.8601188042201143,
+        "200": 0.4926716661646991
+      }
+    },
+    "random_unselected": {
+      "candidate_index": 0,
+      "means": {
+        "30": 0.9651514915120765,
+        "100": 0.895529001933394,
+        "200": 0.7673612486970494
+      },
+      "mins": {
+        "30": 0.8416394404931855,
+        "100": 0.7756485688173711,
+        "200": 0.5409178744148823
+      }
+    }
+  },
+  "random_pool_test_distribution": {
+    "30": {
+      "mean": 0.9710222644683644,
+      "sd": 0.010125909907868642,
+      "best": 0.9857880569654386,
+      "worst": 0.9549100445881136,
+      "multi_selected": 0.9760314401164134,
+      "multi_selected_min": 0.833780167141688
+    },
+    "100": {
+      "mean": 0.9089799724423482,
+      "sd": 0.02425127006447022,
+      "best": 0.949782535299207,
+      "worst": 0.8665236592062815,
+      "multi_selected": 0.932246415522418,
+      "multi_selected_min": 0.8601188042201143
+    },
+    "200": {
+      "mean": 0.8150740025501108,
+      "sd": 0.0322462550107508,
+      "best": 0.876915635079742,
+      "worst": 0.7536015055243542,
+      "multi_selected": 0.8121807392439774,
+      "multi_selected_min": 0.4926716661646991
+    }
+  },
+  "conclusion": "The same candidate (index 10) won short-, long-, and multi-horizon mean-based training selection. On held-out scenarios it beat the unselected random candidate and exceeded the 20-candidate pool mean at 30 and 100 steps, but fell slightly below the pool mean at 200 steps. The worst-case held-out score at 200 steps was poor (0.4927). Multi-horizon mean selection did not ensure worst-case robustness.",
+  "limitations": "20 candidates from one random pool; 8 training and 48 held-out cases; four new templates and two gamma/two coupling settings; selected candidate may overfit training objective. DNLS toy model only."
+}
