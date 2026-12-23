@@ -42,7 +42,7 @@
       "gamma": 2,
       "seeds": 8,
       "late_mean_participation_ratio": 139.8756972776892,
-      "late_std_across_seeds": 0.203830832,
+      "late_std_across_seeds": 0.20383034841828557,
       "late_mean_max_site_fraction": 0.017736867652989305,
       "max_normalized_energy_drift": 0.000022548389604870486,
       "max_norm_error": 7.73159314348959e-13
