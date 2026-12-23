@@ -1,0 +1,70 @@
+{
+  "experiment": "OMEGA-LIGHT-HETEROGENEOUS-REWIRING-011",
+  "model": {
+    "type": "2D periodic DNLS toy model",
+    "side": 8,
+    "nodes": 64,
+    "edges": 128,
+    "degree": 4,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "formation_steps": 500,
+    "rewired_steps": 300,
+    "restored_topology_steps": 300,
+    "seeds": 8,
+    "initial_state": "two separated smooth Gaussian amplitude peaks plus small complex noise"
+  },
+  "summary": [
+    {
+      "swaps": 0,
+      "state": 1,
+      "hist": 1,
+      "spatial": 1,
+      "pr_rel_error": 0
+    },
+    {
+      "swaps": 1,
+      "state": 0.87658,
+      "hist": 0.87915,
+      "spatial": 0.88243,
+      "pr_rel_error": 0.02624
+    },
+    {
+      "swaps": 2,
+      "state": 0.7708,
+      "hist": 0.8824,
+      "spatial": 0.78462,
+      "pr_rel_error": 0.0465
+    },
+    {
+      "swaps": 4,
+      "state": 0.65757,
+      "hist": 0.82625,
+      "spatial": 0.71693,
+      "pr_rel_error": 0.09779
+    },
+    {
+      "swaps": 8,
+      "state": 0.44017,
+      "hist": 0.84476,
+      "spatial": 0.59093,
+      "pr_rel_error": 0.09587
+    },
+    {
+      "swaps": 16,
+      "state": 0.42068,
+      "hist": 0.84328,
+      "spatial": 0.63685,
+      "pr_rel_error": 0.1279
+    },
+    {
+      "swaps": 32,
+      "state": 0.01696,
+      "hist": 0.86292,
+      "spatial": 0.24774,
+      "pr_rel_error": 0.12388
+    }
+  ],
+  "note": "Full per-seed results are reproducible by running experiments/heterogeneous_rewiring_011.py. Summary values are means over 8 seeds."
+}
