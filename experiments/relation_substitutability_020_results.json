@@ -1,0 +1,31 @@
+{
+  "experiment": "OMEGA-LIGHT-RELATION-SUBSTITUTABILITY-020",
+  "date": "2026-12-23",
+  "model": "2D periodic DNLS, 8x8, 64 nodes, 128 edges, degree 4, gamma .25, dt .01",
+  "protocol": "8 seeds at 30 steps; 16 seeds at 60 steps; 300 candidate swaps sampled per seed; outcome is Pearson correlation of final intensity vectors vs intact graph.",
+  "steps30": {
+    "remove": 0.9982583,
+    "best_single": 0.9950702,
+    "random_single": 0.9973553,
+    "two_swap": 0.9929081,
+    "best_minus_random": -0.0022851,
+    "wilcoxon_p": 0.640625
+  },
+  "steps60": {
+    "remove": 0.9727078,
+    "best_single": 0.9523054,
+    "random_single": 0.9716419,
+    "two_swap": 0.9313306,
+    "best_minus_random": -0.0193365,
+    "wilcoxon_p": 0.5618896,
+    "two_swap_minus_best": -0.0209748,
+    "two_swap_wilcoxon_p": 0.0064065
+  },
+  "limitations": [
+    "single toy model",
+    "bounded random search, not exhaustive",
+    "historical intensity correlation is a proxy, not functional equivalence",
+    "final intensity-only metric ignores phase and full trajectory",
+    "two-swap condition is generic rewiring, not designed compensation"
+  ]
+}
