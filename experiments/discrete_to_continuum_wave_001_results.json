@@ -1,0 +1,55 @@
+{
+  "experiment": "OMEGA-LIGHT-DISCRETE-CONTINUUM-001",
+  "execution_status": "executed in ChatGPT Python runtime during 2026-12-23 session",
+  "parameters": {
+    "lattice_sites": 4096,
+    "domain_length": 200,
+    "lattice_spacing": 0.048828125,
+    "wave_speed": 1,
+    "comparison_time": 20,
+    "initial_condition": "periodic Gaussian displacement; zero initial velocity",
+    "widths_in_lattice_spacings": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "comparison_metric": "relative L2 norm between lattice and continuum displacement profiles"
+  },
+  "measurements": [
+    {
+      "width_in_lattice_spacings": 2,
+      "relative_l2_error_percent": 84.023886,
+      "peak_amplitude_error_percent": 35.866421
+    },
+    {
+      "width_in_lattice_spacings": 4,
+      "relative_l2_error_percent": 30.81618,
+      "peak_amplitude_error_percent": 8.151799
+    },
+    {
+      "width_in_lattice_spacings": 8,
+      "relative_l2_error_percent": 4.543248,
+      "peak_amplitude_error_percent": 0.218114
+    },
+    {
+      "width_in_lattice_spacings": 16,
+      "relative_l2_error_percent": 0.570411,
+      "peak_amplitude_error_percent": 0.005213
+    },
+    {
+      "width_in_lattice_spacings": 32,
+      "relative_l2_error_percent": 0.071315,
+      "peak_amplitude_error_percent": 0.002156
+    }
+  ],
+  "interpretation": "For broader initial disturbances relative to lattice spacing, the discrete nearest-neighbour model increasingly agrees with the continuum wave-equation model at t=20.",
+  "limitations": [
+    "Linear one-dimensional harmonic lattice only.",
+    "Continuum model is the long-wavelength approximation of the selected lattice model; this does not independently establish physical discreteness.",
+    "No nonlinear self-organization or emergence of stable matter structures was tested.",
+    "No empirical physical data were used.",
+    "The numerical result does not establish a fundamental theory of light, vacuum, matter, or spacetime."
+  ]
+}
