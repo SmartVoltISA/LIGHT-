@@ -1,0 +1,71 @@
+{
+  "experiment": "OMEGA-LIGHT-ROBUST-SELECTION-030",
+  "candidate_count": 20,
+  "training_cases": 8,
+  "heldout_cases": 48,
+  "selection_indices": {
+    "mean": 10,
+    "worst_case": 10,
+    "robust_compromise": 0
+  },
+  "heldout_selected": {
+    "mean": {
+      "candidate": 10,
+      "mean_by_horizon": {
+        "30": 0.9760314401164134,
+        "100": 0.932246415522418,
+        "200": 0.8121807392439774
+      },
+      "min_by_horizon": {
+        "30": 0.833780167141688,
+        "100": 0.8601188042201143,
+        "200": 0.4926716661646991
+      },
+      "q10_all": 0.7432552485359215,
+      "minimum_all": 0.4926716661646991,
+      "sd_all": 0.11895274637555762
+    },
+    "worst_case": {
+      "candidate": 10,
+      "mean_by_horizon": {
+        "30": 0.9760314401164134,
+        "100": 0.932246415522418,
+        "200": 0.8121807392439774
+      },
+      "min_by_horizon": {
+        "30": 0.833780167141688,
+        "100": 0.8601188042201143,
+        "200": 0.4926716661646991
+      },
+      "q10_all": 0.7432552485359215,
+      "minimum_all": 0.4926716661646991,
+      "sd_all": 0.11895274637555762
+    },
+    "robust_compromise": {
+      "candidate": 0,
+      "mean_by_horizon": {
+        "30": 0.9651514915120765,
+        "100": 0.895529001933394,
+        "200": 0.7673612486970494
+      },
+      "min_by_horizon": {
+        "30": 0.8416394404931855,
+        "100": 0.7756485688173711,
+        "200": 0.5409178744148823
+      },
+      "q10_all": 0.6990386671647781,
+      "minimum_all": 0.5409178744148823,
+      "sd_all": 0.12114476153425709
+    }
+  },
+  "train_test_rank_correlations": {
+    "q10": 0.4232300077450054,
+    "worst": -0.023538949662092943,
+    "mean": 0.30228670987353523
+  },
+  "test_best_by_q10_candidate": 8,
+  "test_best_by_min_candidate": 1,
+  "test_best_q10": 0.8537505966474025,
+  "test_best_min": 0.7943168746687566,
+  "interpretation": "The worst-case training objective selected the same candidate as mean maximization. The robust compromise selected another candidate, but it did not improve the held-out 10th percentile; it did improve the absolute minimum slightly. Training worst-case ranking had essentially zero correlation with held-out worst-case ranking. Robust selection did not generalize reliably."
+}
