@@ -1,0 +1,74 @@
+{
+  "experiment": "OMEGA-LIGHT-TEMPORAL-EDGE-INFLUENCE-031",
+  "model": "2D periodic DNLS 8x8; 64 nodes; 128 edges; RK4 dt=.01; training gamma=.25, C=.7/1.4; test gamma=.15/.35, C=.5/1.8",
+  "probe_edges": 24,
+  "training_cases": 8,
+  "test_cases": 12,
+  "windows": {
+    "early": [
+      0,
+      30
+    ],
+    "middle": [
+      70,
+      100
+    ],
+    "late": [
+      170,
+      200
+    ]
+  },
+  "train_to_test_spearman": {
+    "early": {
+      "early": 0.2826086957,
+      "middle": 0.0113043478,
+      "late": 0.04
+    },
+    "middle": {
+      "early": 0.0208695652,
+      "middle": 0.2217391304,
+      "late": -0.4252173913
+    },
+    "late": {
+      "early": -0.1852173913,
+      "middle": 0.2556521739,
+      "late": 0.0930434783
+    }
+  },
+  "train_temporal_rank_spearman": {
+    "early": {
+      "early": 1,
+      "middle": 0.2069565217,
+      "late": -0.3208695652
+    },
+    "middle": {
+      "early": 0.2069565217,
+      "middle": 1,
+      "late": -0.2634782609
+    },
+    "late": {
+      "early": -0.3208695652,
+      "middle": -0.2634782609,
+      "late": 1
+    }
+  },
+  "test_temporal_rank_spearman": {
+    "early": {
+      "early": 1,
+      "middle": -0.2747826087,
+      "late": 0.4069565217
+    },
+    "middle": {
+      "early": -0.2747826087,
+      "middle": 1,
+      "late": -0.12
+    },
+    "late": {
+      "early": 0.4069565217,
+      "middle": -0.12,
+      "late": 1
+    }
+  },
+  "conclusion": "Edge influence rankings change across time windows. Training-to-test transfer of rankings is weak and sometimes negative, especially for late-window influence. The current small sample does not support a stable universal ranking of important edges.",
+  "limitations": "Only 24 sampled edges; 8 training and 12 test scenarios; four new templates; edge ablation lasts 30 steps and is restored; endpoint is step 200; exploratory rank correlations."
+}
