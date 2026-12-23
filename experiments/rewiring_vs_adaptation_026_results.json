@@ -1,0 +1,130 @@
+{
+  "experiment": "OMEGA-LIGHT-026",
+  "model": "2D periodic DNLS 8x8; 64 nodes; 128 undirected edges; gamma=.25; dt=.01; RK4; coupling C=.7 and 1.4; 30-step horizon",
+  "protocol": {
+    "train_cases": 8,
+    "heldout_cases": 8,
+    "templates": [
+      0,
+      2
+    ],
+    "train_seeds": [
+      0,
+      1
+    ],
+    "heldout_seeds": [
+      2,
+      3
+    ],
+    "random_replicates_per_swap_count": 3,
+    "adaptive_candidates_per_step": 3,
+    "swap_counts": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "score": "Mean of intensity-pattern Pearson correlation and global-phase-invariant complex-state overlap at steps 10,20,30",
+  "baseline": {
+    "mean": 1,
+    "minimum": 1
+  },
+  "random_rewiring": [
+    {
+      "swaps": 1,
+      "replicate": 0,
+      "mean": 0.9988726018,
+      "minimum": 0.9962878269
+    },
+    {
+      "swaps": 1,
+      "replicate": 1,
+      "mean": 0.9974212579,
+      "minimum": 0.9924092912
+    },
+    {
+      "swaps": 1,
+      "replicate": 2,
+      "mean": 0.9999921308,
+      "minimum": 0.9999827106
+    },
+    {
+      "swaps": 2,
+      "replicate": 0,
+      "mean": 0.9968289273,
+      "minimum": 0.9885393428
+    },
+    {
+      "swaps": 2,
+      "replicate": 1,
+      "mean": 0.9994660253,
+      "minimum": 0.9978645322
+    },
+    {
+      "swaps": 2,
+      "replicate": 2,
+      "mean": 0.9973612583,
+      "minimum": 0.9906903549
+    },
+    {
+      "swaps": 4,
+      "replicate": 0,
+      "mean": 0.9970551492,
+      "minimum": 0.9934117833
+    },
+    {
+      "swaps": 4,
+      "replicate": 1,
+      "mean": 0.9940573978,
+      "minimum": 0.9854688328
+    },
+    {
+      "swaps": 4,
+      "replicate": 2,
+      "mean": 0.9958521476,
+      "minimum": 0.9900604596
+    },
+    {
+      "swaps": 8,
+      "replicate": 0,
+      "mean": 0.9877293243,
+      "minimum": 0.9687152348
+    },
+    {
+      "swaps": 8,
+      "replicate": 1,
+      "mean": 0.9921445254,
+      "minimum": 0.9828565702
+    },
+    {
+      "swaps": 8,
+      "replicate": 2,
+      "mean": 0.9913643658,
+      "minimum": 0.9810171666
+    }
+  ],
+  "adaptive_rewiring": {
+    "1": {
+      "heldout_mean": 0.9996418323,
+      "heldout_minimum": 0.9986714072,
+      "training_mean": 0.999612097
+    },
+    "2": {
+      "heldout_mean": 0.9991976837,
+      "heldout_minimum": 0.9981461959,
+      "training_mean": 0.9991340969
+    },
+    "4": {
+      "heldout_mean": 0.9967149603,
+      "heldout_minimum": 0.9936667777,
+      "training_mean": 0.9967124713
+    },
+    "8": {
+      "heldout_mean": 0.9950794355,
+      "heldout_minimum": 0.9880728481,
+      "training_mean": 0.9949054305
+    }
+  },
+  "conclusion": "In this small pilot, adaptive degree-preserving rewiring scored higher than the sampled random rewires at 8 swaps, but sample size and candidate search are too small for a general claim. Rewiring preserves edge count and node degrees; it does not preserve the original lattice geometry."
+}
