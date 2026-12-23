@@ -1,0 +1,88 @@
+{
+  "experiment": "OMEGA-LIGHT-STATE-VS-STATISTICAL-RECOVERY-010",
+  "model": {
+    "type": "2D periodic DNLS toy model",
+    "side": 8,
+    "nodes": 64,
+    "edges": 128,
+    "base_degree": 4,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "formation_steps": 500,
+    "rewiring_steps": 300,
+    "restored_topology_steps": 300,
+    "seeds": 8
+  },
+  "summary": [
+    {
+      "swaps": 0,
+      "state_density_correlation": 1,
+      "intensity_histogram_similarity_js": 1,
+      "participation_ratio_relative_error": 0,
+      "spatial_autocorrelation_similarity": 1,
+      "participation_ratio_recovered": 63.971,
+      "participation_ratio_reference": 63.971
+    },
+    {
+      "swaps": 1,
+      "state_density_correlation": 0.8645,
+      "intensity_histogram_similarity_js": 0.9226,
+      "participation_ratio_relative_error": 0,
+      "spatial_autocorrelation_similarity": 0.8283,
+      "participation_ratio_recovered": 63.9718,
+      "participation_ratio_reference": 63.971
+    },
+    {
+      "swaps": 2,
+      "state_density_correlation": 0.7527,
+      "intensity_histogram_similarity_js": 0.9343,
+      "participation_ratio_relative_error": 0,
+      "spatial_autocorrelation_similarity": 0.674,
+      "participation_ratio_recovered": 63.9689,
+      "participation_ratio_reference": 63.971
+    },
+    {
+      "swaps": 4,
+      "state_density_correlation": 0.5831,
+      "intensity_histogram_similarity_js": 0.9258,
+      "participation_ratio_relative_error": 0.0001,
+      "spatial_autocorrelation_similarity": 0.3613,
+      "participation_ratio_recovered": 63.9694,
+      "participation_ratio_reference": 63.971
+    },
+    {
+      "swaps": 8,
+      "state_density_correlation": 0.199,
+      "intensity_histogram_similarity_js": 0.91,
+      "participation_ratio_relative_error": 0.0001,
+      "spatial_autocorrelation_similarity": 0.1933,
+      "participation_ratio_recovered": 63.9654,
+      "participation_ratio_reference": 63.971
+    },
+    {
+      "swaps": 16,
+      "state_density_correlation": 0.1188,
+      "intensity_histogram_similarity_js": 0.9142,
+      "participation_ratio_relative_error": 0.0001,
+      "spatial_autocorrelation_similarity": 0.2241,
+      "participation_ratio_recovered": 63.9678,
+      "participation_ratio_reference": 63.971
+    },
+    {
+      "swaps": 32,
+      "state_density_correlation": -0.0361,
+      "intensity_histogram_similarity_js": 0.9133,
+      "participation_ratio_relative_error": 0.0001,
+      "spatial_autocorrelation_similarity": 0.1739,
+      "participation_ratio_recovered": 63.9682,
+      "participation_ratio_reference": 63.971
+    }
+  ],
+  "replicates": 8,
+  "rows": 56,
+  "limitations": [
+    "near-uniform initial field makes histogram and participation ratio insensitive",
+    "finite-time DNLS toy model, not physical vacuum evidence"
+  ]
+}
