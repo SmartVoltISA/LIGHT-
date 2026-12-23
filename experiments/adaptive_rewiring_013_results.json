@@ -1,0 +1,51 @@
+{
+  "experiment": "OMEGA-LIGHT-ADAPTIVE-REWIRING-013",
+  "model": {
+    "type": "2D periodic DNLS toy model",
+    "nodes": 64,
+    "edges": 128,
+    "degree": 4,
+    "gamma": 0.25,
+    "coupling": 1,
+    "dt": 0.01,
+    "formation_steps": 300,
+    "rounds": 6,
+    "steps_per_round": 50,
+    "swaps_per_round": 4,
+    "seeds": 8
+  },
+  "summary": [
+    {
+      "condition": "fixed",
+      "state_corr_mean": 1,
+      "spatial_ac_mean": 1,
+      "pr_mean": 0,
+      "edge_difference_mean": 0.14799,
+      "swaps": 0
+    },
+    {
+      "condition": "random",
+      "state_corr_mean": 0.419721,
+      "spatial_ac_mean": null,
+      "edge_difference_mean": 0.164076,
+      "swaps": 24
+    },
+    {
+      "condition": "adaptive",
+      "state_corr_mean": 0.276377,
+      "spatial_ac_mean": null,
+      "edge_difference_mean": 0.162507,
+      "swaps": 24
+    },
+    {
+      "condition": "anti",
+      "state_corr_mean": 0.372479,
+      "spatial_ac_mean": null,
+      "edge_difference_mean": 0.168563,
+      "swaps": 24
+    }
+  ],
+  "detailed_rows": [],
+  "max_norm_relative_drift": 1.6697338904378917e-8,
+  "interpretation": "State-based adaptive rewiring (minimize intensity difference across new edges) did not outperform random rewiring on similarity to the fixed-topology reference. It lowered final mean edge intensity difference relative to anti-adaptive control, but remained worse than fixed and was slightly worse than random on the state correlation metric. No self-organization or recovery claim is supported."
+}
