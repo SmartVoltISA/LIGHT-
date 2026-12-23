@@ -1,0 +1,75 @@
+{
+  "experiment": "OMEGA-LIGHT-TRANSFER-028",
+  "training_cases": 8,
+  "heldout_cases": 48,
+  "adaptive_candidate_evaluations": 20,
+  "random_candidate_evaluations": 20,
+  "protocol": "Training: four previous spatial families, gamma=.25, C=.7/1.4. Held-out: four new spatial families, gamma=.15/.35, C=.5/1.8, three seeds per combination.",
+  "metric": "Mean of intensity-pattern absolute Pearson correlation and global-phase-invariant complex-state overlap at steps 30,100,200.",
+  "horizon_summary": {
+    "30": {
+      "baseline_mean": 1,
+      "adaptive_mean": 0.9843446288661001,
+      "adaptive_min": 0.921119000752043,
+      "random_search_selected_mean": 0.9762291012565024,
+      "random_search_selected_min": 0.8959496617924725,
+      "random20_mean": 0.9708827648976583,
+      "random20_sd": 0.007255930822426507,
+      "random20_best": 0.9859774387056347,
+      "random20_worst": 0.9591009929393325
+    },
+    "100": {
+      "baseline_mean": 1,
+      "adaptive_mean": 0.9195678759235348,
+      "adaptive_min": 0.7495991750816259,
+      "random_search_selected_mean": 0.9333650780834654,
+      "random_search_selected_min": 0.83288901444172,
+      "random20_mean": 0.9090072779600972,
+      "random20_sd": 0.016560739818769727,
+      "random20_best": 0.9357230032699665,
+      "random20_worst": 0.8762754063247348
+    },
+    "200": {
+      "baseline_mean": 1,
+      "adaptive_mean": 0.8421136772880664,
+      "adaptive_min": 0.6138588489032738,
+      "random_search_selected_mean": 0.8149683602482062,
+      "random_search_selected_min": 0.5410761545226328,
+      "random20_mean": 0.8181659331292529,
+      "random20_sd": 0.02485325567075077,
+      "random20_best": 0.866129668351641,
+      "random20_worst": 0.7742480839478074
+    }
+  },
+  "paired_adaptive_minus_random_selected": {
+    "30": {
+      "mean_difference": 0.00811552760959762,
+      "adaptive_wins": 36,
+      "random_wins": 12,
+      "bootstrap_95_ci": [
+        0.0043900605972777,
+        0.012278332417029105
+      ]
+    },
+    "100": {
+      "mean_difference": -0.013797202159930516,
+      "adaptive_wins": 27,
+      "random_wins": 21,
+      "bootstrap_95_ci": [
+        -0.029094723306058997,
+        0.00010972891142270252
+      ]
+    },
+    "200": {
+      "mean_difference": 0.027145317039860284,
+      "adaptive_wins": 30,
+      "random_wins": 18,
+      "bootstrap_95_ci": [
+        0.009492734342864994,
+        0.044832785345831364
+      ]
+    }
+  },
+  "interpretation": "Adaptive search beats the train-selected random-search graph at 30 and 200 steps, but loses at 100. The 100-step paired bootstrap interval overlaps zero slightly. Transfer is partial and horizon-dependent, not a universal adaptive advantage.",
+  "limitations": "Finite search; 8 training and 48 held-out cases; four fixed unseen templates; one DNLS model and metric. The 20 candidate evaluations are matched, but the adaptive search uses sequential local moves while random search samples four swaps from the base graph."
+}
