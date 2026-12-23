@@ -1,0 +1,208 @@
+{
+  "experiment": "OMEGA-LIGHT-MINIMAL-STRUCTURE-024",
+  "date": "2026-12-24",
+  "model": {
+    "type": "2D periodic DNLS",
+    "grid": "8x8",
+    "nodes": 64,
+    "base_edges": 128,
+    "gamma": 0.25,
+    "dt": 0.01,
+    "integrator": "RK4"
+  },
+  "random_pruning": [
+    {
+      "removed": 0,
+      "remaining": 128,
+      "n": 48,
+      "mean": 1,
+      "sd": 0,
+      "min": 1
+    },
+    {
+      "removed": 2,
+      "remaining": 126,
+      "n": 48,
+      "mean": 0.9810497458,
+      "sd": 0.0338867029,
+      "min": 0.8646986866
+    },
+    {
+      "removed": 4,
+      "remaining": 124,
+      "n": 48,
+      "mean": 0.9698045541,
+      "sd": 0.0428491429,
+      "min": 0.8513228721
+    },
+    {
+      "removed": 8,
+      "remaining": 120,
+      "n": 48,
+      "mean": 0.9493419578,
+      "sd": 0.0622714582,
+      "min": 0.7728412058
+    },
+    {
+      "removed": 12,
+      "remaining": 116,
+      "n": 48,
+      "mean": 0.935407684,
+      "sd": 0.0655116279,
+      "min": 0.7111582435
+    },
+    {
+      "removed": 16,
+      "remaining": 112,
+      "n": 48,
+      "mean": 0.9254289227,
+      "sd": 0.0718153576,
+      "min": 0.7220540682
+    },
+    {
+      "removed": 24,
+      "remaining": 104,
+      "n": 48,
+      "mean": 0.9104699872,
+      "sd": 0.0762538483,
+      "min": 0.7218928245
+    },
+    {
+      "removed": 32,
+      "remaining": 96,
+      "n": 48,
+      "mean": 0.8954319242,
+      "sd": 0.0859233068,
+      "min": 0.7018945461
+    }
+  ],
+  "ranked_pruning_heldout": [
+    {
+      "removed": 2,
+      "remaining": 126,
+      "selected_mean": 0.9831112984,
+      "selected_min": 0.8744353438,
+      "random_median_mean": 0.9822958757,
+      "wins": 26,
+      "paired_difference": 0.0008154227,
+      "p": 0.00933959,
+      "components": 1,
+      "min_degree": 3,
+      "max_degree": 4
+    },
+    {
+      "removed": 4,
+      "remaining": 124,
+      "selected_mean": 0.9773403982,
+      "selected_min": 0.8483572164,
+      "random_median_mean": 0.9697889362,
+      "wins": 30,
+      "paired_difference": 0.007551462,
+      "p": 2.0815e-7,
+      "components": 1,
+      "min_degree": 2,
+      "max_degree": 4
+    },
+    {
+      "removed": 8,
+      "remaining": 120,
+      "selected_mean": 0.9667933149,
+      "selected_min": 0.8081531359,
+      "random_median_mean": 0.9522367852,
+      "wins": 31,
+      "paired_difference": 0.0145565297,
+      "p": 4.6566e-9,
+      "components": 1,
+      "min_degree": 1,
+      "max_degree": 4
+    },
+    {
+      "removed": 12,
+      "remaining": 116,
+      "selected_mean": 0.9588105546,
+      "selected_min": 0.7832778859,
+      "random_median_mean": 0.9395092886,
+      "wins": 31,
+      "paired_difference": 0.019301266,
+      "p": 4.6566e-9,
+      "components": 1,
+      "min_degree": 1,
+      "max_degree": 4
+    },
+    {
+      "removed": 16,
+      "remaining": 112,
+      "selected_mean": 0.9511038942,
+      "selected_min": 0.7695515636,
+      "random_median_mean": 0.9282261014,
+      "wins": 32,
+      "paired_difference": 0.0228777928,
+      "p": 4.6566e-10,
+      "components": 1,
+      "min_degree": 1,
+      "max_degree": 4
+    },
+    {
+      "removed": 24,
+      "remaining": 104,
+      "selected_mean": 0.9377895319,
+      "selected_min": 0.7486140741,
+      "random_median_mean": 0.9112995911,
+      "wins": 32,
+      "paired_difference": 0.0264899408,
+      "p": 4.6566e-10,
+      "components": 2,
+      "min_degree": 0,
+      "max_degree": 4
+    },
+    {
+      "removed": 32,
+      "remaining": 96,
+      "selected_mean": 0.9207923745,
+      "selected_min": 0.7077829464,
+      "random_median_mean": 0.8988145673,
+      "wins": 27,
+      "paired_difference": 0.0219778071,
+      "p": 0.000016032,
+      "components": 3,
+      "min_degree": 0,
+      "max_degree": 4
+    }
+  ],
+  "multiple_alternatives": {
+    "tested": 40,
+    "edges_removed": 8,
+    "top_five_mean_scores": [
+      0.9711163156,
+      0.9706469989,
+      0.9698378159,
+      0.9693512395,
+      0.9692009605
+    ],
+    "top_five_min_scores": [
+      0.8232079842,
+      0.8254958829,
+      0.8173073699,
+      0.8177627183,
+      0.8166715124
+    ],
+    "all_top_five_connected": true,
+    "degree_range_top_candidate": [
+      3,
+      4
+    ]
+  },
+  "conclusions": [
+    "Removing more edges monotonically degraded mean similarity in the random pruning baseline.",
+    "Ranking edges by ablation impact outperformed random deletion controls on held-out seeds at all tested pruning levels.",
+    "At 24 removed edges the selected graph disconnected; the 32-edge graph had 3 components and 2 isolated nodes.",
+    "Forty distinct eight-edge pruned alternatives were tested; several connected alternatives achieved similar aggregate scores, so no unique minimal topology was identified."
+  ],
+  "limitations": [
+    "toy DNLS model only",
+    "finite train and held-out seeds",
+    "score combines intensity correlation and phase-invariant state overlap",
+    "no exhaustive graph search",
+    "no claim of a true minimum functional structure"
+  ]
+}
