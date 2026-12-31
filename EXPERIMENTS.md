@@ -207,3 +207,13 @@
 - Primary metric: edge-boundary F1 against independently specified ground truth; normalized boundary density and component metrics are secondary.
 - Mandatory controls: homogeneous, label-shuffle, degree-preserving edge-rewire, threshold perturbation and seeded noise.
 - Status: preregistered, not executed. No results or cross-domain equivalence are claimed.
+
+
+## Ω-BOUNDARY-TRANSFER-017 — выполненный междоменный тест
+
+- Code: `experiments/omega_boundary_transfer_017.py`; results: `experiments/results/omega_boundary_transfer_017_results.json`; report: `docs/OMEGA-BOUNDARY-TRANSFER-017-RESULTS-2027-01-01.md`.
+- Three synthetic graph substrates, 256 nodes each, ten seeds per domain; one shared threshold-based graph-boundary extractor.
+- Clean median F1 = 1.000 in all domains; shuffled-label separation and homogeneous controls passed.
+- Stress-noise median F1: 0.344 (lattice), 0.585 (information SBM), 0.752 (synthetic AI graph). All fail the preregistered ≥0.80 noise criterion.
+- Overall preregistered transfer claim: NOT PASSED. The result supports clean-data measurement portability only, not robust noisy transfer or common physical/dynamical law.
+- Rewiring F1 is diagnostic only because ground truth is recomputed from the same labels on the rewired graph.
