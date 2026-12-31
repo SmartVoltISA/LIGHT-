@@ -182,3 +182,12 @@
 - Added length-scaled edge proxy and recorded that spatial convergence is not yet established, especially for Cahn–Hilliard.
 - Halving dt at N=64 seed 0 preserved edge counts; explicitly limited this to a local time-step check.
 - Recorded exploratory sample size and orientation bias of the Manhattan interface metric.
+
+
+## 2027-01-01 — Ω-BOUNDARY-PHASE-015
+
+- Added periodic marching-squares contour-length implementation and analytic validation cases.
+- Validated circle, rotated ellipse angle sweep, and a circle crossing the periodic seam at four grid resolutions.
+- Circle relative perimeter error fell from 0.06119% at 64² to 0.00095% at 512²; ellipse worst-angle error fell from 0.25671% to 0.00381%.
+- Explicitly classified as geometric metric validation, not a PDE or physical-material experiment.
+- Recorded saddle-cell ambiguity and noisy/percolating contour limitations; next step is application to phase-field trajectories.
