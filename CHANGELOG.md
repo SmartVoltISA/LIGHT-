@@ -1,3 +1,10 @@
+## 2026-12-31 — Ω-BOUNDARY-IDENTITY-005
+
+- Added a field-to-material-response study with three illustrative response mappings.
+- Compared boundary-crossing counts across 1–4 sources, time points and thresholds; recorded local gradient passports and noise robustness.
+- The four-crossing transition depends on the response mapping and threshold; it is not established as a universal physical count.
+- Explicitly classified as a synthetic computational model, not a physical experiment.
+
 ## 2026-12-31 — Ω-MULTIBOUNDARY-004
 
 - Added `docs/OMEGA-MULTIBOUNDARY-004-2D-LEVEL-SET-TOPOLOGY-2026-12-31.md`.
