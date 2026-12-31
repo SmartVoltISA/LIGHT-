@@ -105,3 +105,12 @@
 - Compared phase-order, density-like, scalar magnetization-like and concentration-like profiles on a 12,001-point 1D grid.
 - Two separated domains produced four threshold crossings in all four baseline profiles; one-domain controls produced two. Threshold and noise sensitivity were explicitly tested.
 - Synthetic phenomenological comparison only. Density/concentration PDEs and micromagnetics were not dynamically solved; no universal four-boundary law is claimed.
+
+
+## Ω-BOUNDARY-PHASE-009 — динамические PDE-интерфейсы
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-009-DYNAMIC-PDE-INTERFACES-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_009.py`; results: `experiments/results/omega_boundary_phase_009_results.json`.
+- Implemented Allen–Cahn-type phase relaxation, conservative Cahn–Hilliard scalar, scalar Landau magnetization proxy, and diffusion-relaxation concentration model.
+- Four interfaces persisted over the sampled time windows; one-domain controls yielded two in each model.
+- Cahn–Hilliard conserved the mean under periodic boundaries; diffusion-relaxation did not. Synthetic PDE comparison only; scalar magnetic proxy is not LLG micromagnetics.
