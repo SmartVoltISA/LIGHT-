@@ -1,0 +1,18 @@
+{
+  "experiment":"Ω-MULTIBOUNDARY-003",
+  "status":"synthetic_noise_sensitivity_model_check_not_physical_experiment",
+  "field":"two Gaussian profiles, t=2, threshold=0.4",
+  "grid_points":2001,
+  "seeds":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19],
+  "noise":"independent zero-mean Gaussian perturbation at each grid sample",
+  "smoothing":{"method":"centred moving average","window_points":9},
+  "rows":[
+    {"noise_sigma":0.0,"raw_boundary_count":{"min":4,"median":4.0,"max":4,"mean":4},"smoothed_boundary_count":{"min":4,"median":4.0,"max":4,"mean":4}},
+    {"noise_sigma":0.002,"raw_boundary_count":{"min":4,"median":4.0,"max":4,"mean":4},"smoothed_boundary_count":{"min":4,"median":4.0,"max":4,"mean":4}},
+    {"noise_sigma":0.005,"raw_boundary_count":{"min":4,"median":6.0,"max":8,"mean":5.5},"smoothed_boundary_count":{"min":4,"median":4.0,"max":4,"mean":4}},
+    {"noise_sigma":0.01,"raw_boundary_count":{"min":6,"median":8.0,"max":12,"mean":8.9},"smoothed_boundary_count":{"min":4,"median":4.0,"max":4,"mean":4}},
+    {"noise_sigma":0.02,"raw_boundary_count":{"min":10,"median":16.0,"max":22,"mean":16.1},"smoothed_boundary_count":{"min":4,"median":4.0,"max":6,"mean":4.3}},
+    {"noise_sigma":0.05,"raw_boundary_count":{"min":28,"median":44.0,"max":54,"mean":41.4},"smoothed_boundary_count":{"min":4,"median":6.0,"max":14,"mean":6.2}}
+  ],
+  "checks":{"zero_noise_raw_count_is_four":true,"zero_noise_smoothed_count_is_four":true,"raw_noise_creates_extra_crossings_at_sigma_0_01":true,"smoothing_recovers_four_crossings_at_sigma_0_01":true}
+}
