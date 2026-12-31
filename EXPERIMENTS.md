@@ -123,3 +123,12 @@
 - Scanned separation, one-domain amplitude and threshold for a two-Gaussian superlevel set.
 - At q=0.35 and width=1, the symmetric model changes from 2 to 4 crossings at critical separation d≈2.640431.
 - A single-domain control gives 2 crossings. This is an analytic topology test, not a dynamic PDE or physical-material experiment.
+
+
+## Ω-BOUNDARY-PHASE-011 — спонтанное образование доменов и коарсениг
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-011-SPONTANEOUS-DOMAINS-COARSENING-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_011.py`; results: `experiments/results/omega_boundary_phase_011_results.json`.
+- 1-D periodic Allen–Cahn gradient flow started from small correlated random perturbations of a homogeneous state; no domains were prescribed.
+- Across 20 seeds, median zero-crossing count fell from 27 initially to 2 by t=5; final distribution: 0 crossings (3), 2 (11), 4 (6).
+- Exact homogeneous and stable r=0 controls included. Result supports spontaneous domain formation and coarsening in this model, not a universal four-boundary law.
