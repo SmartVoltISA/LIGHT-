@@ -148,3 +148,11 @@
 - Identified the 2-to-4 crossing transition at critical separation d≈2.640431 for the stated Gaussian profile and threshold.
 - Tested domain-amplitude and threshold dependence; a one-domain control gives two crossings.
 - Explicitly classified as a level-set topology model, not a dynamic PDE simulation or physical experiment.
+
+
+## 2026-12-31 — Ω-BOUNDARY-PHASE-011
+
+- Added a reproducible 1-D periodic Allen–Cahn simulation initialized from small correlated random perturbations, without prescribed domains.
+- Across 20 seeds, median interface count decreased from 27 initially to 2 by t=5; final outcomes were 0, 2 or 4 interfaces depending on seed.
+- Added energy trace, mean-order-parameter trace, parameter sensitivity, exact homogeneous control and stable r=0 control.
+- Conclusion limited to spontaneous domain formation and coarsening in this synthetic scalar model; no universal four-boundary law claimed.
