@@ -200,15 +200,6 @@
 - Подробности: docs/OMEGA-BOUNDARY-PHASE-009-012-STATIC-AUDIT-2027-01-01.md.
 
 
-## Ω-BOUNDARY-TRANSFER-017 — междоменный перенос измерения границы (PREREGISTERED)
-
-- Protocol: docs/OMEGA-BOUNDARY-TRANSFER-017-PREREGISTRATION-2027-01-01.md.
-- Goal: test one graph-boundary extractor across physical-field, information-network and synthetic AI-state substrates.
-- Primary metric: edge-boundary F1 against independently specified ground truth; normalized boundary density and component metrics are secondary.
-- Mandatory controls: homogeneous, label-shuffle, degree-preserving edge-rewire, threshold perturbation and seeded noise.
-- Status: preregistered, not executed. No results or cross-domain equivalence are claimed.
-
-
 ## Ω-BOUNDARY-TRANSFER-017 — выполненный междоменный тест
 
 - Code: `experiments/omega_boundary_transfer_017.py`; results: `experiments/results/omega_boundary_transfer_017_results.json`; report: `docs/OMEGA-BOUNDARY-TRANSFER-017-RESULTS-2027-01-01.md`.
