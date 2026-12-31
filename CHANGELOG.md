@@ -1,3 +1,11 @@
+## 2027-01-01 — Ω-BOUNDARY-TRANSFER-019 matched-rate error topology
+
+- Compared random and graph-connected clustered label errors at exactly matched node error counts across three synthetic graph domains.
+- Tested 50 seeds per domain and node error rates from 1% to 20%; all 3,000 generated clustered error sets passed a connectivity check.
+- Clustered errors retained higher boundary F1 at every tested rate. At 10% errors, median F1 gains were +0.258 (lattice), +0.036 (information SBM), and +0.014 (synthetic AI graph), with node accuracy held equal.
+- Recorded topology-dependent error sensitivity; this is a synthetic measurement result, not a universal physical law.
+- See `docs/OMEGA-BOUNDARY-TRANSFER-019-RESULTS-2027-01-01.md`.
+
 ## 2027-01-01 — Ω-BOUNDARY-TRANSFER-018 held-out noise-response pilot
 
 - Added a three-domain synthetic graph benchmark with 30 training seeds and 50 independent held-out test seeds per domain.
