@@ -1,3 +1,10 @@
+## 2026-12-31 — Ω-MULTIBOUNDARY-004
+
+- Added `docs/OMEGA-MULTIBOUNDARY-004-2D-LEVEL-SET-TOPOLOGY-2026-12-31.md`.
+- Added `experiments/omega_multiboundary_004.py` and JSON results.
+- Tested 2D superlevel-set component splitting, threshold dependence and grid-resolution consistency across six grids.
+- Result is explicitly classified as a synthetic scalar-field model, not a full wave-optics simulation.
+
 ## 2026-12-31 — Ω-MULTIBOUNDARY-003
 
 - Added `docs/OMEGA-MULTIBOUNDARY-003-NOISE-ROBUSTNESS-2026-12-31.md`.
