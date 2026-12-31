@@ -1,0 +1,138 @@
+{
+  "id": "OMEGA-BOUNDARY-PHASE-007",
+  "classification": "numerical convergence and stability audit of a synthetic phase-field model; not a physical experiment",
+  "equation": "dm/dt = D*d²m/dx² - (m³-m) + h(x,t)",
+  "fixed_parameters": {
+    "domain": [
+      -12,
+      12
+    ],
+    "D": 0.15,
+    "final_time": 20,
+    "source_amplitude": 0.55,
+    "source_width": 1,
+    "source_separation": 6,
+    "initial_state": "m(x,0)=-1",
+    "boundary_condition": "zero-flux / Neumann"
+  },
+  "grid_convergence": [
+    {
+      "grid_points": 201,
+      "dx": 0.12,
+      "dt": 0.004,
+      "boundary_count": 4,
+      "max_root_error_vs_801": 0.0021631918716256138,
+      "root_positions": [
+        -5.08110162,
+        -0.9179292,
+        1.58706578,
+        5.78237211
+      ],
+      "gradient_values": [
+        1.949452,
+        1.947077,
+        1.902771,
+        2.001681
+      ],
+      "local_model_energy": [
+        0.30318,
+        0.302803,
+        0.332058,
+        0.277501
+      ]
+    },
+    {
+      "grid_points": 401,
+      "dx": 0.06,
+      "dt": 0.002,
+      "boundary_count": 4,
+      "max_root_error_vs_801": 0.0004100266933306784,
+      "root_positions": [
+        -5.08214896,
+        -0.91690709,
+        1.58639994,
+        5.78412527
+      ],
+      "gradient_values": [
+        1.979205,
+        1.977269,
+        1.925718,
+        2.02433
+      ],
+      "local_model_energy": [
+        0.305747,
+        0.305383,
+        0.328657,
+        0.282828
+      ]
+    },
+    {
+      "grid_points": 801,
+      "dx": 0.03,
+      "dt": 0.0005,
+      "boundary_count": 4,
+      "max_root_error_vs_801": 0,
+      "root_positions": [
+        -5.08246102,
+        -0.9165977,
+        1.58634294,
+        5.7845353
+      ],
+      "gradient_values": [
+        1.986188,
+        1.984064,
+        1.934097,
+        2.033041
+      ],
+      "local_model_energy": [
+        0.299806,
+        0.299442,
+        0.326423,
+        0.275123
+      ]
+    }
+  ],
+  "time_step_convergence": {
+    "grid_points": 401,
+    "runs": [
+      {
+        "dt": 0.002,
+        "roots": [
+          -5.08214896,
+          -0.91690709,
+          1.58639994,
+          5.78412527
+        ]
+      },
+      {
+        "dt": 0.001,
+        "roots": [
+          -5.0821339,
+          -0.9169221,
+          1.5864365,
+          5.78413
+        ]
+      }
+    ],
+    "max_root_position_difference": 0.000036562551885443995
+  },
+  "reference_run": {
+    "grid_points": 801,
+    "dt": 0.0005,
+    "boundary_count": 4,
+    "root_positions": [
+      -5.08246102,
+      -0.9165977,
+      1.58634294,
+      5.7845353
+    ]
+  },
+  "stability_finding": "At 801 points dt=0.004 became numerically unstable (overflow/NaN); reducing dt to 0.0005 restored finite results.",
+  "conclusion": "Four model interfaces persist across tested stable grids and time steps. Root-position error decreases from about 2.16e-3 at 201 points to 4.10e-4 at 401 points relative to the 801-point reference. The 401-point time-step comparison changes roots by about 3.66e-5. Local model-energy values converge less cleanly and remain discretization/window dependent.",
+  "limitations": [
+    "The order parameter is abstract and not calibrated to any real material.",
+    "The model energy functional is not measured physical energy.",
+    "Numerical convergence supports four interfaces in this chosen model only; it does not establish four universal physical entities.",
+    "No experimental material, independent measurement, or calibrated constitutive relation is included."
+  ]
+}
