@@ -1,3 +1,10 @@
+## 2026-12-31 — Ω-BOUNDARY-001
+
+- Added `docs/OMEGA-BOUNDARY-001-SHADOW-AND-BOUNDARY-DYNAMICS-2026-12-31.md` with the light/shadow distinction, geometric boundary-speed derivation, causal-information limits, independent-fields construction, Ω mapping, test plan and explicit evidence limits.
+- Added `experiments/omega_boundary_001.py`, a standard-library analytical model check for geometric projection speed and a moving equality boundary between independently prescribed fields.
+- The script is explicitly classified as a mathematical model check, not a physical experiment; no empirical claim is made.
+- Recorded the distinction between geometric boundary speed and local photon/information propagation.
+
 # CHANGELOG
 
 ## 2026-09-07 — LIGHT v1.0
