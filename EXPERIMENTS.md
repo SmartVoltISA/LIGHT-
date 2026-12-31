@@ -208,3 +208,13 @@
 - Stress-noise median F1: 0.344 (lattice), 0.585 (information SBM), 0.752 (synthetic AI graph). All fail the preregistered ≥0.80 noise criterion.
 - Overall preregistered transfer claim: NOT PASSED. The result supports clean-data measurement portability only, not robust noisy transfer or common physical/dynamical law.
 - Rewiring F1 is diagnostic only because ground truth is recomputed from the same labels on the rewired graph.
+
+
+## Ω-BOUNDARY-TRANSFER-018 — held-out noise-response pilot
+
+- Code: `experiments/omega_boundary_transfer_018.py`; results: `experiments/results/omega_boundary_transfer_018_results.json`; report: `docs/OMEGA-BOUNDARY-TRANSFER-018-RESULTS-2027-01-01.md`.
+- Three synthetic graph substrates; 256 nodes each; 30 calibration seeds and 50 held-out test seeds per domain.
+- Noise amplitude swept from 0.00 to 0.80 in 0.05 increments. Fixed threshold q=0 compared with supervised threshold calibration selected on training seeds.
+- First sampled noise amplitude where held-out median boundary F1 falls below 0.80: 0.55 (physical lattice), 0.60 (information SBM), 0.65 (synthetic AI graph).
+- Threshold calibration did not consistently improve held-out results. Node balanced accuracy remained higher than boundary F1 near the degradation region.
+- Exploratory pilot, not preregistered or confirmatory. Synthetic encoded-label benchmark only; no physical or deployed-AI inference.
