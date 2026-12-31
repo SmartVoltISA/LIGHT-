@@ -165,3 +165,11 @@
 - Median interface-edge count decreased from 9,225 to 390 over model time 0–80; discrete free-energy density decreased.
 - Added a stable homogeneous control with R=-1, which decayed to numerical zero.
 - Recorded periodic-component-label caveat and classified the result as a synthetic scalar-model computation, not a calibrated physical experiment.
+
+
+## 2026-12-31 — Ω-BOUNDARY-PHASE-013
+
+- Added matched 2D Allen–Cahn / Cahn–Hilliard comparison with five shared random initial conditions.
+- Compared interface-edge proxy, model free-energy density and mean conservation.
+- At t=10 median edge counts were 450 (Allen–Cahn) and 1316 (Cahn–Hilliard); Cahn–Hilliard mean drift stayed below 5.1e-17.
+- Recorded the exploratory scope and limitations: dimensionless PDEs, five seeds, distinct kinetic time scales, no material calibration.
