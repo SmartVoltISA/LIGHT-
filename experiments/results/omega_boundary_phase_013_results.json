@@ -1,0 +1,35 @@
+{
+  "experiment":"Ω-BOUNDARY-PHASE-013",
+  "date":"2026-12-31",
+  "model_class":"dimensionless 2-D scalar phase-field PDE comparison",
+  "grid":{"N":64,"box_length":64,"dx":1,"periodic":true},
+  "integration":{"dt":0.002,"steps":5000,"final_time":10,"method":"Fourier semi-implicit; nonlinear term explicit"},
+  "initial_conditions":{"seeds":[0,1,2,3,4],"noise_sd":0.08,"mean_subtracted":true,"same_seed_initial_fields":true},
+  "parameters":{"Allen-Cahn":{"D":1,"R":1},"Cahn-Hilliard":{"mobility":1,"kappa":1,"A":1}},
+  "equations":{"Allen-Cahn":"du/dt = D*lap(u) + R*u - u^3","Cahn-Hilliard":"du/dt = M*lap(-kappa*lap(u) - A*u + u^3)"},
+  "summary":{
+    "allen_cahn":[
+      {"time":0,"median_interface_edges":4064,"median_energy_density":0.0000466766094175,"median_mean":0.0000000000000000013,"median_rms":0.0796787599},
+      {"time":0.2,"median_interface_edges":2608,"median_energy_density":-0.0000607073411709,"median_mean":0.00000150465,"median_rms":0.0432225918},
+      {"time":0.5,"median_interface_edges":1804,"median_energy_density":-0.000243728427,"median_mean":0.00000131609,"median_rms":0.0368182184},
+      {"time":1,"median_interface_edges":1320,"median_energy_density":-0.000559172295,"median_mean":0.00000321911,"median_rms":0.0428226516},
+      {"time":2,"median_interface_edges":896,"median_energy_density":-0.00265036084,"median_mean":0.0000093928,"median_rms":0.0823700085},
+      {"time":4,"median_interface_edges":624,"median_energy_density":-0.0462292418,"median_mean":-0.00253654,"median_rms":0.351256416},
+      {"time":7,"median_interface_edges":498,"median_energy_density":-0.159549024,"median_mean":-0.0385096,"median_rms":0.813253412},
+      {"time":10,"median_interface_edges":450,"median_energy_density":-0.172662347,"median_mean":-0.0449547,"median_rms":0.866021018}
+    ],
+    "cahn_hilliard":[
+      {"time":0,"median_interface_edges":4064,"median_energy_density":0.0000466766094175,"median_mean":0.0000000000000000013,"median_rms":0.0796787599},
+      {"time":0.2,"median_interface_edges":1888,"median_energy_density":-0.0001335264355,"median_mean":0.0000000000000000008,"median_rms":0.0323303924},
+      {"time":0.5,"median_interface_edges":1612,"median_energy_density":-0.0001737418807,"median_mean":0.000000000000000001,"median_rms":0.0293029401},
+      {"time":1,"median_interface_edges":1488,"median_energy_density":-0.000210624218,"median_mean":0.0000000000000000005,"median_rms":0.0292795061},
+      {"time":2,"median_interface_edges":1396,"median_energy_density":-0.0003010178258,"median_mean":-0.0000000000000000004,"median_rms":0.0333621991},
+      {"time":4,"median_interface_edges":1344,"median_energy_density":-0.0006264001978,"median_mean":-0.0000000000000000095,"median_rms":0.0478286833},
+      {"time":7,"median_interface_edges":1326,"median_energy_density":-0.002043027466,"median_mean":0.0000000000000000117,"median_rms":0.0862504325},
+      {"time":10,"median_interface_edges":1316,"median_energy_density":-0.00656298047,"median_mean":0.0000000000000000167,"median_rms":0.157225865}
+    ]
+  },
+  "checks":{"cahn_hilliard_max_abs_mean_drift":5.063224145507306e-17,"sampled_energy_increase_events_gt_1e-8":{"allen_cahn":0,"cahn_hilliard":0}},
+  "interface_metric":"periodic nearest-neighbour sign-changing grid edges; not a sub-grid contour length",
+  "limitations":["Dimensionless illustrative coefficients; no material calibration.","The equations have different kinetics and characteristic time scales.","Allen-Cahn does not conserve mean; Cahn-Hilliard conserves it to numerical precision.","Interface edge count depends on grid and zero threshold.","Five seeds are exploratory, not broad statistical characterization."]
+}
