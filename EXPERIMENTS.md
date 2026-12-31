@@ -59,3 +59,11 @@
 - Model: `experiments/omega_multiboundary_003.py`.
 - Results: `experiments/results/omega_multiboundary_003_results.json`.
 - 20 seeds × 6 noise amplitudes; raw versus 9-point moving-average threshold crossings. Synthetic model only.
+
+
+## Ω-MULTIBOUNDARY-004 — двумерная топология областей уровня
+
+- Report: `docs/OMEGA-MULTIBOUNDARY-004-2D-LEVEL-SET-TOPOLOGY-2026-12-31.md`.
+- Model: `experiments/omega_multiboundary_004.py`.
+- Results: `experiments/results/omega_multiboundary_004_results.json`.
+- Checks: component split, threshold dependence and grid-size consistency. Synthetic scalar-field model only.
