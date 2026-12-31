@@ -1,3 +1,13 @@
+## 2027-01-01 — Ω-BOUNDARY-TRANSFER-018 held-out noise-response pilot
+
+- Added a three-domain synthetic graph benchmark with 30 training seeds and 50 independent held-out test seeds per domain.
+- Swept independent bounded node noise from 0.00 to 0.80 and compared fixed q=0 with a supervised threshold selected only on training seeds.
+- First sampled held-out noise amplitudes below median boundary F1=0.80: 0.55 (lattice), 0.60 (information SBM), 0.65 (synthetic AI graph).
+- Calibration did not materially move the failure points and sometimes reduced held-out F1.
+- Recorded the benchmark-specific ±0.5 encoding margin and the distinction between node balanced accuracy and edge-boundary F1.
+- This is an exploratory, non-preregistered synthetic pilot; no physical or deployed-AI inference is made.
+- See `docs/OMEGA-BOUNDARY-TRANSFER-018-RESULTS-2027-01-01.md`.
+
 ## 2027-01-01 — Ω-BOUNDARY-TRANSFER-018
 
 - Added an exploratory held-out noise-response benchmark with 30 training and 50 test seeds per synthetic domain.
