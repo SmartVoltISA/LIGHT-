@@ -1,0 +1,186 @@
+{
+  "experiment": "Ω-BOUNDARY-PHASE-016",
+  "date": "2027-01-01",
+  "reanalysis_of": "Ω-BOUNDARY-PHASE-013 saved script specification",
+  "grid": {
+    "N": 64,
+    "box_length": 64,
+    "dx": 1,
+    "periodic": true
+  },
+  "integration": {
+    "dt": 0.002,
+    "steps": 5000,
+    "final_time": 10
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "thresholds": [
+    -0.02,
+    0,
+    0.02
+  ],
+  "equations": {
+    "allen_cahn": "du/dt = D*lap(u) + R*u - u^3",
+    "cahn_hilliard": "du/dt = M*lap(-kappa*lap(u) - A*u + u^3)"
+  },
+  "summary": {
+    "allen_cahn": [
+      {
+        "time": 0,
+        "+0.00": {
+          "marching_squares_length": 3310.23,
+          "edge_length_proxy": 4064,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 0.2,
+        "+0.00": {
+          "marching_squares_length": 2057.488,
+          "edge_length_proxy": 2608,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 0.5,
+        "+0.00": {
+          "marching_squares_length": 1406.102,
+          "edge_length_proxy": 1804,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 1,
+        "+0.00": {
+          "marching_squares_length": 1039.624,
+          "edge_length_proxy": 1320,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 2,
+        "+0.00": {
+          "marching_squares_length": 711.779,
+          "edge_length_proxy": 896,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 4,
+        "+0.00": {
+          "marching_squares_length": 496.033,
+          "edge_length_proxy": 624,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 7,
+        "+0.00": {
+          "marching_squares_length": 389.21,
+          "edge_length_proxy": 498,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 10,
+        "+0.00": {
+          "marching_squares_length": 350.8913817762495,
+          "edge_length_proxy": 450,
+          "saddle_cells": 0
+        }
+      }
+    ],
+    "cahn_hilliard": [
+      {
+        "time": 0,
+        "+0.00": {
+          "marching_squares_length": 3310.23,
+          "edge_length_proxy": 4064,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 0.2,
+        "+0.00": {
+          "marching_squares_length": 1495.025,
+          "edge_length_proxy": 1888,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 0.5,
+        "+0.00": {
+          "marching_squares_length": 1294.751,
+          "edge_length_proxy": 1612,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 1,
+        "+0.00": {
+          "marching_squares_length": 1181.542,
+          "edge_length_proxy": 1488,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 2,
+        "+0.00": {
+          "marching_squares_length": 1094.311,
+          "edge_length_proxy": 1396,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 4,
+        "+0.00": {
+          "marching_squares_length": 1059.869,
+          "edge_length_proxy": 1344,
+          "saddle_cells": 0
+        }
+      },
+      {
+        "time": 7,
+        "+0.00": {
+          "marching_squares_length": 1041.075,
+          "edge_length_proxy": 1326,
+          "saddle_cells": 2
+        }
+      },
+      {
+        "time": 10,
+        "+0.00": {
+          "marching_squares_length": 1040.1886698059102,
+          "edge_length_proxy": 1316,
+          "saddle_cells": 2
+        }
+      }
+    ]
+  },
+  "final_time_threshold_sensitivity": {
+    "allen_cahn": {
+      "-0.02": 350.86046437300854,
+      "+0.00": 350.8913817762495,
+      "+0.02": 350.9221373012717
+    },
+    "cahn_hilliard": {
+      "-0.02": 1018.4027308872986,
+      "+0.00": 1040.1886698059102,
+      "+0.02": 1023.1908703036487
+    }
+  },
+  "limitations": [
+    "Reanalysis of saved Ω-013 specification, not an independent experiment.",
+    "Five seeds; exploratory only.",
+    "Only N=64; no grid refinement.",
+    "Local contour segment sum; no component/loop reconstruction.",
+    "Saddle-cell pairing uses bilinear centre-value rule.",
+    "No physical calibration."
+  ]
+}
