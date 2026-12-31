@@ -1,0 +1,499 @@
+{
+  "experiment": "Ω-BOUNDARY-TRANSFER-017",
+  "date": "2027-01-01",
+  "status": "executed",
+  "claim_scope": "measurement transfer only; no shared physical/dynamical law implied",
+  "protocol": {
+    "nodes_per_domain": 256,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "threshold": 0,
+    "threshold_delta": 0.1,
+    "clean_bounded_noise": 0.05,
+    "noisy_bounded_noise": 0.65,
+    "rewiring": "degree-preserving double-edge swaps; five successful swaps per original edge",
+    "primary_metric": "edge-boundary F1 against independently generated ground-truth boundary edges",
+    "decision_criteria": {
+      "median_clean_f1": ">=0.90",
+      "median_noisy_f1": ">=0.80",
+      "median_shuffle_gap": ">=0.25",
+      "homogeneous_boundary_edges": "0"
+    }
+  },
+  "homogeneous_controls": {
+    "physical_field": {
+      "predicted_boundary_edges": 0,
+      "pass": true
+    },
+    "information_network": {
+      "predicted_boundary_edges": 0,
+      "pass": true
+    },
+    "synthetic_ai_state_graph": {
+      "predicted_boundary_edges": 0,
+      "pass": true
+    }
+  },
+  "criteria": {
+    "physical_field": {
+      "clean_pass": true,
+      "noise_pass": false,
+      "shuffle_separation_pass": true,
+      "homogeneous_control_pass": true
+    },
+    "information_network": {
+      "clean_pass": true,
+      "noise_pass": false,
+      "shuffle_separation_pass": true,
+      "homogeneous_control_pass": true
+    },
+    "synthetic_ai_state_graph": {
+      "clean_pass": true,
+      "noise_pass": false,
+      "shuffle_separation_pass": true,
+      "homogeneous_control_pass": true
+    }
+  },
+  "overall_pass": false,
+  "rewiring_note": "Rewired extractor F1 is tautological because ground truth is recomputed on the rewired graph from the same known labels; retained only as an implementation sanity check, not a decision criterion.",
+  "limitations": [
+    "All three domains are synthetic graph benchmarks, including the physical-field lattice.",
+    "Node-state values encode known binary labels; this tests extraction/measurement transfer, not discovery of latent states.",
+    "Graph generators and partitions differ; node count is matched but degree distributions are not.",
+    "Component counts use ordinary graph connectivity; no physical embedding or contour length is inferred.",
+    "Degree-preserving rewiring changes graph topology; ground truth is recomputed on the rewired edge set.",
+    "Ten seeds are exploratory; results do not establish universal transfer to real materials, information systems or deployed AI."
+  ],
+  "domains": {
+    "physical_field": {
+      "summary": {
+        "median_clean_f1": 1,
+        "median_noisy_f1": 0.3443097997892518,
+        "median_shuffle_control_f1": 0.09386403920341987,
+        "median_noisy_threshold_f1": {
+          "-0.10": 0.35154462242562934,
+          "+0.00": 0.3443097997892518,
+          "+0.10": 0.34401408450704224
+        },
+        "median_clean_boundary_density": 0.0625,
+        "median_ground_truth_boundary_density": 0.0625,
+        "median_rewired_boundary_density": 0.498046875,
+        "median_shuffle_gap": 0.9061359607965802
+      },
+      "per_seed": {
+        "seed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "edge_count": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "truth_boundary_edges": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "clean_f1": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "noisy_f1": [
+          0.43662,
+          0.346154,
+          0.305882,
+          0.342105,
+          0.385714,
+          0.342466,
+          0.358974,
+          0.270588,
+          0.283951,
+          0.367647
+        ],
+        "threshold_f1": {
+          "-0.10": [
+            0.355263,
+            0.285714,
+            0.215909,
+            0.397059,
+            0.402985,
+            0.347826,
+            0.36,
+            0.303797,
+            0.255814,
+            0.412698
+          ],
+          "+0.00": [
+            0.43662,
+            0.346154,
+            0.305882,
+            0.342105,
+            0.385714,
+            0.342466,
+            0.358974,
+            0.270588,
+            0.283951,
+            0.367647
+          ],
+          "+0.10": [
+            0.337662,
+            0.35,
+            0.402778,
+            0.394366,
+            0.382353,
+            0.338028,
+            0.337838,
+            0.307692,
+            0.380952,
+            0.328767
+          ]
+        },
+        "shuffle_f1": [
+          0.108696,
+          0.095238,
+          0.093525,
+          0.07874,
+          0.112676,
+          0.092857,
+          0.094203,
+          0.092199,
+          0.106061,
+          0.090278
+        ],
+        "rewired_boundary_density": [
+          0.546875,
+          0.472656,
+          0.488281,
+          0.460938,
+          0.496094,
+          0.503906,
+          0.515625,
+          0.5,
+          0.472656,
+          0.53125
+        ]
+      }
+    },
+    "information_network": {
+      "summary": {
+        "median_clean_f1": 1,
+        "median_noisy_f1": 0.5849878803785645,
+        "median_shuffle_control_f1": 0.2710539196743695,
+        "median_noisy_threshold_f1": {
+          "-0.10": 0.6081634951019029,
+          "+0.00": 0.5849878803785645,
+          "+0.10": 0.5895595807794116
+        },
+        "median_clean_boundary_density": 0.19758509343592964,
+        "median_ground_truth_boundary_density": 0.19758509343592964,
+        "median_rewired_boundary_density": 0.49502859391903375,
+        "median_shuffle_gap": 0.7289460803256305
+      },
+      "per_seed": {
+        "seed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "edge_count": [
+          983,
+          959,
+          1024,
+          995,
+          986,
+          1010,
+          914,
+          946,
+          983,
+          1004
+        ],
+        "truth_boundary_edges": [
+          178,
+          163,
+          205,
+          194,
+          177,
+          203,
+          156,
+          190,
+          201,
+          204
+        ],
+        "clean_f1": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "noisy_f1": [
+          0.539419,
+          0.505176,
+          0.545775,
+          0.57197,
+          0.587269,
+          0.624277,
+          0.688776,
+          0.623016,
+          0.582707,
+          0.624031
+        ],
+        "threshold_f1": {
+          "-0.10": [
+            0.525,
+            0.503171,
+            0.479167,
+            0.590909,
+            0.619658,
+            0.601869,
+            0.680307,
+            0.62268,
+            0.614458,
+            0.64466
+          ],
+          "+0.00": [
+            0.539419,
+            0.505176,
+            0.545775,
+            0.57197,
+            0.587269,
+            0.624277,
+            0.688776,
+            0.623016,
+            0.582707,
+            0.624031
+          ],
+          "+0.10": [
+            0.49896,
+            0.5625,
+            0.605948,
+            0.580271,
+            0.576419,
+            0.608,
+            0.629268,
+            0.661191,
+            0.598848,
+            0.57197
+          ]
+        },
+        "shuffle_f1": [
+          0.267254,
+          0.253776,
+          0.301291,
+          0.261603,
+          0.256881,
+          0.279412,
+          0.218299,
+          0.28012,
+          0.305714,
+          0.274854
+        ],
+        "rewired_boundary_density": [
+          0.49237,
+          0.491137,
+          0.499023,
+          0.484422,
+          0.48783,
+          0.5,
+          0.498906,
+          0.4926,
+          0.497457,
+          0.498008
+        ]
+      }
+    },
+    "synthetic_ai_state_graph": {
+      "summary": {
+        "median_clean_f1": 1,
+        "median_noisy_f1": 0.7516111884017986,
+        "median_shuffle_control_f1": 0.45420647233336053,
+        "median_noisy_threshold_f1": {
+          "-0.10": 0.7553364969801554,
+          "+0.00": 0.7516111884017986,
+          "+0.10": 0.754710131361099
+        },
+        "median_clean_boundary_density": 0.412270960577457,
+        "median_ground_truth_boundary_density": 0.412270960577457,
+        "median_rewired_boundary_density": 0.5004152064651344,
+        "median_shuffle_gap": 0.5457935276666395
+      },
+      "per_seed": {
+        "seed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "edge_count": [
+          1798,
+          1807,
+          1802,
+          1811,
+          1806,
+          1803,
+          1801,
+          1808,
+          1801,
+          1803
+        ],
+        "truth_boundary_edges": [
+          746,
+          748,
+          740,
+          752,
+          740,
+          738,
+          741,
+          747,
+          744,
+          734
+        ],
+        "clean_f1": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "noisy_f1": [
+          0.72449,
+          0.723567,
+          0.685315,
+          0.727158,
+          0.755498,
+          0.747724,
+          0.828125,
+          0.780519,
+          0.779597,
+          0.771521
+        ],
+        "threshold_f1": {
+          "-0.10": [
+            0.709552,
+            0.727508,
+            0.648964,
+            0.730077,
+            0.755263,
+            0.758486,
+            0.808511,
+            0.75541,
+            0.78127,
+            0.784392
+          ],
+          "+0.00": [
+            0.72449,
+            0.723567,
+            0.685315,
+            0.727158,
+            0.755498,
+            0.747724,
+            0.828125,
+            0.780519,
+            0.779597,
+            0.771521
+          ],
+          "+0.10": [
+            0.688504,
+            0.752387,
+            0.705806,
+            0.757033,
+            0.763733,
+            0.745695,
+            0.796875,
+            0.807133,
+            0.780928,
+            0.727745
+          ]
+        },
+        "shuffle_f1": [
+          0.444846,
+          0.438875,
+          0.450755,
+          0.458134,
+          0.446352,
+          0.472239,
+          0.457658,
+          0.482635,
+          0.461074,
+          0.450755
+        ],
+        "rewired_boundary_density": [
+          0.523915,
+          0.505811,
+          0.521643,
+          0.49365,
+          0.493909,
+          0.500277,
+          0.495836,
+          0.500553,
+          0.481954,
+          0.520244
+        ]
+      }
+    }
+  }
+}
