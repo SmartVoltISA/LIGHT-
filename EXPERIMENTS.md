@@ -172,3 +172,14 @@
 - Circle perimeter relative error decreased from 0.06119% to 0.00095%; ellipse maximum angle-sweep error decreased from 0.25671% to 0.00381%.
 - A circle crossing the periodic seam retained the same convergence trend.
 - Geometry-metric validation only; no phase-field PDE or physical material was simulated. Saddle-cell ambiguity and noisy/percolating contours remain open checks.
+
+
+## Ω-BOUNDARY-PHASE-016 — повторное измерение фазовых границ
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-016-REMEASUREMENT-2027-01-01.md`.
+- Model: `experiments/omega_boundary_phase_016.py`; results: `experiments/results/omega_boundary_phase_016_results.json`.
+- Re-ran the exact saved Ω-013 specification (N=64, BOX=64, five seeds, t=10) and measured periodic marching-squares length at thresholds −0.02, 0, +0.02.
+- At t=10 and threshold 0, median contour length: 350.89 (Allen–Cahn), 1040.19 (Cahn–Hilliard); edge×dx proxies: 450 and 1316 respectively.
+- Manhattan edge proxy is larger than marching-squares local segment length in this setup; threshold sensitivity differs between models.
+- Audit found Ω-014 uses a different box length, grid set, seed count and final time from the saved Ω-013 script; these are not one matched convergence series.
+- Five seeds, one grid, dimensionless PDEs; exploratory remeasurement, not material physics. Saddle topology and loop reconstruction remain open.
