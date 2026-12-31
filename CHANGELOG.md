@@ -140,3 +140,11 @@
 - Four interfaces persisted at sampled times for two-domain initial states; single-domain controls produced two interfaces.
 - Recorded conservation distinction: Cahn–Hilliard mean conserved under periodic boundaries; diffusion-relaxation mean changed.
 - Explicitly classified as synthetic PDE computation; magnetic model is not vector LLG and no material calibration is claimed.
+
+
+## 2026-12-31 — Ω-BOUNDARY-PHASE-010
+
+- Added analytic topology-transition scan, executable NumPy script and JSON results.
+- Identified the 2-to-4 crossing transition at critical separation d≈2.640431 for the stated Gaussian profile and threshold.
+- Tested domain-amplitude and threshold dependence; a one-domain control gives two crossings.
+- Explicitly classified as a level-set topology model, not a dynamic PDE simulation or physical experiment.
