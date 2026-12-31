@@ -1,3 +1,12 @@
+## 2027-01-01 — Ω-BOUNDARY-TRANSFER-017
+
+- Executed the preregistered graph-boundary measurement-transfer benchmark on three synthetic graph substrates (256 nodes × 10 seeds per domain).
+- Rechecked the saved benchmark logic in the working environment; median clean/noisy/shuffle F1 values reproduce the archived result: lattice 1.000/0.344/0.094, information SBM 1.000/0.585/0.271, synthetic AI graph 1.000/0.752/0.454.
+- All domains failed the preregistered stress-noise criterion (median F1 ≥0.80); overall result remains NOT PASSED.
+- Corrected the preregistration status and removed the obsolete “not executed” registry entry.
+- Explicitly retained limitations: synthetic substrates only, labels encoded in clean node states, unmatched graph degree distributions, and rewired F1 is not an independent validation.
+- See `docs/OMEGA-BOUNDARY-TRANSFER-017-PREREGISTRATION-2027-01-01.md` and `docs/OMEGA-BOUNDARY-TRANSFER-017-RESULTS-2027-01-01.md`.
+
 ## 2026-12-31 — Ω-BOUNDARY-PHASE-007
 
 - Added grid and time-step convergence audit for the synthetic phase-field interface model.
