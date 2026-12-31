@@ -77,3 +77,11 @@
 - Compared three illustrative field-to-response mappings, 1–4 source configurations, threshold sensitivity and 20 deterministic noise seeds.
 - For two sources, the linear response produced crossing counts [2,2,4,4,4], while saturating and cooperative responses produced [2,2,2,4,4]. Four crossings are therefore model-dependent, not universal.
 - Synthetic computational model only; no calibrated material law or physical experiment.
+
+
+## Ω-BOUNDARY-PHASE-006 — материальный отклик и фазовые границы
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-006-MATERIAL-INTERFACES-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_006.py`.
+- Results: `experiments/results/omega_boundary_phase_006_results.json`.
+- Abstract Allen–Cahn phase-field model; four zero-level interfaces appear for the baseline parameters. Synthetic computation only, not a physical experiment.
