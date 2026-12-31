@@ -1,6 +1,7 @@
 {
   "experiment": "Ω-BOUNDARY-PHASE-016",
   "date": "2027-01-01",
+  "status": "executed_and_reaggregated",
   "reanalysis_of": "Ω-BOUNDARY-PHASE-013 saved script specification",
   "grid": {
     "N": 64,
@@ -11,7 +12,8 @@
   "integration": {
     "dt": 0.002,
     "steps": 5000,
-    "final_time": 10
+    "final_time": 10,
+    "method": "Fourier semi-implicit; nonlinear term explicit; scipy.fft backend"
   },
   "seeds": [
     0,
@@ -29,158 +31,179 @@
     "allen_cahn": "du/dt = D*lap(u) + R*u - u^3",
     "cahn_hilliard": "du/dt = M*lap(-kappa*lap(u) - A*u + u^3)"
   },
+  "parameters": {
+    "D": 1,
+    "R": 1,
+    "M": 1,
+    "kappa": 1,
+    "A": 1,
+    "initial_noise_sd": 0.08
+  },
   "summary": {
     "allen_cahn": [
-      {
-        "time": 0,
-        "+0.00": {
-          "marching_squares_length": 3310.23,
-          "edge_length_proxy": 4064,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 0.2,
-        "+0.00": {
-          "marching_squares_length": 2057.488,
-          "edge_length_proxy": 2608,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 0.5,
-        "+0.00": {
-          "marching_squares_length": 1406.102,
-          "edge_length_proxy": 1804,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 1,
-        "+0.00": {
-          "marching_squares_length": 1039.624,
-          "edge_length_proxy": 1320,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 2,
-        "+0.00": {
-          "marching_squares_length": 711.779,
-          "edge_length_proxy": 896,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 4,
-        "+0.00": {
-          "marching_squares_length": 496.033,
-          "edge_length_proxy": 624,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 7,
-        "+0.00": {
-          "marching_squares_length": 389.21,
-          "edge_length_proxy": 498,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 10,
-        "+0.00": {
-          "marching_squares_length": 350.8913817762495,
-          "edge_length_proxy": 450,
-          "saddle_cells": 0
-        }
-      }
+      [
+        0,
+        3123.588,
+        3310.23,
+        3128.198,
+        3908,
+        4064,
+        3900
+      ],
+      [
+        0.2,
+        1784.787,
+        2057.488,
+        1803.816,
+        2322,
+        2608,
+        2338
+      ],
+      [
+        0.5,
+        1229.944,
+        1406.102,
+        1150.314,
+        1592,
+        1804,
+        1498
+      ],
+      [
+        1,
+        915.826,
+        1039.624,
+        878.501,
+        1162,
+        1320,
+        1106
+      ],
+      [
+        2,
+        700.572,
+        711.779,
+        693.334,
+        896,
+        896,
+        872
+      ],
+      [
+        4,
+        497.02,
+        496.033,
+        493.275,
+        626,
+        624,
+        624
+      ],
+      [
+        7,
+        391.799,
+        389.21,
+        387.951,
+        500,
+        498,
+        498
+      ],
+      [
+        10,
+        350.86,
+        350.891,
+        350.922,
+        450,
+        450,
+        450
+      ]
     ],
     "cahn_hilliard": [
-      {
-        "time": 0,
-        "+0.00": {
-          "marching_squares_length": 3310.23,
-          "edge_length_proxy": 4064,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 0.2,
-        "+0.00": {
-          "marching_squares_length": 1495.025,
-          "edge_length_proxy": 1888,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 0.5,
-        "+0.00": {
-          "marching_squares_length": 1294.751,
-          "edge_length_proxy": 1612,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 1,
-        "+0.00": {
-          "marching_squares_length": 1181.542,
-          "edge_length_proxy": 1488,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 2,
-        "+0.00": {
-          "marching_squares_length": 1094.311,
-          "edge_length_proxy": 1396,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 4,
-        "+0.00": {
-          "marching_squares_length": 1059.869,
-          "edge_length_proxy": 1344,
-          "saddle_cells": 0
-        }
-      },
-      {
-        "time": 7,
-        "+0.00": {
-          "marching_squares_length": 1041.075,
-          "edge_length_proxy": 1326,
-          "saddle_cells": 2
-        }
-      },
-      {
-        "time": 10,
-        "+0.00": {
-          "marching_squares_length": 1040.1886698059102,
-          "edge_length_proxy": 1316,
-          "saddle_cells": 2
-        }
-      }
+      [
+        0,
+        3123.588,
+        3310.23,
+        3128.198,
+        3908,
+        4064,
+        3900
+      ],
+      [
+        0.2,
+        1235.719,
+        1495.025,
+        1184.941,
+        1568,
+        1888,
+        1528
+      ],
+      [
+        0.5,
+        1035.868,
+        1294.751,
+        964.693,
+        1336,
+        1612,
+        1254
+      ],
+      [
+        1,
+        921.115,
+        1181.542,
+        858.191,
+        1176,
+        1488,
+        1114
+      ],
+      [
+        2,
+        891.147,
+        1094.311,
+        848.215,
+        1146,
+        1396,
+        1088
+      ],
+      [
+        4,
+        940.136,
+        1059.869,
+        929.312,
+        1212,
+        1344,
+        1188
+      ],
+      [
+        7,
+        1000.568,
+        1041.075,
+        1002.547,
+        1270,
+        1326,
+        1272
+      ],
+      [
+        10,
+        1018.403,
+        1040.189,
+        1023.191,
+        1292,
+        1316,
+        1298
+      ]
     ]
   },
-  "final_time_threshold_sensitivity": {
-    "allen_cahn": {
-      "-0.02": 350.86046437300854,
-      "+0.00": 350.8913817762495,
-      "+0.02": 350.9221373012717
-    },
-    "cahn_hilliard": {
-      "-0.02": 1018.4027308872986,
-      "+0.00": 1040.1886698059102,
-      "+0.02": 1023.1908703036487
-    }
-  },
+  "columns": [
+    "time",
+    "length_at_-0.02",
+    "length_at_0",
+    "length_at_+0.02",
+    "edge_dx_at_-0.02",
+    "edge_dx_at_0",
+    "edge_dx_at_+0.02"
+  ],
+  "execution_note": "All ten trajectories completed in separate batches; medians computed from actual run outputs. FFT backend scipy.fft substituted for numpy.fft to accelerate execution.",
   "limitations": [
-    "Reanalysis of saved Ω-013 specification, not an independent experiment.",
-    "Five seeds; exploratory only.",
-    "Only N=64; no grid refinement.",
-    "Local contour segment sum; no component/loop reconstruction.",
-    "Saddle-cell pairing uses bilinear centre-value rule.",
-    "No physical calibration."
+    "Dimensionless synthetic PDEs; no material calibration.",
+    "Five seeds and one grid only.",
+    "Not an independent experiment; remeasurement of Ω-013 specification.",
+    "No connected-component or loop reconstruction.",
+    "Saddle-cell ambiguity rule retained."
   ]
 }
