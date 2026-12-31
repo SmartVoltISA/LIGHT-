@@ -1,0 +1,87 @@
+{
+  "id": "OMEGA-BOUNDARY-PHASE-006",
+  "classification": "synthetic phase-field computational model; not a physical experiment",
+  "parameters": {
+    "grid_points": 401,
+    "domain": [
+      -12,
+      12
+    ],
+    "dx": 0.06,
+    "D": 0.15,
+    "dt": 0.004,
+    "steps": 5000,
+    "source_amplitude": 0.55,
+    "source_width": 1,
+    "source_separation": 6,
+    "coupling": 1
+  },
+  "final_boundary_count": 4,
+  "boundary_passports": [
+    {
+      "id": "B1",
+      "position": -5.08218,
+      "absolute_gradient": 1.97923,
+      "inverse_gradient_length": 0.50525,
+      "model_energy_integral_pm0_8": 0.30574
+    },
+    {
+      "id": "B2",
+      "position": -0.91688,
+      "absolute_gradient": 1.9773,
+      "inverse_gradient_length": 0.50574,
+      "model_energy_integral_pm0_8": 0.30538
+    },
+    {
+      "id": "B3",
+      "position": 1.58633,
+      "absolute_gradient": 1.92572,
+      "inverse_gradient_length": 0.51929,
+      "model_energy_integral_pm0_8": 0.32865
+    },
+    {
+      "id": "B4",
+      "position": 5.78412,
+      "absolute_gradient": 2.02439,
+      "inverse_gradient_length": 0.49398,
+      "model_energy_integral_pm0_8": 0.28283
+    }
+  ],
+  "separation_scan": {
+    "4.0": 2,
+    "5.0": 4,
+    "5.5": 4,
+    "6.0": 4,
+    "7.0": 4,
+    "8.0": 4
+  },
+  "coupling_scan": {
+    "0.65": 0,
+    "0.8": 0,
+    "1.0": 4,
+    "1.2": 4,
+    "1.4": 4
+  },
+  "initial_noise_scan": {
+    "0": [
+      4,
+      4,
+      4
+    ],
+    "0.005": [
+      4,
+      4,
+      4
+    ],
+    "0.02": [
+      4,
+      4,
+      4
+    ]
+  },
+  "limitations": [
+    "Abstract order parameter, not calibrated to a real material",
+    "Model-defined energy, not measured physical energy",
+    "Interface count depends on geometry and coupling"
+  ]
+}
