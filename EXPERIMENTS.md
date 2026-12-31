@@ -85,3 +85,14 @@
 - Model: `experiments/omega_boundary_phase_006.py`.
 - Results: `experiments/results/omega_boundary_phase_006_results.json`.
 - Abstract Allen–Cahn phase-field model; four zero-level interfaces appear for the baseline parameters. Synthetic computation only, not a physical experiment.
+
+
+## Ω-BOUNDARY-PHASE-007 — численная сходимость и устойчивость четырёх интерфейсов
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-007-NUMERICAL-CONVERGENCE-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_007.py`.
+- Results: `experiments/results/omega_boundary_phase_007_results.json`.
+- Stable grid refinements at 201, 401 and 801 points retained four zero crossings; maximum root error relative to the 801-point reference fell from 0.0021632 to 0.0004100.
+- At 401 points, reducing dt from 0.002 to 0.001 changed roots by at most 3.66e-5.
+- An 801-point run with dt=0.004 was unstable; smaller dt restored finite results. This is numerical instability, not physical evidence.
+- Synthetic phase-field numerical audit only; no real material or calibrated physical parameters.
