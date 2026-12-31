@@ -131,3 +131,12 @@
 - Four crossings appeared for two separated domains in all four profiles; single-domain controls yielded two crossings.
 - Tested threshold sensitivity and 30-seed Gaussian-noise robustness; raw threshold counts are noise-sensitive.
 - Explicitly limited the claim: phenomenological synthetic profiles, not calibrated material simulations; no universal four-boundary law established.
+
+
+## 2026-12-31 — Ω-BOUNDARY-PHASE-009
+
+- Added dynamical PDE comparison script, JSON results and research report.
+- Compared Allen–Cahn-type phase relaxation, Cahn–Hilliard conserved scalar, scalar Landau magnetization proxy, and diffusion-relaxation concentration dynamics.
+- Four interfaces persisted at sampled times for two-domain initial states; single-domain controls produced two interfaces.
+- Recorded conservation distinction: Cahn–Hilliard mean conserved under periodic boundaries; diffusion-relaxation mean changed.
+- Explicitly classified as synthetic PDE computation; magnetic model is not vector LLG and no material calibration is claimed.
