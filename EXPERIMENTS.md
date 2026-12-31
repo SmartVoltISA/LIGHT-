@@ -51,3 +51,11 @@
 - Model: `experiments/omega_multiboundary_002.py`.
 - Results: `experiments/results/omega_multiboundary_002_results.json`.
 - Checks: multiple level-set crossings, topology change, static control and grid convergence. Synthetic model only; not a physical optical experiment.
+
+
+## Ω-MULTIBOUNDARY-003 — устойчивость границ к шуму
+
+- Report: `docs/OMEGA-MULTIBOUNDARY-003-NOISE-ROBUSTNESS-2026-12-31.md`.
+- Model: `experiments/omega_multiboundary_003.py`.
+- Results: `experiments/results/omega_multiboundary_003_results.json`.
+- 20 seeds × 6 noise amplitudes; raw versus 9-point moving-average threshold crossings. Synthetic model only.
