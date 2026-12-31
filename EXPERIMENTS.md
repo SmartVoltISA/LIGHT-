@@ -132,3 +132,13 @@
 - 1-D periodic Allen–Cahn gradient flow started from small correlated random perturbations of a homogeneous state; no domains were prescribed.
 - Across 20 seeds, median zero-crossing count fell from 27 initially to 2 by t=5; final distribution: 0 crossings (3), 2 (11), 4 (6).
 - Exact homogeneous and stable r=0 controls included. Result supports spontaneous domain formation and coarsening in this model, not a universal four-boundary law.
+
+
+## Ω-BOUNDARY-PHASE-012 — двумерное спонтанное образование доменов
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-012-2D-SPONTANEOUS-DOMAINS-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_012.py`; results: `experiments/results/omega_boundary_phase_012_results.json`.
+- 2D periodic scalar Allen–Cahn model, 96×96 grid, 10 independent seeds, random near-zero initial condition.
+- Median periodic sign-changing edge count declined from 9,225 at t=0 to 390 at t=80; median discrete free-energy density declined to -0.2204.
+- Stable homogeneous control (R=-1) decayed to RMS order parameter 3.61e-40.
+- Synthetic model only. Component labels do not merge across periodic seams; edge count is the primary interface metric.
