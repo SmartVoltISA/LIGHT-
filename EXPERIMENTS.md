@@ -114,3 +114,12 @@
 - Implemented Allen–Cahn-type phase relaxation, conservative Cahn–Hilliard scalar, scalar Landau magnetization proxy, and diffusion-relaxation concentration model.
 - Four interfaces persisted over the sampled time windows; one-domain controls yielded two in each model.
 - Cahn–Hilliard conserved the mean under periodic boundaries; diffusion-relaxation did not. Synthetic PDE comparison only; scalar magnetic proxy is not LLG micromagnetics.
+
+
+## Ω-BOUNDARY-PHASE-010 — топологические переходы интерфейсов
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-010-TOPOLOGY-TRANSITIONS-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_010.py`; results: `experiments/results/omega_boundary_phase_010_results.json`.
+- Scanned separation, one-domain amplitude and threshold for a two-Gaussian superlevel set.
+- At q=0.35 and width=1, the symmetric model changes from 2 to 4 crossings at critical separation d≈2.640431.
+- A single-domain control gives 2 crossings. This is an analytic topology test, not a dynamic PDE or physical-material experiment.
