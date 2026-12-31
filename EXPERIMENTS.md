@@ -152,3 +152,13 @@
 - Median sign-changing grid-edge count: both 4064 initially; at t=10 Allen–Cahn 450, Cahn–Hilliard 1316.
 - Cahn–Hilliard mean drift ≤5.1e-17; Allen–Cahn is non-conservative. Sampled model energy decreased in all ten trajectories.
 - Dimensionless exploratory comparison only; different PDE time scales, no material calibration, and edge count is a grid-dependent interface proxy.
+
+
+## Ω-BOUNDARY-PHASE-014 — пространственная и временная сходимость
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-014-SPATIAL-TEMPORAL-CONVERGENCE-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_014.py`; results: `experiments/results/omega_boundary_phase_014_results.json`.
+- Compared 64², 128² and 256² periodic grids, two seeds per grid, at fixed physical domain and smoothed-noise correlation length.
+- At t=1, Manhattan length proxy for Allen–Cahn: 267.50, 255.75, 280.50; for Cahn–Hilliard: 310.50, 315.00, 347.63. Spatial convergence is not established.
+- Halving dt at N=64, seed 0 preserved edge counts for both models; this is a limited time-step check.
+- Two-seed exploratory audit; edge×dx is orientation-biased, not a sub-grid contour estimator. No material calibration.
