@@ -208,3 +208,11 @@
 - Re-executed all ten trajectories (two models, five seeds each, 5000 steps) and replaced the JSON with values aggregated from actual runs.
 - Used scipy.fft as the compatible FFT backend for practical execution; equations, parameters, initial seeds and measurement procedure were unchanged.
 - Appended an explicit correction to the report. The result remains a dimensionless exploratory remeasurement, not a physical experiment or independent validation.
+
+
+## 2027-01-01 — Ω-BOUNDARY-PHASE-009–012 static audit
+
+- Audited source code, model equations, initial conditions, controls, periodic-boundary handling and basic explicit-step stability.
+- Analytically confirmed Ω-010 critical separation: 2.640431256487184, matching the saved result to rounding.
+- Explicitly classified Ω-009, Ω-011 and Ω-012 JSON values as not independently rerun in this audit.
+- Recorded why four interfaces are conditional on initialization, threshold, geometry, model and observation time; not a universal result.
