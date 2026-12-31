@@ -100,7 +100,7 @@ Before running:
 4. Run clean, noisy and all negative controls.
 5. Save code, raw outputs, aggregate JSON and this report update.
 
-No results are claimed in this preregistration.
+The original preregistration criteria are retained above; the execution appendix below records the later run.
 
 
 ## Execution appendix — 2027-01-01
