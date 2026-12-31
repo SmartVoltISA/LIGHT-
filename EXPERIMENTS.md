@@ -35,3 +35,11 @@
 `HYP-ID → гипотеза → H0 → метрика → параметры → тест → критерий → результат → воспроизводимость`.
 
 Нельзя менять критерий успеха после получения результата.
+
+
+## Ω-BOUNDARY-001 — свет, тень и динамика границы
+
+- Report: `docs/OMEGA-BOUNDARY-001-SHADOW-AND-BOUNDARY-DYNAMICS-2026-12-31.md`.
+- Executable analytical model: `experiments/omega_boundary_001.py` (Python standard library only).
+- Checks: geometric projection rate versus c; equality boundary of independently prescribed fields; stationary control.
+- Evidence class: analytical/computational model check, not physical experiment. See report for assumptions, controls and limitations.
