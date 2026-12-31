@@ -142,3 +142,13 @@
 - Median periodic sign-changing edge count declined from 9,225 at t=0 to 390 at t=80; median discrete free-energy density declined to -0.2204.
 - Stable homogeneous control (R=-1) decayed to RMS order parameter 3.61e-40.
 - Synthetic model only. Component labels do not merge across periodic seams; edge count is the primary interface metric.
+
+
+## Ω-BOUNDARY-PHASE-013 — сравнение 2D Allen–Cahn и Cahn–Hilliard
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-013-2D-ALLEN-CAHN-VS-CAHN-HILLIARD-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_013.py`; results: `experiments/results/omega_boundary_phase_013_results.json`.
+- Matched 64×64 periodic grid, same zero-mean initial fields for five seeds, Fourier semi-implicit integration to t=10.
+- Median sign-changing grid-edge count: both 4064 initially; at t=10 Allen–Cahn 450, Cahn–Hilliard 1316.
+- Cahn–Hilliard mean drift ≤5.1e-17; Allen–Cahn is non-conservative. Sampled model energy decreased in all ten trajectories.
+- Dimensionless exploratory comparison only; different PDE time scales, no material calibration, and edge count is a grid-dependent interface proxy.
