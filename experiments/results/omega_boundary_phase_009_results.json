@@ -1,0 +1,113 @@
+{
+  "experiment": "Ω-BOUNDARY-PHASE-009",
+  "date": "2026-12-31",
+  "model_class": "synthetic 1D dynamical PDE comparison",
+  "grid": {
+    "N": 512,
+    "domain_periodic": [
+      -12,
+      12
+    ],
+    "dx": 0.046875
+  },
+  "final_states": {
+    "phase_order_parameter": {
+      "threshold": 0,
+      "interface_count": 4,
+      "positions": [
+        -4.9999826,
+        -1.9999996,
+        1.9999996,
+        4.9999826
+      ],
+      "mean_initial": -0.5,
+      "mean_final": -0.500009283989,
+      "mean_change": -0.000009283989
+    },
+    "conserved_density_Cahn_Hilliard": {
+      "threshold": 0.4,
+      "interface_count": 4,
+      "positions": [
+        -4.8399317,
+        -2.1599768,
+        2.1599768,
+        4.8399317
+      ],
+      "mean_initial": 0.15,
+      "mean_final": 0.15,
+      "mean_change": 0
+    },
+    "scalar_magnetization_Landau_relaxation": {
+      "threshold": 0,
+      "interface_count": 4,
+      "positions": [
+        -4.9999833,
+        -1.9999842,
+        1.9999842,
+        4.9999833
+      ],
+      "mean_initial": -0.5,
+      "mean_final": -0.500000369042,
+      "mean_change": -3.69042e-7
+    },
+    "diffusion_reaction_concentration": {
+      "threshold": 0.4,
+      "interface_count": 4,
+      "positions": [
+        -5.1700457,
+        -1.8300094,
+        1.8300094,
+        5.1700457
+      ],
+      "mean_initial": 0.2875,
+      "mean_final": 0.283328341505,
+      "mean_change": -0.004171658495
+    }
+  },
+  "interface_count_trajectories": {
+    "phase_order_parameter": {
+      "0": 4,
+      "500": 4,
+      "1500": 4,
+      "3000": 4
+    },
+    "scalar_magnetization_Landau_relaxation": {
+      "0": 4,
+      "500": 4,
+      "1500": 4,
+      "3000": 4
+    },
+    "conserved_density_Cahn_Hilliard": {
+      "0": 4,
+      "5000": 4,
+      "15000": 4,
+      "30000": 4
+    },
+    "diffusion_reaction_concentration": {
+      "0": 4,
+      "500": 4,
+      "1500": 4,
+      "3000": 4
+    }
+  },
+  "single_domain_controls": {
+    "phase_order_parameter": 2,
+    "conserved_density_Cahn_Hilliard": 2,
+    "scalar_magnetization_Landau_relaxation": 2,
+    "diffusion_reaction_concentration": 2
+  },
+  "equations": {
+    "phase": "u_t = D u_xx - (u^3-u), Allen-Cahn-type nonconserved scalar",
+    "density": "c_t = M d_xx(c^3-c-kappa*c_xx), Cahn-Hilliard conserved scalar",
+    "magnetization": "m_t = D_m m_xx - (m^3-m), scalar Landau relaxational proxy",
+    "concentration": "c_t = D c_xx - gamma(c-c_base), diffusion plus linear relaxation"
+  },
+  "limitations": [
+    "Synthetic coefficients and initial profiles; not calibrated material parameters.",
+    "Magnetization is scalar relaxational order parameter, not vector Landau-Lifshitz-Gilbert dynamics.",
+    "Phase and magnetic scalar equations share Allen-Cahn-type mathematics.",
+    "Cahn-Hilliard conserves spatial mean under periodic boundaries; diffusion-reaction does not.",
+    "Periodic boundary conditions are computational convenience.",
+    "Four interfaces depend on two-domain initial topology and selected thresholds; not universal."
+  ]
+}
