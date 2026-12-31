@@ -122,3 +122,12 @@
 ## 2026-09-07 — LIGHT v0.1
 
 - Created the fundamental LIGHT research framework.
+
+
+## 2026-12-31 — Ω-BOUNDARY-PHASE-008
+
+- Added cross-domain interface comparison report, executable model and JSON results.
+- Compared phase-order, density-like, scalar magnetization-like and concentration-like profiles using fixed baseline thresholds.
+- Four crossings appeared for two separated domains in all four profiles; single-domain controls yielded two crossings.
+- Tested threshold sensitivity and 30-seed Gaussian-noise robustness; raw threshold counts are noise-sensitive.
+- Explicitly limited the claim: phenomenological synthetic profiles, not calibrated material simulations; no universal four-boundary law established.
