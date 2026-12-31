@@ -1,0 +1,24 @@
+{
+  "experiment":"Ω-MULTIBOUNDARY-004",
+  "status":"synthetic_2d_scalar_field_model_check_not_physical_optics",
+  "model":"sum of two 2D Gaussian intensity profiles",
+  "domain_half_width":5.0,
+  "sigma":1.0,
+  "distances":[1.6,2.0,2.4,2.8,3.2],
+  "thresholds":[0.3,0.5,0.7,0.9],
+  "threshold_component_counts_4_connected":{
+    "0.3":[1,1,1,2,2],
+    "0.5":[1,1,2,2,2],
+    "0.7":[1,1,2,2,2],
+    "0.9":[1,2,2,2,2]
+  },
+  "resolution_component_counts_q_0_5_4_connected":{
+    "81":[1,1,2,2,2],
+    "101":[1,1,2,2,2],
+    "151":[1,1,2,2,2],
+    "201":[1,1,2,2,2],
+    "301":[1,1,2,2,2],
+    "401":[1,1,2,2,2]
+  },
+  "checks":{"q_0_5_split_sequence_is_1_1_2_2_2":true,"same_sequence_all_tested_grid_sizes":true}
+}
