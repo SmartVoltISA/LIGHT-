@@ -189,3 +189,12 @@
 - The initially committed Ω-016 JSON was manually assembled, not captured from an execution. It has been replaced by a compact result file based on completed execution of all 10 trajectories (2 models × 5 seeds × 5000 steps).
 - The execution used scipy.fft as a compatible FFT backend; model equations, parameters, seeds, time step, grid and measurement rules were retained.
 - Treat the revised JSON and appended report note as the authoritative run record. This remains an exploratory dimensionless numerical remeasurement, not physical validation.
+
+
+## Ω-BOUNDARY-PHASE-009–012 — статический аудит (2027-01-01)
+
+- Добавлен код-аудит уравнений, инициализаций, контролей, периодических условий и численной устойчивости.
+- Ω-010 критическое расстояние независимо подтверждено аналитически: 2.640431256487184.
+- Ω-009, Ω-011 и Ω-012 не были полностью повторно запущены; их JSON-числа остаются архивными и не rerun-верифицированными.
+- Ограничения по числу доменов, периодическим компонентам и зависимости результата от начального профиля явно зафиксированы.
+- Подробности: docs/OMEGA-BOUNDARY-PHASE-009-012-STATIC-AUDIT-2027-01-01.md.
