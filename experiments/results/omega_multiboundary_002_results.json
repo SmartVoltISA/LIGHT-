@@ -1,0 +1,31 @@
+{
+  "experiment": "Ω-MULTIBOUNDARY-002",
+  "status": "synthetic_scalar_field_model_check_not_physical_experiment",
+  "model": "sum of two Gaussian intensity profiles; second centre moves at 0.5 coordinate_units/time_unit",
+  "domain": [-6.0, 10.0],
+  "thresholds": [0.2, 0.4, 0.6, 0.8],
+  "dynamic_boundary_counts_q_0_4": [2, 4, 4, 4, 4],
+  "static_control_boundary_counts": {
+    "0.2": [2, 2, 2, 2, 2],
+    "0.4": [2, 2, 2, 2, 2],
+    "0.6": [2, 2, 2, 2, 2],
+    "0.8": [4, 4, 4, 4, 4]
+  },
+  "grid_convergence_t2_q0_4": [
+    {"grid_points": 501, "root_count": 4, "max_position_error_vs_8001": 0.00013098962763455346},
+    {"grid_points": 1001, "root_count": 4, "max_position_error_vs_8001": 0.0000389525785134801995},
+    {"grid_points": 2001, "root_count": 4, "max_position_error_vs_8001": 0.000005867261722913852},
+    {"grid_points": 4001, "root_count": 4, "max_position_error_vs_8001": 0.0000017147152852614589}
+  ],
+  "checks": {
+    "static_control_topology_constant": true,
+    "dynamic_level_set_split_observed": true,
+    "grid_convergence_improves": true
+  },
+  "interpretation": [
+    "A scalar field can have multiple level-set boundaries at one threshold.",
+    "Changing field geometry can change boundary count without boundaries being material objects.",
+    "Boundary count depends on the chosen threshold.",
+    "This is a synthetic mathematical demonstration, not evidence that optical shadows obey this exact model."
+  ]
+}
