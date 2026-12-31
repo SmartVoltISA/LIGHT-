@@ -53,3 +53,5 @@
 
 - `docs/OMEGA-MULTIBOUNDARY-002-LEVEL-SET-TOPOLOGY-2026-12-31.md` — multiple level-set boundaries and topology change in a synthetic scalar field.
 - `docs/OMEGA-MULTIBOUNDARY-003-NOISE-ROBUSTNESS-2026-12-31.md` — noise sensitivity, filtering controls and boundary-count robustness.
+
+- `docs/OMEGA-MULTIBOUNDARY-004-2D-LEVEL-SET-TOPOLOGY-2026-12-31.md` — 2D excursion-set components and split transition across thresholds and grid sizes.
