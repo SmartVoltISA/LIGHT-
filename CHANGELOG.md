@@ -216,3 +216,11 @@
 - Analytically confirmed Ω-010 critical separation: 2.640431256487184, matching the saved result to rounding.
 - Explicitly classified Ω-009, Ω-011 and Ω-012 JSON values as not independently rerun in this audit.
 - Recorded why four interfaces are conditional on initialization, threshold, geometry, model and observation time; not a universal result.
+
+
+## 2027-01-01 — Ω-BOUNDARY-TRANSFER-017 preregistration
+
+- Preregistered a cross-domain benchmark for transfer of one graph-boundary measurement procedure across physical-field, information-network and synthetic AI-state substrates.
+- Fixed the primary metric, null hypothesis, negative controls, fairness rules and decision criteria before execution.
+- Explicitly limited the claim to measurement transfer; no common physical law or AI cognition claim is implied.
+- Status: protocol only; experiment not yet executed.
