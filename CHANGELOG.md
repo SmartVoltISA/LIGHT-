@@ -224,3 +224,12 @@
 - Fixed the primary metric, null hypothesis, negative controls, fairness rules and decision criteria before execution.
 - Explicitly limited the claim to measurement transfer; no common physical law or AI cognition claim is implied.
 - Status: protocol only; experiment not yet executed.
+
+
+## 2027-01-01 — Ω-BOUNDARY-TRANSFER-017 executed
+
+- Executed the shared boundary extractor on three synthetic graph classes, 256 nodes × 10 seeds each.
+- Clean median F1 was 1.0 in all domains; homogeneous and shuffle controls passed.
+- Stress-noise median F1 was 0.344 (physical lattice), 0.585 (information SBM), and 0.752 (synthetic AI graph); all failed the preregistered ≥0.80 criterion.
+- Overall transfer claim marked NOT PASSED. No common physical law or transfer to real deployed systems is inferred.
+- Added full per-seed result arrays and an explicit limitation that clean states encode the known labels.
