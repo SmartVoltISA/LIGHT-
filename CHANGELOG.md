@@ -173,3 +173,12 @@
 - Compared interface-edge proxy, model free-energy density and mean conservation.
 - At t=10 median edge counts were 450 (Allen–Cahn) and 1316 (Cahn–Hilliard); Cahn–Hilliard mean drift stayed below 5.1e-17.
 - Recorded the exploratory scope and limitations: dimensionless PDEs, five seeds, distinct kinetic time scales, no material calibration.
+
+
+## 2026-12-31 — Ω-BOUNDARY-PHASE-014
+
+- Added spatial-resolution and time-step refinement audit for 2D Allen–Cahn and Cahn–Hilliard.
+- Compared 64², 128² and 256² grids with two seeds per grid and a fixed physical noise-correlation length.
+- Added length-scaled edge proxy and recorded that spatial convergence is not yet established, especially for Cahn–Hilliard.
+- Halving dt at N=64 seed 0 preserved edge counts; explicitly limited this to a local time-step check.
+- Recorded exploratory sample size and orientation bias of the Manhattan interface metric.
