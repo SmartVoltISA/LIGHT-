@@ -55,3 +55,5 @@
 - `docs/OMEGA-MULTIBOUNDARY-003-NOISE-ROBUSTNESS-2026-12-31.md` — noise sensitivity, filtering controls and boundary-count robustness.
 
 - `docs/OMEGA-MULTIBOUNDARY-004-2D-LEVEL-SET-TOPOLOGY-2026-12-31.md` — 2D excursion-set components and split transition across thresholds and grid sizes.
+
+- `docs/OMEGA-BOUNDARY-IDENTITY-005-MATERIAL-RESPONSE-2026-12-31.md` — compares boundary properties under three illustrative field-to-material-response mappings; records threshold and noise sensitivity. Synthetic model only.
