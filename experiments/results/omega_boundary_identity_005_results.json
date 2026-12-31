@@ -1,0 +1,87 @@
+{
+  "id": "OMEGA-BOUNDARY-IDENTITY-005",
+  "classification": "synthetic computational model; not a physical experiment",
+  "primary_counts": {
+    "linear_two_sources": [
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    "saturating_two_sources": [
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "cooperative_two_sources": [
+      2,
+      2,
+      2,
+      4,
+      4
+    ]
+  },
+  "passport": [
+    {
+      "position": -2.015303,
+      "local_abs_gradient": 0.722012,
+      "inverse_gradient_length": 1.385019
+    },
+    {
+      "position": 0.210026,
+      "local_abs_gradient": 0.246682,
+      "inverse_gradient_length": 4.053801
+    },
+    {
+      "position": 0.541425,
+      "local_abs_gradient": 0.243089,
+      "inverse_gradient_length": 4.113724
+    },
+    {
+      "position": 2.668009,
+      "local_abs_gradient": 0.688391,
+      "inverse_gradient_length": 1.452662
+    }
+  ],
+  "threshold_sensitivity": {
+    "0.25": 2,
+    "0.35": 2,
+    "0.4": 4,
+    "0.45": 4,
+    "0.55": 4
+  },
+  "noise_20_seeds": {
+    "0": {
+      "raw_median": 4,
+      "filtered_median": 4
+    },
+    "0.002": {
+      "raw_median": 12,
+      "filtered_median": 4
+    },
+    "0.005": {
+      "raw_median": 32,
+      "filtered_median": 4
+    },
+    "0.01": {
+      "raw_median": 68,
+      "filtered_median": 7
+    }
+  },
+  "controls": [
+    "1–4 sources",
+    "three response mappings",
+    "five times",
+    "five thresholds",
+    "20 deterministic noise seeds",
+    "raw vs fixed 9-point moving average"
+  ],
+  "limitations": [
+    "1D level crossings are not automatically physical entities",
+    "no calibrated material law or lab data",
+    "four is not universal"
+  ]
+}
