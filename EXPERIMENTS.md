@@ -96,3 +96,12 @@
 - At 401 points, reducing dt from 0.002 to 0.001 changed roots by at most 3.66e-5.
 - An 801-point run with dt=0.004 was unstable; smaller dt restored finite results. This is numerical instability, not physical evidence.
 - Synthetic phase-field numerical audit only; no real material or calibrated physical parameters.
+
+
+## Ω-BOUNDARY-PHASE-008 — сравнение типов интерфейсов
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-008-CROSS-DOMAIN-INTERFACE-COMPARISON-2026-12-31.md`.
+- Model: `experiments/omega_boundary_phase_008.py`; results: `experiments/results/omega_boundary_phase_008_results.json`.
+- Compared phase-order, density-like, scalar magnetization-like and concentration-like profiles on a 12,001-point 1D grid.
+- Two separated domains produced four threshold crossings in all four baseline profiles; one-domain controls produced two. Threshold and noise sensitivity were explicitly tested.
+- Synthetic phenomenological comparison only. Density/concentration PDEs and micromagnetics were not dynamically solved; no universal four-boundary law is claimed.
