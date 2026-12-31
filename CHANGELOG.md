@@ -156,3 +156,12 @@
 - Across 20 seeds, median interface count decreased from 27 initially to 2 by t=5; final outcomes were 0, 2 or 4 interfaces depending on seed.
 - Added energy trace, mean-order-parameter trace, parameter sensitivity, exact homogeneous control and stable r=0 control.
 - Conclusion limited to spontaneous domain formation and coarsening in this synthetic scalar model; no universal four-boundary law claimed.
+
+
+## 2026-12-31 — Ω-BOUNDARY-PHASE-012
+
+- Added a 2D spontaneous-domain/coarsening experiment with a periodic scalar Allen–Cahn model.
+- Tested 10 deterministic seeds from small random perturbations around an unstable homogeneous state.
+- Median interface-edge count decreased from 9,225 to 390 over model time 0–80; discrete free-energy density decreased.
+- Added a stable homogeneous control with R=-1, which decayed to numerical zero.
+- Recorded periodic-component-label caveat and classified the result as a synthetic scalar-model computation, not a calibrated physical experiment.
