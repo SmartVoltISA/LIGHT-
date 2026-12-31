@@ -1,3 +1,10 @@
+## 2026-12-31 — Ω-MULTIBOUNDARY-002
+
+- Added `docs/OMEGA-MULTIBOUNDARY-002-LEVEL-SET-TOPOLOGY-2026-12-31.md`.
+- Added `experiments/omega_multiboundary_002.py` and its JSON result file.
+- Tested multiple level-set boundaries, a change from two to four crossings, a static control, and grid convergence.
+- Classified the result as a synthetic scalar-field model check, not a physical optical experiment.
+
 ## 2026-12-31 — Ω-BOUNDARY-001
 
 - Added `docs/OMEGA-BOUNDARY-001-SHADOW-AND-BOUNDARY-DYNAMICS-2026-12-31.md` with the light/shadow distinction, geometric boundary-speed derivation, causal-information limits, independent-fields construction, Ω mapping, test plan and explicit evidence limits.
