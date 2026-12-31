@@ -1,0 +1,34 @@
+{
+  "experiment":"Ω-BOUNDARY-PHASE-014",
+  "date":"2026-12-31",
+  "model_class":"dimensionless 2-D spatial and time-step refinement audit",
+  "domain_length":32,
+  "grid_sizes":[64,128,256],
+  "dt":0.002,
+  "final_time":1.0,
+  "seeds":[0,1],
+  "initial_noise_sd":0.08,
+  "initial_correlation_length":1.0,
+  "models":{
+    "allen_cahn":"du/dt = lap(u) + u - u^3",
+    "cahn_hilliard":"du/dt = lap(-lap(u) - u + u^3)"
+  },
+  "summary":{
+    "64":{
+      "allen_cahn":[{"time":0,"median_edges":852,"median_length_proxy":426},{"time":0.25,"median_edges":704,"median_length_proxy":352},{"time":0.5,"median_edges":621,"median_length_proxy":310.5},{"time":1,"median_edges":535,"median_length_proxy":267.5}],
+      "cahn_hilliard":[{"time":0,"median_edges":852,"median_length_proxy":426},{"time":0.25,"median_edges":691,"median_length_proxy":345.5},{"time":0.5,"median_edges":656,"median_length_proxy":328},{"time":1,"median_edges":621,"median_length_proxy":310.5}]},
+    "128":{
+      "allen_cahn":[{"time":0,"median_edges":1819,"median_length_proxy":454.75},{"time":0.25,"median_edges":1419,"median_length_proxy":354.75},{"time":0.5,"median_edges":1233,"median_length_proxy":308.25},{"time":1,"median_edges":1023,"median_length_proxy":255.75}],
+      "cahn_hilliard":[{"time":0,"median_edges":1819,"median_length_proxy":454.75},{"time":0.25,"median_edges":1371,"median_length_proxy":342.75},{"time":0.5,"median_edges":1306,"median_length_proxy":326.5},{"time":1,"median_edges":1260,"median_length_proxy":315}]},
+    "256":{
+      "allen_cahn":[{"time":0,"median_edges":3913,"median_length_proxy":489.125},{"time":0.25,"median_edges":3105,"median_length_proxy":388.125},{"time":0.5,"median_edges":2736,"median_length_proxy":342},{"time":1,"median_edges":2244,"median_length_proxy":280.5}],
+      "cahn_hilliard":[{"time":0,"median_edges":3913,"median_length_proxy":489.125},{"time":0.25,"median_edges":3082,"median_length_proxy":385.25},{"time":0.5,"median_edges":2918,"median_length_proxy":364.75},{"time":1,"median_edges":2781,"median_length_proxy":347.625}]}
+  },
+  "dt_refinement_N64_seed0":{
+    "allen_cahn":{"0.002":{"edges":538,"mean":-0.0003545256935058184,"rms":0.12153617284690213},"0.001":{"edges":538,"mean":-0.0003544301317725748,"rms":0.12150331961289859}},
+    "cahn_hilliard":{"0.002":{"edges":640,"mean":-3.469446951953614e-18,"rms":0.0792961986006292},"0.001":{"edges":640,"mean":-1.0408340855860843e-17,"rms":0.0792941213910184}}
+  },
+  "checks":{"max_abs_Cahn_Hilliard_mean":1.04e-17},
+  "metric":"periodic nearest-neighbour sign-changing edge count; length proxy = edges*dx",
+  "limitations":["Two seeds per grid are exploratory only.","Different grid sizes use same noise distribution and physical smoothing length, not identical pixelwise initial arrays.","Manhattan edge length has orientation bias and is not a sub-grid contour estimator.","No material calibration; equations are dimensionless.","Grid trend is not fully converged, especially for Cahn-Hilliard at N=256."]
+}
