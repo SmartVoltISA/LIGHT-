@@ -1,6 +1,6 @@
 # Ω-BOUNDARY-TRANSFER-017 — preregistration of cross-domain boundary measurement
 
-Status: PREREGISTERED / NOT YET EXECUTED
+Status: EXECUTED — preregistered criteria not met
 Date: 2027-01-01
 
 ## 1. Question
