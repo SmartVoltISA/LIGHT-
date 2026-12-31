@@ -101,3 +101,12 @@ Before running:
 5. Save code, raw outputs, aggregate JSON and this report update.
 
 No results are claimed in this preregistration.
+
+
+## Execution appendix — 2027-01-01
+
+The benchmark was executed with the following implementation values, which were fixed in the executable script before running: 256 nodes per domain; seeds 0–9; threshold q=0; threshold perturbations ±0.1; clean bounded state noise ±0.05; stress noise ±0.65; and five successful degree-preserving edge swaps per original edge.
+
+This appendix records implementation details after execution; it does not alter the original pass/fail criteria above. The measured stress-noise median F1 was 0.344 (physical-field lattice), 0.585 (information SBM), and 0.752 (synthetic AI graph), so all three failed the preregistered ≥0.80 stress-noise criterion. Clean median F1 was 1.0 in all three domains; shuffle separation and homogeneous controls passed in all three.
+
+The benchmark is therefore **not a full pass**. The clean test measures extraction from states that already encode the known labels; it does not test latent-state discovery. Rewiring is diagnostic only because ground truth is recomputed on the rewired graph using the same labels.
