@@ -1,3 +1,11 @@
+## 2026-12-31 — Ω-MULTIBOUNDARY-003
+
+- Added `docs/OMEGA-MULTIBOUNDARY-003-NOISE-ROBUSTNESS-2026-12-31.md`.
+- Added `experiments/omega_multiboundary_003.py` and JSON results.
+- Tested 20 deterministic noise seeds at six noise amplitudes, with raw and 9-point moving-average boundary counts.
+- Found strong noise sensitivity in raw threshold crossings; smoothing suppresses some spurious crossings but is not neutral.
+- Result is explicitly classified as a synthetic model check, not a physical optical experiment.
+
 ## 2026-12-31 — Ω-MULTIBOUNDARY-002
 
 - Added `docs/OMEGA-MULTIBOUNDARY-002-LEVEL-SET-TOPOLOGY-2026-12-31.md`.
