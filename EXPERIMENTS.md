@@ -67,3 +67,13 @@
 - Model: `experiments/omega_multiboundary_004.py`.
 - Results: `experiments/results/omega_multiboundary_004_results.json`.
 - Checks: component split, threshold dependence and grid-size consistency. Synthetic scalar-field model only.
+
+
+## Ω-BOUNDARY-IDENTITY-005 — свойства границ и отклик материала
+
+- Report: `docs/OMEGA-BOUNDARY-IDENTITY-005-MATERIAL-RESPONSE-2026-12-31.md`.
+- Model: `experiments/omega_boundary_identity_005.py`.
+- Results: `experiments/results/omega_boundary_identity_005_results.json`.
+- Compared three illustrative field-to-response mappings, 1–4 source configurations, threshold sensitivity and 20 deterministic noise seeds.
+- For two sources, the linear response produced crossing counts [2,2,4,4,4], while saturating and cooperative responses produced [2,2,2,4,4]. Four crossings are therefore model-dependent, not universal.
+- Synthetic computational model only; no calibrated material law or physical experiment.
