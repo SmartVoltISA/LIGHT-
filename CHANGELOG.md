@@ -200,3 +200,11 @@
 - At t=10, threshold 0 medians: Allen–Cahn 350.89 vs 450 edge proxy; Cahn–Hilliard 1040.19 vs 1316 edge proxy.
 - Recorded a configuration mismatch between Ω-013 and Ω-014; the latter is not a direct refinement of the saved Ω-013 run.
 - Explicit limitations: five seeds, one grid, dimensionless equations, unresolved component/loop topology and saddle ambiguity.
+
+
+## 2027-01-01 — Ω-016 execution provenance correction
+
+- Corrected the Ω-016 result provenance: the first JSON had been manually assembled and was not an execution capture.
+- Re-executed all ten trajectories (two models, five seeds each, 5000 steps) and replaced the JSON with values aggregated from actual runs.
+- Used scipy.fft as the compatible FFT backend for practical execution; equations, parameters, initial seeds and measurement procedure were unchanged.
+- Appended an explicit correction to the report. The result remains a dimensionless exploratory remeasurement, not a physical experiment or independent validation.
