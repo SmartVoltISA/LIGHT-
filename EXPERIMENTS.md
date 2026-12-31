@@ -183,3 +183,9 @@
 - Manhattan edge proxy is larger than marching-squares local segment length in this setup; threshold sensitivity differs between models.
 - Audit found Ω-014 uses a different box length, grid set, seed count and final time from the saved Ω-013 script; these are not one matched convergence series.
 - Five seeds, one grid, dimensionless PDEs; exploratory remeasurement, not material physics. Saddle topology and loop reconstruction remain open.
+
+
+### Ω-016 — provenance correction (2027-01-01)
+- The initially committed Ω-016 JSON was manually assembled, not captured from an execution. It has been replaced by a compact result file based on completed execution of all 10 trajectories (2 models × 5 seeds × 5000 steps).
+- The execution used scipy.fft as a compatible FFT backend; model equations, parameters, seeds, time step, grid and measurement rules were retained.
+- Treat the revised JSON and appended report note as the authoritative run record. This remains an exploratory dimensionless numerical remeasurement, not physical validation.
