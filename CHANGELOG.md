@@ -1,3 +1,11 @@
+## 2027-01-01 — Ω-BOUNDARY-TRANSFER-018
+
+- Added an exploratory held-out noise-response benchmark with 30 training and 50 test seeds per synthetic domain.
+- Swept bounded node-state noise from 0.00 to 0.80; compared fixed q=0 with supervised threshold calibration on separate training seeds.
+- First sampled median boundary F1 <0.80: physical lattice 0.55, information SBM 0.60, synthetic AI graph 0.65.
+- Found boundary F1 degrades more sharply than node balanced accuracy; threshold calibration did not consistently repair the loss.
+- Explicitly labelled the run exploratory and not preregistered; archived code, full JSON and report. No real-world or universal threshold claim.
+
 ## 2027-01-01 — Ω-BOUNDARY-TRANSFER-017
 
 - Executed the preregistered graph-boundary measurement-transfer benchmark on three synthetic graph substrates (256 nodes × 10 seeds per domain).
