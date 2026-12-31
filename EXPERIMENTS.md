@@ -162,3 +162,13 @@
 - At t=1, Manhattan length proxy for Allen–Cahn: 267.50, 255.75, 280.50; for Cahn–Hilliard: 310.50, 315.00, 347.63. Spatial convergence is not established.
 - Halving dt at N=64, seed 0 preserved edge counts for both models; this is a limited time-step check.
 - Two-seed exploratory audit; edge×dx is orientation-biased, not a sub-grid contour estimator. No material calibration.
+
+
+## Ω-BOUNDARY-PHASE-015 — валидация периодической marching-squares метрики
+
+- Report: `docs/OMEGA-BOUNDARY-PHASE-015-MARCHING-SQUARES-METRIC-VALIDATION-2027-01-01.md`.
+- Model: `experiments/omega_boundary_phase_015.py`; results: `experiments/results/omega_boundary_phase_015_results.json`.
+- Validated periodic contour length on analytic circles and rotated ellipses at 64², 128², 256² and 512².
+- Circle perimeter relative error decreased from 0.06119% to 0.00095%; ellipse maximum angle-sweep error decreased from 0.25671% to 0.00381%.
+- A circle crossing the periodic seam retained the same convergence trend.
+- Geometry-metric validation only; no phase-field PDE or physical material was simulated. Saddle-cell ambiguity and noisy/percolating contours remain open checks.
