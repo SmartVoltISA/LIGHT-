@@ -50,3 +50,6 @@
 - `tests/test_frequency_grid.py`, `tests/test_schema.py` — implementation tests (execution status must be checked in the reproduction log).
 - `docs/OMEGA-SPECTRUM-IMPLEMENTATION-001.md` — implementation scope and scan boundaries.
 - `docs/OMEGA-LIGHT-REPRODUCTION-CAMPAIGN-BASELINE-2026-12-19.md` — source-archive SHA audit and exact rerun acceptance criteria.
+
+- `docs/OMEGA-MULTIBOUNDARY-002-LEVEL-SET-TOPOLOGY-2026-12-31.md` — multiple level-set boundaries and topology change in a synthetic scalar field.
+- `docs/OMEGA-MULTIBOUNDARY-003-NOISE-ROBUSTNESS-2026-12-31.md` — noise sensitivity, filtering controls and boundary-count robustness.
