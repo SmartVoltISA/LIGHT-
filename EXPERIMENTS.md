@@ -218,3 +218,13 @@
 - First sampled noise amplitude where held-out median boundary F1 falls below 0.80: 0.55 (physical lattice), 0.60 (information SBM), 0.65 (synthetic AI graph).
 - Threshold calibration did not consistently improve held-out results. Node balanced accuracy remained higher than boundary F1 near the degradation region.
 - Exploratory pilot, not preregistered or confirmatory. Synthetic encoded-label benchmark only; no physical or deployed-AI inference.
+
+
+## Ω-BOUNDARY-TRANSFER-019 — matched-rate error topology
+
+- Code: `experiments/omega_boundary_transfer_019.py`; results: `experiments/results/omega_boundary_transfer_019_results.json`; report: `docs/OMEGA-BOUNDARY-TRANSFER-019-RESULTS-2027-01-01.md`.
+- Three synthetic graph substrates, 256 nodes each, 50 seeds per domain; node error rates 1–20%.
+- Compared random node-label flips with graph-connected clustered flips at exactly matched error counts.
+- At 10% errors, median boundary F1 random vs clustered: lattice 0.361/0.619, information SBM 0.640/0.676, synthetic AI graph 0.787/0.801. Node accuracy is identical between paired conditions.
+- Clustered errors retained higher median boundary F1 at every tested rate. Effect is much larger on the lattice than on the denser graph substrates.
+- Connectivity audit: 3,000 generated clustered error sets were connected. Synthetic controlled test only; no real-world or universal-law inference.
