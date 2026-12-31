@@ -1,3 +1,10 @@
+## 2026-12-31 — Ω-BOUNDARY-PHASE-007
+
+- Added grid and time-step convergence audit for the synthetic phase-field interface model.
+- Four zero crossings persist across stable 201/401/801-point grids; root-position discrepancy decreases with refinement.
+- Recorded time-step comparison and an unstable high-resolution/large-step run as a numerical stability failure.
+- Explicitly retained the evidence boundary: numerical convergence in an abstract model is not proof of four universal physical entities.
+
 ## 2026-12-31 — Ω-BOUNDARY-IDENTITY-005
 
 - Added a field-to-material-response study with three illustrative response mappings.
