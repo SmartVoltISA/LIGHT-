@@ -191,3 +191,12 @@
 - Circle relative perimeter error fell from 0.06119% at 64² to 0.00095% at 512²; ellipse worst-angle error fell from 0.25671% to 0.00381%.
 - Explicitly classified as geometric metric validation, not a PDE or physical-material experiment.
 - Recorded saddle-cell ambiguity and noisy/percolating contour limitations; next step is application to phase-field trajectories.
+
+
+## 2027-01-01 — Ω-BOUNDARY-PHASE-016
+
+- Re-ran the exact saved Ω-013 specification and remeasured its periodic phase interfaces using the Ω-015 marching-squares metric.
+- Compared marching-squares contour length with edge×dx at three thresholds and eight time samples.
+- At t=10, threshold 0 medians: Allen–Cahn 350.89 vs 450 edge proxy; Cahn–Hilliard 1040.19 vs 1316 edge proxy.
+- Recorded a configuration mismatch between Ω-013 and Ω-014; the latter is not a direct refinement of the saved Ω-013 run.
+- Explicit limitations: five seeds, one grid, dimensionless equations, unresolved component/loop topology and saddle ambiguity.
