@@ -1,0 +1,238 @@
+{
+  "experiment": "Ω-BOUNDARY-PHASE-010",
+  "model_class": "analytic 1D two-Gaussian superlevel-set topology scan",
+  "grid": {
+    "N": 24001,
+    "xmin": -12,
+    "xmax": 12,
+    "dx": 0.001
+  },
+  "fixed_parameters": {
+    "threshold": 0.35,
+    "width": 1,
+    "baseline_amplitudes": [
+      1,
+      1
+    ]
+  },
+  "baseline": {
+    "separation": 6,
+    "count": 4,
+    "roots": [
+      -4.0246084064,
+      -1.9753915936,
+      1.9753915936,
+      4.0246084064
+    ]
+  },
+  "separation_scan": [
+    {
+      "separation": 0.5,
+      "count": 2
+    },
+    {
+      "separation": 1,
+      "count": 2
+    },
+    {
+      "separation": 1.5,
+      "count": 2
+    },
+    {
+      "separation": 2,
+      "count": 2
+    },
+    {
+      "separation": 2.5,
+      "count": 2
+    },
+    {
+      "separation": 2.6,
+      "count": 2
+    },
+    {
+      "separation": 2.64,
+      "count": 2
+    },
+    {
+      "separation": 2.65,
+      "count": 4
+    },
+    {
+      "separation": 2.7,
+      "count": 4
+    },
+    {
+      "separation": 2.8,
+      "count": 4
+    },
+    {
+      "separation": 2.9,
+      "count": 4
+    },
+    {
+      "separation": 3,
+      "count": 4
+    },
+    {
+      "separation": 3.5,
+      "count": 4
+    },
+    {
+      "separation": 4,
+      "count": 4
+    },
+    {
+      "separation": 4.5,
+      "count": 4
+    },
+    {
+      "separation": 5,
+      "count": 4
+    },
+    {
+      "separation": 6,
+      "count": 4
+    },
+    {
+      "separation": 7,
+      "count": 4
+    },
+    {
+      "separation": 8,
+      "count": 4
+    },
+    {
+      "separation": 10,
+      "count": 4
+    }
+  ],
+  "critical_separation": {
+    "value": 2.640431256487185,
+    "criterion": "midpoint profile equals fixed threshold"
+  },
+  "amplitude_scan": [
+    {
+      "weaker_domain_amplitude": 0.1,
+      "count": 2
+    },
+    {
+      "weaker_domain_amplitude": 0.2,
+      "count": 2
+    },
+    {
+      "weaker_domain_amplitude": 0.3,
+      "count": 2
+    },
+    {
+      "weaker_domain_amplitude": 0.34,
+      "count": 2
+    },
+    {
+      "weaker_domain_amplitude": 0.35,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 0.36,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 0.4,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 0.5,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 0.6,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 0.75,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 1,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 1.25,
+      "count": 4
+    },
+    {
+      "weaker_domain_amplitude": 1.5,
+      "count": 4
+    }
+  ],
+  "threshold_scan": [
+    {
+      "threshold": 0.05,
+      "count": 4
+    },
+    {
+      "threshold": 0.1,
+      "count": 4
+    },
+    {
+      "threshold": 0.15,
+      "count": 4
+    },
+    {
+      "threshold": 0.2,
+      "count": 4
+    },
+    {
+      "threshold": 0.25,
+      "count": 4
+    },
+    {
+      "threshold": 0.3,
+      "count": 4
+    },
+    {
+      "threshold": 0.35,
+      "count": 4
+    },
+    {
+      "threshold": 0.4,
+      "count": 4
+    },
+    {
+      "threshold": 0.45,
+      "count": 4
+    },
+    {
+      "threshold": 0.5,
+      "count": 4
+    },
+    {
+      "threshold": 0.6,
+      "count": 4
+    },
+    {
+      "threshold": 0.7,
+      "count": 4
+    },
+    {
+      "threshold": 0.8,
+      "count": 4
+    },
+    {
+      "threshold": 1,
+      "count": 4
+    }
+  ],
+  "one_domain_control": {
+    "count": 2,
+    "roots": [
+      -1.0246084064,
+      1.0246084064
+    ]
+  },
+  "limitations": [
+    "No time-dependent PDE is integrated.",
+    "No calibrated material law or laboratory data are used.",
+    "At the exact tangency, strict sign-change detection may omit the double root."
+  ]
+}
