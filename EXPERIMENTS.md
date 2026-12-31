@@ -43,3 +43,11 @@
 - Executable analytical model: `experiments/omega_boundary_001.py` (Python standard library only).
 - Checks: geometric projection rate versus c; equality boundary of independently prescribed fields; stationary control.
 - Evidence class: analytical/computational model check, not physical experiment. See report for assumptions, controls and limitations.
+
+
+## Ω-MULTIBOUNDARY-002 — множественные границы и топология уровней
+
+- Report: `docs/OMEGA-MULTIBOUNDARY-002-LEVEL-SET-TOPOLOGY-2026-12-31.md`.
+- Model: `experiments/omega_multiboundary_002.py`.
+- Results: `experiments/results/omega_multiboundary_002_results.json`.
+- Checks: multiple level-set crossings, topology change, static control and grid convergence. Synthetic model only; not a physical optical experiment.
