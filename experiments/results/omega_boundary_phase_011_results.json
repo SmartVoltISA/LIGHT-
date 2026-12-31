@@ -1,0 +1,241 @@
+{
+  "experiment": "Ω-BOUNDARY-PHASE-011",
+  "date": "2026-12-31",
+  "model": "1-D scalar Allen-Cahn gradient flow, periodic boundary",
+  "equation": "dm/dt = D*d2m/dx2 + r*m - u*m^3",
+  "parameters": {
+    "L": 32,
+    "N": 256,
+    "dx": 0.125,
+    "D": 0.5,
+    "r": 1,
+    "u": 1,
+    "dt": 0.01,
+    "steps": 4000,
+    "final_time": 40,
+    "noise_sd": 0.05,
+    "initial_noise_correlation_sigma_grid_points": 2
+  },
+  "seed_count": 20,
+  "checkpoint_steps": [
+    0,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    4000
+  ],
+  "interface_count_statistics": {
+    "0": {
+      "median": 27,
+      "min": 20,
+      "max": 38,
+      "distribution": {
+        "20": 2,
+        "22": 1,
+        "24": 2,
+        "26": 5,
+        "28": 1,
+        "30": 1,
+        "32": 3,
+        "34": 2,
+        "36": 2,
+        "38": 1
+      }
+    },
+    "50": {
+      "median": 11,
+      "min": 6,
+      "max": 12,
+      "distribution": {
+        "6": 2,
+        "8": 5,
+        "10": 3,
+        "12": 10
+      }
+    },
+    "100": {
+      "median": 8,
+      "min": 4,
+      "max": 12,
+      "distribution": {
+        "4": 3,
+        "6": 6,
+        "8": 7,
+        "10": 2,
+        "12": 2
+      }
+    },
+    "250": {
+      "median": 4,
+      "min": 2,
+      "max": 6,
+      "distribution": {
+        "2": 3,
+        "4": 11,
+        "6": 6
+      }
+    },
+    "500": {
+      "median": 2,
+      "min": 0,
+      "max": 6,
+      "distribution": {
+        "0": 1,
+        "2": 10,
+        "4": 8,
+        "6": 1
+      }
+    },
+    "1000": {
+      "median": 2,
+      "min": 0,
+      "max": 4,
+      "distribution": {
+        "0": 3,
+        "2": 10,
+        "4": 7
+      }
+    },
+    "2000": {
+      "median": 2,
+      "min": 0,
+      "max": 4,
+      "distribution": {
+        "0": 3,
+        "2": 11,
+        "4": 6
+      }
+    },
+    "4000": {
+      "median": 2,
+      "min": 0,
+      "max": 4,
+      "distribution": {
+        "0": 3,
+        "2": 11,
+        "4": 6
+      }
+    }
+  },
+  "seed0_energy_trace": {
+    "0": 0.0955559080079375,
+    "50": -0.006878120312052277,
+    "100": -0.02473529811354964,
+    "250": -0.3286742562806356,
+    "500": -4.974141814065481,
+    "1000": -6.669341588383352,
+    "2000": -6.66942801361547,
+    "4000": -6.669428013628154
+  },
+  "seed0_mean_trace": {
+    "0": 0.00023207100445772968,
+    "50": 0.0003759413573493327,
+    "100": 0.000592326304977157,
+    "250": 0.0003767551027837185,
+    "500": -0.170615463267207,
+    "1000": -0.2780784887560397,
+    "2000": -0.27810862775592526,
+    "4000": -0.27810863052902207
+  },
+  "final_count_distribution_20_seeds": {
+    "0": 3,
+    "2": 11,
+    "4": 6
+  },
+  "parameter_sensitivity_median_counts_10_seeds": {
+    "noise_0_01": {
+      "0": 26,
+      "50": 11,
+      "100": 7,
+      "250": 4,
+      "500": 3,
+      "1000": 2,
+      "2000": 2,
+      "4000": 2
+    },
+    "noise_0_05": {
+      "0": 26,
+      "50": 11,
+      "100": 7,
+      "250": 4,
+      "500": 3,
+      "1000": 2,
+      "2000": 2,
+      "4000": 2
+    },
+    "noise_0_10": {
+      "0": 26,
+      "50": 11,
+      "100": 7,
+      "250": 4,
+      "500": 3,
+      "1000": 2,
+      "2000": 2,
+      "4000": 2
+    },
+    "corr_1": {
+      "0": 58,
+      "50": 11,
+      "100": 7,
+      "250": 4,
+      "500": 3,
+      "1000": 2,
+      "2000": 2,
+      "4000": 2
+    },
+    "corr_4": {
+      "0": 16,
+      "50": 8,
+      "100": 6,
+      "250": 4,
+      "500": 3,
+      "1000": 2,
+      "2000": 2,
+      "4000": 2
+    },
+    "weak_instability_r_0_25": {
+      "0": 26,
+      "50": 11,
+      "100": 7,
+      "250": 4,
+      "500": 3,
+      "1000": 2,
+      "2000": 2,
+      "4000": 2
+    },
+    "strong_diffusion_D_1": {
+      "0": 26,
+      "50": 7,
+      "100": 5,
+      "250": 3,
+      "500": 2,
+      "1000": 2,
+      "2000": 2,
+      "4000": 2
+    }
+  },
+  "controls": {
+    "exact_homogeneous": {
+      "initial_crossings": 0,
+      "final_crossings": 0,
+      "max_abs_final": 0,
+      "interpretation": "exact homogeneous unstable equilibrium remains exact without perturbation"
+    },
+    "no_linear_instability_r0": {
+      "initial_crossings": 26,
+      "final_crossings": 2,
+      "final_max_abs": 0.007844492509146673,
+      "interpretation": "without linear instability, perturbations decay under diffusion and cubic damping"
+    }
+  },
+  "limitations": [
+    "Synthetic scalar 1-D model, not calibrated material experiment.",
+    "No thermal noise during evolution; randomness is only in the initial condition.",
+    "Final domain count depends on seed, domain size, initial correlation and parameters.",
+    "Periodic sign-changing 1-D profiles generically have an even number of crossings.",
+    "No inference about universal physical entities or 2-D/3-D morphology."
+  ]
+}
