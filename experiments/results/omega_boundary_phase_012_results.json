@@ -1,0 +1,20 @@
+{
+  "experiment":"Ω-BOUNDARY-PHASE-012",
+  "date":"2026-12-31",
+  "model":"2D scalar Allen-Cahn equation, periodic square domain",
+  "equation":"dm/dt = D*laplacian(m) + R*m - U*m^3",
+  "parameters":{"N":96,"dt":0.1,"steps":800,"physical_time":80,"D":1,"R":1,"U":1,"initial_noise_std":0.08,"seeds":[0,1,2,3,4,5,6,7,8,9],"boundary":"periodic"},
+  "aggregate":[
+    {"time":0,"median_interface_edges":9225,"min_interface_edges":9116,"max_interface_edges":9326,"median_positive_components_raw":644,"median_negative_components_raw":655.5,"median_free_energy_per_site":0.0000243829},
+    {"time":1,"median_interface_edges":3090,"min_interface_edges":2886,"max_interface_edges":3168,"median_positive_components_raw":32.5,"median_negative_components_raw":44,"median_free_energy_per_site":-0.000543994},
+    {"time":2.5,"median_interface_edges":1937,"min_interface_edges":1846,"max_interface_edges":1998,"median_positive_components_raw":14,"median_negative_components_raw":21.5,"median_free_energy_per_site":-0.00486182},
+    {"time":5,"median_interface_edges":1368,"min_interface_edges":1312,"max_interface_edges":1482,"median_positive_components_raw":7.5,"median_negative_components_raw":14,"median_free_energy_per_site":-0.091146},
+    {"time":10,"median_interface_edges":992,"min_interface_edges":912,"max_interface_edges":1142,"median_positive_components_raw":5.5,"median_negative_components_raw":9,"median_free_energy_per_site":-0.174113},
+    {"time":20,"median_interface_edges":748,"min_interface_edges":648,"max_interface_edges":868,"median_positive_components_raw":4.5,"median_negative_components_raw":5,"median_free_energy_per_site":-0.193134},
+    {"time":40,"median_interface_edges":561,"min_interface_edges":412,"max_interface_edges":694,"median_positive_components_raw":2.5,"median_negative_components_raw":3.5,"median_free_energy_per_site":-0.206665},
+    {"time":80,"median_interface_edges":390,"min_interface_edges":244,"max_interface_edges":508,"median_positive_components_raw":2.5,"median_negative_components_raw":2,"median_free_energy_per_site":-0.220412}
+  ],
+  "stable_homogeneous_control":{"R":-1,"final_rms_order_parameter":3.6136401408493727e-40,"final_mean":1.0485068009158739e-40},
+  "component_count_caveat":"4-neighbour component labels are not merged across periodic seams; interface edge count includes periodic wraparound and is the primary geometric metric.",
+  "limitations":["Synthetic scalar model, not calibrated material simulation.","Finite run not guaranteed to reach equilibrium.","No universal boundary count or physical identity inferred."]
+}
