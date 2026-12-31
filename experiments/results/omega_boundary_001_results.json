@@ -1,0 +1,63 @@
+{
+  "experiment": "Ω-BOUNDARY-001",
+  "status": "analytical_model_check_not_physical_experiment",
+  "c_m_s": 299792458,
+  "geometry_cases": [
+    {
+      "L_m": 1000000,
+      "omega_rad_s": 1,
+      "theta_deg": 0,
+      "boundary_speed_m_s": 1000000,
+      "boundary_speed_over_c": 0.0033356409519815205,
+      "superluminal_geometric_rate": false
+    },
+    {
+      "L_m": 100000000,
+      "omega_rad_s": 10,
+      "theta_deg": 0,
+      "boundary_speed_m_s": 1000000000,
+      "boundary_speed_over_c": 3.3356409519815204,
+      "superluminal_geometric_rate": true
+    },
+    {
+      "L_m": 1000000,
+      "omega_rad_s": 1,
+      "theta_deg": 30,
+      "boundary_speed_m_s": 1333333.333333333,
+      "boundary_speed_over_c": 0.004447521269308693,
+      "superluminal_geometric_rate": false
+    },
+    {
+      "L_m": 1000000,
+      "omega_rad_s": 1,
+      "theta_deg": 60,
+      "boundary_speed_m_s": 3999999.999999998,
+      "boundary_speed_over_c": 0.013342563807926075,
+      "superluminal_geometric_rate": false
+    }
+  ],
+  "independent_fields_case": {
+    "time_s": 10,
+    "v_a_m_s": 2,
+    "v_b_m_s": 4,
+    "offset_m": -6,
+    "boundary_position_m": 27,
+    "boundary_speed_m_s": 3,
+    "direct_coupling_term": 0
+  },
+  "stationary_control": {
+    "time_s": 10,
+    "v_a_m_s": 0,
+    "v_b_m_s": 0,
+    "offset_m": -6,
+    "boundary_position_m": -3,
+    "boundary_speed_m_s": 0,
+    "direct_coupling_term": 0
+  },
+  "interpretation": [
+    "A geometric intersection rate can exceed c.",
+    "This rate is not the local photon speed or a superluminal information channel.",
+    "An equality boundary can move when independently prescribed fields evolve.",
+    "The independent-fields result does not establish causeless physical motion."
+  ]
+}
