@@ -117,6 +117,7 @@ def main():
         output[name]={"nodes":N,"train_seeds":TRAIN_SEEDS,"test_seeds":TEST_SEEDS,
                       "calibration_threshold_grid":THRESHOLDS,
                       "calibration":train_cache,"held_out_test":test_rows}
+    # Noise failure point: first tested amplitude where median held-out boundary F1 < .80.
     for name,d in output.items():
         for method,key in (("fixed","fixed_threshold_boundary_f1"),("calibrated","calibrated_threshold_boundary_f1")):
             fail=next((r["noise_amplitude"] for r in d["held_out_test"] if r[key]["median"]<.80),None)
@@ -135,7 +136,7 @@ def main():
         "Threshold calibration uses supervised ground-truth boundary labels on training seeds and is therefore an optimistic upper-bound diagnostic, not an unsupervised procedure.",
         "Graph degree distributions and partition geometries differ across domains.",
         "Noise is independent bounded uniform node noise; correlated, adversarial and sensor-specific noise are not tested.",
-        "Noise transition is sampled on a 0.05 amplitude grid; reported failure points are bracketed to that resolution, not exact critical values."]}
+        "Noise transition is sampled on a 0.05 amplitude grid; reported failure points are bracketed to that resolution."]}
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=="__main__": main()
