@@ -48,6 +48,7 @@ def f1(pred,truth):
 def random_errors(n,k,rng):
     return set(map(int,rng.choice(n,k,replace=False)))
 def clustered_errors(adj,k,rng):
+    # Grow a connected set from a random seed; restart only if a component is exhausted.
     chosen=set(); frontier=set()
     while len(chosen)<k:
         if not frontier:
@@ -57,7 +58,8 @@ def clustered_errors(adj,k,rng):
         else:
             v=int(rng.choice(list(frontier))); frontier.remove(v)
             if v in chosen:continue
-            chosen.add(v); frontier.update(w for w in adj[v] if w not in chosen)
+            chosen.add(v)
+            frontier.update(w for w in adj[v] if w not in chosen)
     return chosen
 def main():
     domains={}
@@ -74,7 +76,8 @@ def main():
                 clustset=clustered_errors(adj,k,np.random.default_rng(950000+seed*100+int(rate*1000)))
                 assert len(randset)==len(clustset)==k
                 for kind,errs in (("random",randset),("clustered",clustset)):
-                    observed=labels.copy(); observed[list(errs)]=1-observed[list(errs)]
+                    observed=labels.copy()
+                    observed[list(errs)]=1-observed[list(errs)]
                     pred=boundary(edges,observed)
                     records.append({"seed":seed,"rate":rate,"error_count":k,"kind":kind,
                         "node_accuracy":float(np.mean(observed==labels)),
@@ -86,11 +89,13 @@ def main():
             summary[f"{rate:.3f}"]={}
             for kind in ("random","clustered"):
                 vals=[r for r in records if r["rate"]==rate and r["kind"]==kind]
-                b=np.array([r["boundary_f1"] for r in vals]); a=np.array([r["node_accuracy"] for r in vals])
+                b=np.array([r["boundary_f1"] for r in vals])
+                a=np.array([r["node_accuracy"] for r in vals])
                 summary[f"{rate:.3f}"][kind]={"median_boundary_f1":float(np.median(b)),
                     "q25_boundary_f1":float(np.quantile(b,.25)),"q75_boundary_f1":float(np.quantile(b,.75)),
                     "median_node_accuracy":float(np.median(a))}
         domains[name]={"nodes":N,"seeds":SEEDS,"summary":summary,"per_seed":records}
+    # Paired median gap at representative rates.
     gaps={}
     for name,d in domains.items():
         gaps[name]={}
