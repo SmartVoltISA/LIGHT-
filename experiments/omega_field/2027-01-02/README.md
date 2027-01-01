@@ -48,3 +48,10 @@
 - [omega_field_v08.py](./omega_field_v08.py) — воспроизводимый код обнаружения и отслеживания локальных компонент.
 - [omega_field_v08_summary.csv](./omega_field_v08_summary.csv) — сводка шести режимов.
 - Полный временной CSV генерируется скриптом как `omega_field_v08_component_tracks.csv`.
+
+## v0.9 — идентичность, история и отношения
+- [OMEGA_FIELD_V09_REPORT.md](./OMEGA_FIELD_V09_REPORT.md) — аудит предварительного оператора идентичности.
+- [omega_field_v09.py](./omega_field_v09.py) — обнаружение компонент, Hungarian matching и журнал отношений.
+- [omega_field_v09_summary.csv](./omega_field_v09_summary.csv) — сводка шести режимов.
+
+Полная история треков и журнал событий формируются запуском v0.9 локально.
