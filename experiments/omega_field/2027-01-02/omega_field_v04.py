@@ -29,6 +29,11 @@ k = 2*np.pi*np.fft.fftfreq(N, d=dx)
 def soliton(eta, center, velocity, phase):
     return eta/np.cosh(eta*(x-center))*np.exp(1j*(velocity*x+phase))
 
+def hamiltonian(psi, spacing):
+    derivative = (np.roll(psi, -1) - np.roll(psi, 1))/(2*spacing)
+    density = np.abs(psi)**2
+    return float(np.sum(0.5*np.abs(derivative)**2 - 0.5*density**2)*spacing)
+
 def profile_fit(density, expected_center, radius=4.0):
     mask = np.abs(x-expected_center) < radius
     xx, yy = x[mask], density[mask]
@@ -121,7 +126,7 @@ cases = [
 
 identity_rows, transient_rows = [], []
 for name, eta_left, eta_right, phase in cases:
-    m0, mf, fits, transient, xx, density = simulate(
+    m0, mf, h0, hf, fits, transient, xx, density = simulate(
         eta_left, eta_right, phase, sample=True
     )
     drift = 100*(mf-m0)/m0
@@ -147,7 +152,7 @@ transient.to_csv("omega_field_v04_collision_transients.csv", index=False)
 # Numerical convergence check on the unequal-amplitude, zero-phase collision.
 convergence_rows = []
 for n, dt in [(2048, 0.002), (2048, 0.001), (4096, 0.001)]:
-    m0, mf, fits, _, _, _ = simulate(0.55, 0.80, 0.0, dt=dt, n=n)
+    m0, mf, h0, hf, fits, _, _, _ = simulate(0.55, 0.80, 0.0, dt=dt, n=n)
     for index, fit in enumerate(fits, start=1):
         convergence_rows.append({
             "N": n, "dt": dt, "component": index,
