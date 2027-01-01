@@ -42,3 +42,9 @@
 - [omega_field_v07.py](./omega_field_v07.py) — исправленная схема Странга и трекинг.
 - [omega_field_v07_summary.csv](./omega_field_v07_summary.csv) — основной прогон N=2048.
 - [omega_field_v07_high_resolution_summary.csv](./omega_field_v07_high_resolution_summary.csv) — парный повтор N=4096.
+
+## v0.8 — локальные компоненты и временной трекер
+- [OMEGA_FIELD_V08_REPORT.md](./OMEGA_FIELD_V08_REPORT.md) — методика, результаты и ограничения трекера.
+- [omega_field_v08.py](./omega_field_v08.py) — воспроизводимый код обнаружения и отслеживания локальных компонент.
+- [omega_field_v08_summary.csv](./omega_field_v08_summary.csv) — сводка шести режимов.
+- Полный временной CSV генерируется скриптом как `omega_field_v08_component_tracks.csv`.
