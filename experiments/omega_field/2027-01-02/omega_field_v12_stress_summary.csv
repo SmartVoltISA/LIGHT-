@@ -1,0 +1,4 @@
+scenario,runs,mean_identity_switches,mean_fragmentations,mean_false_detection_track_ids,mean_total_track_ids
+noisy_crossing,40,15.92,13.88,11.85,23.10
+variable_mass,40,23.55,20.75,12.05,29.22
+near_symmetric,40,30.12,24.20,0.00,22.50
