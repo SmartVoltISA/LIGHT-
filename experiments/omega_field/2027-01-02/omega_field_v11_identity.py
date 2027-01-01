@@ -41,6 +41,7 @@ def run_tracker(rows):
         tids=list(pool)
         forced_new=set()
         lineage=None
+        retired=set()
 
         # Candidate split: one active component becomes two nearby observations.
         if len(active)==1 and len(obs)>=2:
@@ -50,6 +51,7 @@ def run_tracker(rows):
             if max(abs(o["x"]-parent["x"]) for _,o in near)<=2*GATE and .55<=ratio<=1.45:
                 forced_new={j for j,_ in near}
                 lineage=("split",[pid],[j for j,_ in near],float(np.exp(-abs(np.log(ratio)))))
+                retired.add(pid)
 
         # Candidate merge: two active components become one nearby observation.
         elif len(active)>=2 and len(obs)==1:
@@ -59,6 +61,12 @@ def run_tracker(rows):
             if max(abs(p["x"]-child["x"]) for _,p in near)<=2*GATE and .55<=ratio<=1.45:
                 forced_new={0}
                 lineage=("merge",[pid for pid,_ in near],[0],float(np.exp(-abs(np.log(ratio)))))
+                retired.update(pid for pid,_ in near)
+
+        # Lineage transitions retire old identities; descendants receive new IDs.
+        for tid in retired:
+            pool.pop(tid, None)
+        tids=list(pool)
 
         # Global one-to-one assignment, including dormant tracks within MAX_GAP.
         cost=np.full((len(tids),len(obs)),1e6)
