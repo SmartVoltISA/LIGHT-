@@ -1,0 +1,3 @@
+case,frame,event,parent_ids,child_ids,confidence,status
+split_merge,10,split_candidate,1,2;3,0.9999999999992857,hypothesis_not_fact
+split_merge,22,merge_candidate,2;3,4,0.9999999999992857,hypothesis_not_fact
