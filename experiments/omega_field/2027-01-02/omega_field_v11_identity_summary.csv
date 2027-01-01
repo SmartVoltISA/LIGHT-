@@ -1,0 +1,6 @@
+case,observations,track_ids,identity_switches,fragmentations
+free_motion,62,2,0,0
+crossing,62,2,0,0
+occlusion,58,2,0,0
+birth_death,37,2,0,0
+split_merge,43,4,0,0
