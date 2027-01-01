@@ -1,0 +1,7 @@
+V0,kind,phase,min_detected_components,max_detected_components,max_sech_relative_error,mass_drift_pct,frames,component_rows
+0.2,single,0,1,1,0.167333,5.236216e-11,601,601
+0.2,pair,0,2,2,0.248737,2.429995e-10,601,1202
+0.2,pair,3.141592653589793,2,2,0.213676,2.909602e-10,601,1202
+0.8,single,0,1,2,0.336553,3.382345e-10,601,876
+0.8,pair,0,2,2,0.148387,1.599382e-10,601,1202
+0.8,pair,3.141592653589793,2,3,0.373090,2.992498e-10,601,1210
