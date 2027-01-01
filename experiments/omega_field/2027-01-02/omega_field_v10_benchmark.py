@@ -14,7 +14,6 @@ def make_case(name, frames=31):
     for f in range(frames):
         t=float(f)
         if name in ("free_motion","crossing","occlusion"):
-            # Two entities; crossing has trajectories that pass through each other.
             x1=-7+0.5*t
             x2=7-0.5*t
             for eid,x,m,w in (("A",x1,1.0,0.8),("B",x2,1.15,1.0)):
@@ -25,13 +24,12 @@ def make_case(name, frames=31):
             if f<=18: rows.append(dict(frame=f,t=t,truth_id="A",x=-5+0.2*t,mass=1.,width=.8))
             if 8<=f<=25: rows.append(dict(frame=f,t=t,truth_id="B",x=4-0.1*(t-8),mass=.9,width=.9))
         elif name=="split_merge":
-            # Explicit lineage ground truth; parent exists, splits, daughters later merge.
             if f<10: rows.append(dict(frame=f,t=t,truth_id="P",x=0.,mass=1.4,width=1.2))
             elif f<22:
                 rows += [dict(frame=f,t=t,truth_id="D1",x=-0.18*(f-10),mass=.7,width=.7),
                          dict(frame=f,t=t,truth_id="D2",x=0.18*(f-10),mass=.7,width=.7)]
             else: rows.append(dict(frame=f,t=t,truth_id="M",x=0.,mass=1.4,width=1.2))
-        return rows
+    return rows
 
 def track(rows):
     by_frame={}
@@ -39,7 +37,7 @@ def track(rows):
     active={}; next_id=1; assigned=[]
     for f in range(max(by_frame)+1):
         obs=by_frame.get(f,[])
-        tids=list(active); matched={}; unmatched=set(range(len(obs)))
+        tids=list(active); matched={}
         if tids and obs:
             cost=np.full((len(tids),len(obs)),1e6)
             for i,tid in enumerate(tids):
@@ -52,8 +50,7 @@ def track(rows):
                         cost[i,j]=d+0.15*abs(np.log(o["mass"]/old["mass"]))+0.1*abs(o["width"]-old["width"])
             ri,ci=linear_sum_assignment(cost)
             for i,j in zip(ri,ci):
-                if cost[i,j]<=MAX_COST:
-                    matched[j]=tids[i]; unmatched.discard(j)
+                if cost[i,j]<=MAX_COST: matched[j]=tids[i]
         new={}
         for j,o in enumerate(obs):
             if j in matched:
@@ -67,11 +64,9 @@ def track(rows):
     return pd.DataFrame(assigned)
 
 def score(df):
-    # Count switches only across consecutive visible frames for each truth entity.
     switches=0; fragments=0
-    for eid,g in df.groupby("truth_id"):
-        g=g.sort_values("frame")
-        ids=g.track_id.to_numpy()
+    for _,g in df.groupby("truth_id"):
+        ids=g.sort_values("frame").track_id.to_numpy()
         switches += int(np.sum(ids[1:]!=ids[:-1]))
         fragments += max(0,len(set(ids))-1)
     return dict(identity_switches=switches,fragmentations=fragments,
@@ -82,18 +77,14 @@ def main():
     cases=["free_motion","crossing","occlusion","birth_death","split_merge"]
     results=[]
     for name in cases:
-        df=track(make_case(name))
-        s=score(df); s["case"]=name
-        results.append(s)
+        s=score(track(make_case(name))); s["case"]=name; results.append(s)
     out=pd.DataFrame(results)[["case","truth_entities","observed_rows","track_ids","identity_switches","fragmentations"]]
     out.to_csv("omega_field_v10_benchmark_summary.csv",index=False)
     print(out.to_string(index=False))
-    # Structural lineage contract check, separate from tracking performance.
     lineage=[
       {"event":"split","parent":"P","children":["D1","D2"],"frame":10,"confidence":1.0},
-      {"event":"merge","parents":["D1","D2"],"child":"M","frame":22,"confidence":1.0},
-    ]
-    assert all(x["confidence"]>=0 and x["confidence"]<=1 for x in lineage)
+      {"event":"merge","parents":["D1","D2"],"child":"M","frame":22,"confidence":1.0}]
+    assert all(0<=x["confidence"]<=1 for x in lineage)
     assert lineage[0]["parent"] and len(lineage[0]["children"])==2
     assert len(lineage[1]["parents"])==2 and lineage[1]["child"]
     print("lineage_contract_checks=PASS (2/2; schema-level only)")
