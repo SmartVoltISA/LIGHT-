@@ -9,7 +9,7 @@
 ## Исходный код
 - [omega_field_v01.py](./omega_field_v01.py) — синус-Гордон: бризер против 10 равномощных случайных контролей.
 - [omega_field_v02.py](./omega_field_v02.py) — частотный проход, возмущения, многокомпонентные поля.
-- [omega_field_v03.py](./omega_field_v03.py) — нелинейное уравнение Шрёдингера, фазовые режимы, солитонная валидация.
+- [omega_field_v03.py](./omega_field_v03.py) — нелинейное уравнение Шрёдингера, фазовые режимы, солитонная валидация.\n- [omega_field_v04.py](./omega_field_v04.py) — столкновения солитонов, сохранение профиля, фазовые режимы и численная сходимость.\n- [OMEGA_FIELD_V04_REPORT.md](./OMEGA_FIELD_V04_REPORT.md) — отчёт v0.4 и ограничения интерпретации.
 
 Зависимости: Python 3, NumPy, Pandas, Matplotlib.
 
@@ -19,7 +19,7 @@
 - [v0.2 возмущения](./omega_field_v02_perturbation_summary.csv)
 - [v0.2 численная сходимость](./omega_field_v02_convergence.csv)
 - [v0.3 итоговая сводка](./omega_field_v03_final_summary.csv)
-- [v0.3 проверка солитона](./omega_field_v03_soliton_validation.csv)
+- [v0.3 проверка солитона](./omega_field_v03_soliton_validation.csv)\n- [v0.4 идентичность профилей](./omega_field_v04_identity_results.csv)\n- [v0.4 динамика столкновения](./omega_field_v04_collision_transients.csv)\n- [v0.4 численная сходимость](./omega_field_v04_convergence.csv)
 
 Полные промежуточные массивы v0.2/v0.3 не включены в этот архив; их можно повторно получить запуском соответствующих скриптов. Графики также генерируются скриптами локально.
 
